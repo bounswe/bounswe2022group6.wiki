@@ -7,7 +7,7 @@
 - [Aral Dörtoğul](https://github.com/araldortogul)
 - [Hatice Erk](https://github.com/haticerk)
 - [Alp Eren İnceoğlu](https://github.com/aeren)
-- [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
+- [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 - [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 - [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
 - [Mustafa Berk Turgut](https://github.com/mberkturgut)

@@ -1,6 +1,7 @@
+# 🏠 [Home](https://github.com/bounswe/bounswe2022group6/wiki)
 # 👥 Team Members
-- [Artun Akdoğan](https://github.com/artun-akdogan)
-- [Hakan Balık](https://github.com/LehabuL)
+- [Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)
+- [Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k)
 - [Ali Kaan Biber](https://github.com/Aliqaan)
 - [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [Aral Dörtoğul](https://github.com/araldortogul)
@@ -8,8 +9,10 @@
 - [Alp Eren İnceoğlu](https://github.com/aeren)
 - [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
 - [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
-- [Berfin Şimşek](https://github.com/berfinsimsekk)
+- [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
 - [Mustafa Berk Turgut](https://github.com/mberkturgut)
 - [Beyza İrem Urhan](https://github.com/iremmer)
-
-:clipboard: Meeting Notes
+# 📋 Meeting Notes
+- [Meeting #1 - 03.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)
+# 🔬 Research
+- Repository Research

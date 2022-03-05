@@ -12,4 +12,7 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 * Mail: berfinsimsek@gmail.com
 * [GitHub](https://github.com/berfinsimsekk)
 
-![Mars](https://twitter.com/benasIindayogum/status/1432977214459547649/photo/2 "Text to show on mouseover")
+***
+
+### _Here is a photo of my dog Mars_ :heart:
+![Mars](https://pbs.twimg.com/media/E1RDCsyWQAYHzft?format=jpg&name=small)

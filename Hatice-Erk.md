@@ -1,6 +1,6 @@
 # About Me
 
-I'm a Computer Engineering student at Bogazici University.
+Hi! I'm a Computer Engineering student at Bogazici University. I am interested in mobile development. In my free time, I love doing yoga and hanging out with my friends.
 
 # Programming Languages
 * Java

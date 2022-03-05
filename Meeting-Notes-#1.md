@@ -20,7 +20,9 @@
 - [X] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-
+- Introducing ourselves.
+- Preparing a communication plan.
+- Reviewing Assignment#1 and assigning tasks.
 ## Discussion
 
 ## Meeting Notes

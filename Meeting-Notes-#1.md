@@ -30,8 +30,11 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|   |   |   |
-|2|   |   |   |
-|3|   |   |   |
+|1|Editing the README.md file   |Hakan Balık, Berk Turgut   |06.03.2022 at 23.59   |
+|2|Editing the wiki home page   |İrem Urhan, Artun Akdoğan   |06.03.2022 at 23.59   |
+|3|Create a template for meeting notes and document the first meeting notes   |Berfin Şimşek, Hatice Erk   |06.03.2022 at 23.59  |
+|4|Editing the wiki sidebar |Yusuf Erdem Nacar, Bedirhan Pamukçuoğlu |06.03.2022 at 23.59|
+|5|Creating the personal wiki page|Everyone |06.03.2022 at 23.59|
+|6|Researching some repositories that you like |Everyone |06.03.2022 at 23.59|
 
 

@@ -11,4 +11,4 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 # Contact Info
 * [LinkedIn](https://www.linkedin.com/in/hatice-erk-632b12183/)
 * Mail: haticeeerk@gmail.com
-* [GitHub](https://github.com/haticerk
+* [GitHub](https://github.com/haticerk)

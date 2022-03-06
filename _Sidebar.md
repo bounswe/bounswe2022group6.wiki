@@ -10,7 +10,7 @@
 - [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 - [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 - [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
-- [Mustafa Berk Turgut](https://github.com/mberkturgut)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)
 - [Beyza İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)
 # 📋 Meeting Notes
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**

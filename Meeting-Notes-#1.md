@@ -23,9 +23,14 @@
 - Introducing ourselves.
 - Preparing a communication plan.
 - Reviewing Assignment#1 and assigning tasks.
-## Discussion
 
-## Meeting Notes
+## Discussion
+- [Hakan Balık](https://github.com/LehabuL) told his experiences about the course and GitHub.
+- Decided to use Google Meet for the meetings and Slack for the communication.
+- Discussed the meeting hour and decided to make it at 18:30.
+- Shared the tasks and decided their deadlines.
+- Decided an extra meeting day to review works.
+
 
 ## Action Items
 |#|Details|Responsible|Due Date|

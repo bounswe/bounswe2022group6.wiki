@@ -23,8 +23,6 @@
 
 ## Discussion
 
-## Meeting Notes
-
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

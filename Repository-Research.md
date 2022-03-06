@@ -8,3 +8,13 @@ Berfin Şimşek
 Pygame is a free and open-source python library for rendering multimedia applications. It allows you to do many things including building simple video games and creating apps with animated UI. Apart from its usefulness, this repository offers visitors almost everything they might need to know about pygame. There are guides to help you install it on your computer, links to discussion forums where you can ask questions about the library or share what you created with it, and much more. Apart from these positives, the GitHub repository itself is very well structured with over a hundred labels for the issues, well-defined issue topics, and a clear and brief readme file. Overall great repository for people new to GitHub and teamwork.
 
 Yusuf Erdem Nacar
+
+* # [The Art Of Command Line](https://github.com/jlevy/the-art-of-command-line#everyday-use)
+
+We all know how important command line is for software engineers. It is one of the most used tools and thats why it is important for every
+software engineer to develop his/her command line skills. The Art Of Command Line offers a simple and great explanation on how and when to use the most useful commands.
+Learning how to use command line properly can be easily underrated or overlooked but with this repo one can get the grasp of it quickly and save many
+hours. Whether you are a beginner or an expert you can still learn a thing or two from this repo.
+
+Ali Kaan Biber
+

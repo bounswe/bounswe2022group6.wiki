@@ -23,3 +23,10 @@ Ali Kaan Biber
 Since Apple released its new programming language, Swift, in October of 2014, it became one of the most popular modern programming languages on the planet. Awesome iOS was created in 2014 by Brazilian engineer Vinicius Souza and it has literally everything about iOS development. It is always updated collection of iOS frameworks, libraries, tutorials, Xcode extensions & plugins, and components, divided into categories. It is really helpful for improving yourself as an iOS developer.
 
 Hatice Erk
+
+* # [Selenium](https://github.com/SeleniumHQ/selenium/wiki)
+
+Selenium is a great product to automize browser related tasks. I have used it during my work related projects and it was really useful.
+About their repository I can say that it is really good. They have workflow statuses for different programming languages and each one redirects you to a different action on the github page. They have a brief and a logo of their product. They have also listed down their API documentations for different programming languages. Apart from README.md they have another markdown file which illustrates the steps to submit a pull request. They have different topics such as requirements, building, tour and help. It is also great to see them using code segments. They have a total of 54 labels and I think most of them are useful. They seem to be using issue pages frequently as well. Their wiki page is not that advanced but it still covers some content. Overall I think their github page is really good.
+
+Hakan Balık

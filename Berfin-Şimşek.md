@@ -12,7 +12,23 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 * Mail: berfinsimsek@gmail.com
 * [GitHub](https://github.com/berfinsimsekk)
 
+## Time Tracking
+<details>
+<summary>Week 1</summary>
+
+|#|Details|Time it took|
+|---|---|---|
+|1|Practiced markdown language  |30 minutes  |
+|2|Created the personal wiki page and personalized it |1 hour  |
+|3|Created a template for Meeting Notes  |1 hour |
+|4|Researched some repositories |30 minutes |
+
+ 
+</details>
+
+
 ***
+
 
 ### _Here is a photo of my dog Mars_ :heart:
 ![Mars](https://pbs.twimg.com/media/E1RDCsyWQAYHzft?format=jpg&name=small)

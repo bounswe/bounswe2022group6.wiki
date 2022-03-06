@@ -1,0 +1,30 @@
+# About
+
+Hello! I am Berk. I study Computer Engineering in Bogazici University, expecting to graduate in June 2023.
+
+In my free time I like to attend intercultural events, travel, go hiking and listen to enlightening podcasts.
+
+
+# Programming Languages I Work With
+- Python
+- Java
+- C/C++
+
+# Contact Info
+
+Here you can find some of my accounts:
+
+- [Mail](mailto:mustafa.turgut@boun.edu.tr)
+- [Github](https://github.com/mberkturgut)
+- [LinkedIn](https://www.linkedin.com/in/berkturgut/)
+
+# Weekly Efforts
+<details>
+<summary><b>28 Feb - 6 Mar </b></summary>
+
+||Date|Task|Duration|
+|---|---|---|---|
+|1|3.03|Participated in the initial team meeting to get to know each other and familiarize with the tools & tasks|1h|
+|2|5.03|Held a meeting with @Hakan Balık to carry out the issue of preparing the README document.|0h50|
+|3|6.03|Reviewed some Wikis and built my own page| 0h25|
+</details>

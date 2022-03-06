@@ -18,3 +18,8 @@ hours. Whether you are a beginner or an expert you can still learn a thing or tw
 
 Ali Kaan Biber
 
+* # [Awesome iOS](https://github.com/vsouza/awesome-ios)
+
+Since Apple released its new programming language, Swift, in October of 2014, it became one of the most popular modern programming languages on the planet. Awesome iOS was created in 2014 by Brazilian engineer Vinicius Souza and it has literally everything about iOS development. It is always updated collection of iOS frameworks, libraries, tutorials, Xcode extensions & plugins, and components, divided into categories. It is really helpful for improving yourself as an iOS developer.
+
+Hatice Erk

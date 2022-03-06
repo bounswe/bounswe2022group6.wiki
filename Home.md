@@ -2,17 +2,17 @@
 
 # Team Members
 
-* Ali Kaan Biber
-* Alp Eren İnceoğlu
-* Aral Dörtoğul
-* Artun Akdoğan
-* Bedirhan Pamukçuoğlu
-* Berfin Şimşek
-* Beyza İrem Urhan
-* Hakan Balık
-* Hatice Erk
-* Mustafa Berk Turgut
-* Yasir Dikbaş
-* Yusuf Erdem Nacar
+* [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber)
+* [Alp Eren İnceoğlu]
+* [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-D%C3%B6rto%C4%9Ful)
+* [Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)
+* [Bedirhan Pamukçuoğlu]
+* [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
+* [Beyza İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)
+* [Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k)
+* [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
+* [Mustafa Berk Turgut]
+* [Yasir Dikbaş]
+* [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 
 

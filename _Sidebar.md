@@ -11,7 +11,7 @@
 - [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 - [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
 - [Mustafa Berk Turgut](https://github.com/mberkturgut)
-- [Beyza İrem Urhan](https://github.com/iremmer)
+- [Beyza İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)
 # 📋 Meeting Notes
 - [Meeting #1 - 03.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)
 # 🔬 Research

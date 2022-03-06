@@ -2,7 +2,7 @@
 # 👥 Team Members
 - [Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)
 - [Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k)
-- [Ali Kaan Biber](https://github.com/Aliqaan)
+- [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber)
 - [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-Dörtoğul)
 - [Hatice Erk](https://github.com/haticerk)

@@ -5,7 +5,7 @@
 - [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber)
 - [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-Dörtoğul)
-- [Hatice Erk](https://github.com/haticerk)
+- [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
 - [Alp Eren İnceoğlu](https://github.com/aeren)
 - [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 - [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)

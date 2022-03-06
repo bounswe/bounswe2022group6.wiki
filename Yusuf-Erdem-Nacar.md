@@ -1,4 +1,3 @@
-# Yusuf Erdem Nacar
 ## 🙋‍♂️ About Me
 I'm a junior computer engineering student at Boğaziçi University. I'm also an undergraduate researcher at Nanonetworking and Molecular Communications Lab.
 

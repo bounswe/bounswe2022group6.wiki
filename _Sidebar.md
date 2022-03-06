@@ -13,6 +13,7 @@
 - [Mustafa Berk Turgut](https://github.com/mberkturgut)
 - [Beyza İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)
 # 📋 Meeting Notes
+## [Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)
 - [Meeting #1 - 03.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)
 # 🔬 Research
 - [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)

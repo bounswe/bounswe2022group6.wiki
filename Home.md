@@ -5,7 +5,7 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)
-* [Meeting #2]
+* [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)
 
 ## Researches
 * [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)

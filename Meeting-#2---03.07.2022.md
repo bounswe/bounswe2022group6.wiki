@@ -29,13 +29,13 @@
 - General discussion about last week's assignments.
 - Hakan Balık offered to create a communication page.
 - Berfin Şimşek assigned to Creation of the Communication page.
-- We take a group photo for homepage.
+- We took a group photo for homepage.
 
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creating of the Communication Page |Berfin Şimşek |08.03.2022 at 10.00   |
+|1|Creating a communication plan page|Berfin Şimşek|08.03.2022 at 10.00|
 
 
 

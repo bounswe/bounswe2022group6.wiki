@@ -8,7 +8,7 @@
 - [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
 - [Alp Eren İnceoğlu](https://github.com/aeren)
 - [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
-- [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
+- [Ramazan Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu)
 - [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
 - [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)
 - [Beyza İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)

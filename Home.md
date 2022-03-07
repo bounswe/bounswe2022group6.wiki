@@ -7,6 +7,9 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)
 * [Meeting #2]
 
+## Researches
+* [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)
+
 ## Team Members
 
 * [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber)

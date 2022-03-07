@@ -30,3 +30,9 @@ Selenium is a great product to automize browser related tasks. I have used it du
 About their repository I can say that it is really good. They have workflow statuses for different programming languages and each one redirects you to a different action on the github page. They have a brief and a logo of their product. They have also listed down their API documentations for different programming languages. Apart from README.md they have another markdown file which illustrates the steps to submit a pull request. They have different topics such as requirements, building, tour and help. It is also great to see them using code segments. They have a total of 54 labels and I think most of them are useful. They seem to be using issue pages frequently as well. Their wiki page is not that advanced but it still covers some content. Overall I think their github page is really good.
 
 Hakan Balık
+
+* # [JEST](https://github.com/facebook/jest)
+
+Jest is a JavaScript Testing Framework, which is used by thousands of developers and company to create and run their own unit tests in order to check if there is an error or not in the code. It can be used with the projects which are developed by Node, React, Vue, Angular etc. Jest has a simple github page. After an image which tells this is an unit testing framework, we see the JEST's key features. After that we can see the Table of Contents which makes easy to inspect the page. After that we can see the Getting Started, Documentation, Contribution and Credits. JEST doesn't have a proper wiki page it simply says Welcome to the Jest Wiki. I think, since their homepage is really well plnanned they don't need another wiki page. They have a well documented self explanatory github page.
+
+Bedirhan Pamukcuoglu

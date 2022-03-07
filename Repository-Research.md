@@ -45,3 +45,9 @@ Created by the Google Brain team, TensorFlow is an open source library for numer
 <img width="415" alt="image" src="https://user-images.githubusercontent.com/95189786/157067976-c6cc00c4-0c70-4fa2-a94b-545a87ecb75d.png">
 
 Mustafa Berk Turgut
+
+* # [Keras](https://github.com/keras-team/keras)
+
+Keras is a high-level deep learning API written in Python, running on top of the machine learning platform Tensorflow. Although it makes deep learning codes simple, the project itself is not simplified which makes it an advanced and fulfilling tool to create neural network projects. Keras has a very detailed README.md page that prepares a new contributor or a user about the project's and repository's usage. Other than that, the team seems to use issues actively with custom labels. While they seem to create some wiki informative pages, their Home Wiki page was very simple. However, it could be acceptable as they have their own website and they have a link on their Wiki Home page.
+
+Artun Akdogan

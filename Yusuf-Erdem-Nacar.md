@@ -12,5 +12,15 @@ A few of my hobbies are origami and drawing and I love cinematography.
 ## 📆 Time Tracking
 <details>
 <summary>Week #1</summary>
-Soon.
+
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending the weekly meeting|Communication|1 hour|
+|Editing the sidebar of the wiki|Wiki related|30 minutes|
+|Creating personal wiki page|Wiki related|20 minutes|
+|Creating a label for things related to wiki|Issue related|5 minutes|
+|Researching for a repository|Research|35 minutes|
+|Adding a repository description to the repository research page|Documentation|15 minutes|
+|Creating and tracking various issues related to the wiki|Issue Related|20 minutes|
+|Learning and researching about git|Research|30 minutes|
 </details>

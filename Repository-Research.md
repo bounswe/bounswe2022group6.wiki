@@ -1,4 +1,5 @@
 * # [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know)
+
 This repository contains mostly technical things every software developer should know. It has many categories and it provides a list of practical subjects for a programmer: Algorithms, Data Structures, Memory, Distributed Sytems, etc. It has great cheat sheets for data structures & complexities and it looks very helpful for a beginner programmer. In addition, there is a [link](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) under the "algorithms" category to a website that visualizes data structures which is my favorite part of the repository, I wish I knew earlier about it. The repository has a simple and clear README file and it contains key points for programmers who want to improve themselves.
 
 Berfin Şimşek
@@ -36,3 +37,9 @@ Hakan Balık
 Jest is a JavaScript Testing Framework, which is used by thousands of developers and company to create and run their own unit tests in order to check if there is an error or not in the code. It can be used with the projects which are developed by Node, React, Vue, Angular etc. Jest has a simple github page. After an image which tells this is an unit testing framework, we see the JEST's key features. After that we can see the Table of Contents which makes easy to inspect the page. After that we can see the Getting Started, Documentation, Contribution and Credits. JEST doesn't have a proper wiki page it simply says Welcome to the Jest Wiki. I think, since their homepage is really well plnanned they don't need another wiki page. They have a well documented self explanatory github page.
 
 Bedirhan Pamukcuoglu
+
+* # [Tensorflow](https://github.com/tensorflow/tensorflow)
+
+Created by the Google Brain team, TensorFlow is an open source library for numerical computation and large-scale machine learning. -- To be continued --
+
+Mustafa Berk Turgut

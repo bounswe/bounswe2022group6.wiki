@@ -14,5 +14,15 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 ## Time Tracking
 <details>
 <summary>Week 1</summary>
-Will be updated
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Search about the github  |~30 minutes  |Research|
+|2|Search about the markdown syntax  |~30 minutes  |Research|
+|3|Created the personal wiki page |~1 hour  |Documentation|
+|4|Helped Nacar to create SideBar |~1 hour  |Documentation|
+|5|Took the notes during the meeting and created the Meeting Notes#2  |~1 hour |Documentation|
+|6|Look around for the cool repositories |~30 minutes |Research|
+
+ 
 </details>

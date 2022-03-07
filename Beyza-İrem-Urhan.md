@@ -15,8 +15,9 @@ I'm a junior computer engineering student at Boğaziçi University. I like to da
 - beyzairemurhan@hotmail.com
 
 ## Weekly Personal Effort
-### Week 1
-* Initializing the first meeting
-* Learning the basics of Github
-* Working on Markdown Tutorial
-* Creating and editing our group home page
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Learning the basics of Github  | 1-hour |Practice|
+|2|Creating the personal wiki page |25 minutes  |Documentation|
+|3|Creating and editing our group home page  |1 hour |Documentation|
+|4|Researched some repositories and wiki pages | |Research|

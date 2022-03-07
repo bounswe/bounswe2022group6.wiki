@@ -48,7 +48,7 @@ Mustafa Berk Turgut
 
 * # [Keras](https://github.com/keras-team/keras)
 
-Keras is a high-level deep learning API written in Python, running on top of the machine learning platform Tensorflow. Although it makes deep learning codes simple, the project itself is not simplified which makes it an advanced and fulfilling tool to create neural network projects. Keras has a very detailed README.md page that prepares a new contributor or a user about the project's and repository's usage. Other than that, the team seems to use issues actively with custom labels. While they seem to create some wiki informative pages, their Home Wiki page was very simple. However, it could be acceptable as they have their own website and they have a link on their Wiki Home page.
+Keras is a high-level deep learning API written in Python, running on top of the machine learning platform Tensorflow. Although it makes deep learning codes simple, the project itself is not simplified which makes it an advanced and fulfilling tool to create neural network projects. I am learning Keras as it is easy to learn, but advanced enough to create complicated projects. Keras has a very detailed README.md page that prepares a new contributor or a user about the project's and repository's usage with clear instructions and examples. Other than that, the team seems to use issues actively with custom labels. While they created some wiki informative pages, their Home Wiki page was very simple. However, it could be acceptable as they have their own website and they have a link on their Wiki Home page.
 
 Artun Akdogan
 

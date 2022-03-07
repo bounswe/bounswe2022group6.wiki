@@ -20,7 +20,7 @@ Ali Kaan Biber
 
 * # [Awesome iOS](https://github.com/vsouza/awesome-ios)
 
-Since Apple released its new programming language, Swift, in October of 2014, it became one of the most popular modern programming languages on the planet. Awesome iOS was created in 2014 by Brazilian engineer Vinicius Souza and it has literally everything about iOS development. It is always updated collection of iOS frameworks, libraries, tutorials, Xcode extensions & plugins, and components, divided into categories. It is really helpful for improving yourself as an iOS developer.
+Since October of 2014, Swift became one of the most popular modern programming languages on the planet. Awesome iOS was also created in 2014 by Vinicius Souza and it has literally everything about iOS development. It is always updated collection of iOS frameworks, libraries, tutorials, Xcode extensions & plugins, and components, divided into categories. As a person who working on iOS development, I really enjoy searching with this repository. In README.md file, it has useful guidance for various topics like ML, VR and UI. I think that this repository has everything necessary and helpful for learning iOS development.
 
 Hatice Erk
 

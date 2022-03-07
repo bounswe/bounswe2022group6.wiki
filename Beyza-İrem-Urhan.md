@@ -19,7 +19,7 @@ I'm a junior computer engineering student at Boğaziçi University. I like to da
 
 Task|Duration|Type of Work|
 |---|---|---|
-Learning the basics of Github  | 1-hour |Practice|
+Learning the basics of Github  |1 hour |Practice|
 Creating the personal wiki page |25 minutes  |Documentation|
 Creating and editing group home page  |1 hour |Documentation|
-Researcing some repositories and wiki pages | |Research|
+Researching some repositories and wiki pages |3 hours |Research|

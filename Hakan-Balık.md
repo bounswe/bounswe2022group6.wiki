@@ -21,11 +21,18 @@ You can reach me via any of the following channels:
 <details>
 <summary><b>Week 1 </b></summary>
 
-||Task|Type of Work|Duration|
-|---|---|---|---|
-|1||||
-|2||||
-|3||||
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended first meeting and gave information about github using my prior knowledge.|Meeting|65 minutes|[#7](https://github.com/bounswe/bounswe2022group6/issues/7)|
+|2|Revised markdown language.|Research|30 minutes|-|
+|3|Gathered online with [Berk](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut) to create the [README](https://github.com/bounswe/bounswe2022group6/blob/master/README.md) page.|Documentation|50 minutes|[#2](https://github.com/bounswe/bounswe2022group6/issues/2)|
+|4|Created the [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research) page and updated [sidebar](https://github.com/bounswe/bounswe2022group6/wiki/_Sidebar/_edit) accordingly.|Documentation|5 minutes|[#6](https://github.com/bounswe/bounswe2022group6/issues/6)|
+|5|Researched some github repositories and gave brief information about my favorite one on [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#selenium) page.|Research|1 hour|[#12](https://github.com/bounswe/bounswe2022group6/issues/12)|
+|6|Opened a poll for deciding the time for [Meeting #2 - Revision Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022).| Meeting|20 minutes|[#10](https://github.com/bounswe/bounswe2022group6/issues/10)|
+|7|Created a custom [footer](https://github.com/bounswe/bounswe2022group6/wiki/_Footer/_edit) for our wiki page.|Design|15 minutes|[#11](https://github.com/bounswe/bounswe2022group6/issues/11)|
+|8|Created my [personal wiki](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k) page.|Documentation|45 minutes|[#3](https://github.com/bounswe/bounswe2022group6/issues/3)|
+|9|After doing some research I added 4 new labels: [State: Approved](https://github.com/bounswe/bounswe2022group6/labels/State%3A%20Approved), [State: Blocked](https://github.com/bounswe/bounswe2022group6/labels/State%3A%20Blocked), [State: In Progress](https://github.com/bounswe/bounswe2022group6/labels/State%3A%20In%20Progess) and [State: Completed](https://github.com/bounswe/bounswe2022group6/issues?q=label%3A%22State%3A+Completed%22+is%3Aclosed).|Design|40 minutes|[#9](https://github.com/bounswe/bounswe2022group6/issues/9)|
+|10|Created issues: [#1](https://github.com/bounswe/bounswe2022group6/issues/1), [#3](https://github.com/bounswe/bounswe2022group6/issues/3), [#9](https://github.com/bounswe/bounswe2022group6/issues/9), [#10](https://github.com/bounswe/bounswe2022group6/issues/10), [#11](https://github.com/bounswe/bounswe2022group6/issues/11); contributed issues: [#2](https://github.com/bounswe/bounswe2022group6/issues/2), [#5](https://github.com/bounswe/bounswe2022group6/issues/5), [#6](https://github.com/bounswe/bounswe2022group6/issues/6), [#12](https://github.com/bounswe/bounswe2022group6/issues/12)|Documentation|-|-|
 </details>
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

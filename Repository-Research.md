@@ -40,6 +40,8 @@ Bedirhan Pamukcuoglu
 
 * # [Tensorflow](https://github.com/tensorflow/tensorflow)
 
-Created by the Google Brain team, TensorFlow is an open source library for numerical computation and large-scale machine learning. -- To be continued --
+Created by the Google Brain team, TensorFlow is an open source library for numerical computation and large-scale machine learning. It is free and open-source, thanks to the Apache Open Source license. I haven't used TensorFlow yet, but I like it since I am interested in/currently taking a class on Machine Learning and TensorFlow is said to be a strong yet user-friendly tool. Easing a variety of relevant tasks such as gathering data, training a model and refining the predictions; Tensorflow gets me excited with areas of application including almost any Google product. One such is Google's searchbar suggestions, as you can see below:
+
+<img width="415" alt="image" src="https://user-images.githubusercontent.com/95189786/157067976-c6cc00c4-0c70-4fa2-a94b-545a87ecb75d.png">
 
 Mustafa Berk Turgut

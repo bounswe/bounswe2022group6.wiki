@@ -9,4 +9,9 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 - [Linkedin](https://www.linkedin.com/in/yasir-dikba%C5%9F-9a5630155/?originalSubdomain=tr)
 - [Mail](yasirdikbas@gmail.com)
 # Weekly Personal Effort 
-Coming soon...
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Took part in the first meeting  | Meeting| 1 hour |
+|2|Learned about wiki and made mine  | Documentation/Research |40 min|
+|4|Research of shining repos and choosing one to explain briefly | Research| 50 min|
+</details>

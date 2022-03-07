@@ -16,7 +16,7 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 <details>
 <summary>Week 1</summary>
 
-|#|Details|Time it took|Type of Work|
+|#|Details|Duration|Type of Work|
 |---|---|---|---|
 |1|Practiced markdown language  |30 minutes  |Practice|
 |2|Created the personal wiki page and personalized it |1 hour  |Documentation|

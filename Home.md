@@ -12,7 +12,7 @@
 * [Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k)
 * [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
 * [Mustafa Berk Turgut]
-* [Yasir Dikbaş]
+* [Yasir Dikbaş](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikba%C5%9F)
 * [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 
 

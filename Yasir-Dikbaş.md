@@ -1,12 +1,12 @@
 #About Me
 Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd grader currently. I am interested in computer vision as well as management consultancy. I really like to play guitar and sing in my spare time.
-#Programming Languages 
+##Programming Languages 
 -Python
 -Java 
 -C/C++
-#Contact Info
+###Contact Info
 [Linkedin](https://www.linkedin.com/in/yasir-dikba%C5%9F-9a5630155/?originalSubdomain=tr).
 [Mail](yasirdikbas@gmail.com)
-#Weekly Personal Effort 
+####Weekly Personal Effort 
 Coming soon...
 

@@ -21,5 +21,5 @@ Task|Duration|Type of Work|
 |---|---|---|
 Learning the basics of Github  | 1-hour |Practice|
 Creating the personal wiki page |25 minutes  |Documentation|
-Creating and editing our group home page  |1 hour |Documentation|
-Researched some repositories and wiki pages | |Research|
+Creating and editing group home page  |1 hour |Documentation|
+Researcing some repositories and wiki pages | |Research|

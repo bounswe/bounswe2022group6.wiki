@@ -13,3 +13,15 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 
 * [Mail](mailto:araldortogul@gmail.com)
 * [LinkedIn](https://www.linkedin.com/in/aral-dörtoğul-5226b4195/)
+
+# Time Tracking
+<details>
+<summary>Week 1</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Created the personal wiki page | 1 hour  | Documentation |
+|2|Researched some repositories |30 minutes | Research |
+
+ 
+</details>

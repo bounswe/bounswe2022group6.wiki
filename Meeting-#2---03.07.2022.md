@@ -35,7 +35,7 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creationg of the Communication Page |Berfin Şimşek |08.03.2022 at 10.00   |
+|1|Creating of the Communication Page |Berfin Şimşek |08.03.2022 at 10.00   |
 
 
 

@@ -1,4 +1,5 @@
 # 🏠 [Home](https://github.com/bounswe/bounswe2022group6/wiki)
+- [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan)
 # 👥 Team Members
 - [Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)
 - [Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k)

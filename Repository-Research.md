@@ -56,3 +56,11 @@ Artun Akdogan
 Open source computer vision library, in short OpenCV is a computer vision and ML software library. Needless to say, it is an open source library which contains numerous algorithms that are used in extensive range of sectors for application of AI methods. It has C++, Python and Java interfaces and supports Linux, Windows and MAC OS. Repository is very well planned and contains each and every detail needed to make use of the library in the most efficient manner. Even in depth explanation of simple things like how to create a decent pull request is included in the page. Moreover, documentation and video course support of materials  can be found on the readme page. During my internship in a start-up I made use of the openCV library by using Python for image processing. In short, this repo is very useful for professionals and even newbies. 
 
 Yasir Dikbaş
+
+* # [Go (Programming Language)](https://github.com/golang/go)
+
+Go is a statically typed, compiled, open source programming language that is developed by Google. With Go, it is easier to build simple, reliable, and efficient software.
+
+The main repository of Go is a great example of a typical Github project with informative labels in issues and a detailed wiki page.
+
+Prepared by Aral Dörtoğul

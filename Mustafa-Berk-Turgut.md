@@ -36,4 +36,5 @@ Here you can find some of my accounts:
 |---|---|---|---|---|
 |1|7.03|Organisational|Participated in the team meeting that we scheduled previously to go over and finalize the previously shared action items| 0h35|
 |2|8.03|Homework|Prepared my action summary document that is needed to submit on Moodle| 0h20|
+|3|8.03|Documentation|Took a glance to our group's Wiki and fixed some links in some Wikis including the home page & side bar| 0h15|
 </details>

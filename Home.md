@@ -1,7 +1,7 @@
 # CMPE352 2022 Spring Group 6 Wiki
 
 ## Communication Plan
-We plan to communicate over online or face-to-face meetings on specified dates. More information on [Communication Plan] page.
+We plan to communicate over online or face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
 
 ## Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)

@@ -22,18 +22,18 @@ Here you can find some of my accounts:
 <details>
 <summary><b>28 Feb - 6 Mar </b></summary>
 
-||Date|Task|Duration|
-|---|---|---|---|
-|1|3.03|Participated in the initial team meeting to get to know each other and familiarize with the tools & tasks|1h|
-|2|5.03|Held a meeting with @Hakan Balık to carry out the issue of preparing the README document|0h50|
-|3|6.03|Reviewed some Wikis and built my own page| 0h25|
-|4|6.03|Made repository research and filled in the relevant section on our [page](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#tensorflow) with the information I gathered on Tensorflow from the following resources: Wikipedia, Github, Youtube | 0h30|
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|3.03|Organisational|Participated in the initial team meeting to get to know each other and familiarize with the tools & tasks|1h|
+|2|5.03|Documentation|Held a meeting with @Hakan Balık to carry out the issue of preparing the README document|0h50|
+|3|6.03|Documentation|Reviewed some Wikis and built my own page| 0h25|
+|4|6.03|Research|Made repository research and filled in the relevant section on our [page](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#tensorflow) with the information I gathered on Tensorflow from the following resources: Wikipedia, Github, Youtube | 0h30|
 </details>
 <details>
 <summary><b>7 Mar - 13 Mar </b></summary>
 
-||Date|Task|Duration|
-|---|---|---|---|
-|1|7.03|Participated in the team meeting that we scheduled previously to go over and finalize the previously shared action items| 0h35|
-|2|8.03|Prepared my action summary document that is needed to submit on Moodle| 0h20|
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|7.03|Organisational|Participated in the team meeting that we scheduled previously to go over and finalize the previously shared action items| 0h35|
+|2|8.03|Homework|Prepared my action summary document that is needed to submit on Moodle| 0h20|
 </details>

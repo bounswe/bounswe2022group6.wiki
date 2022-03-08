@@ -25,17 +25,17 @@
 - Group photo for the home page.
 
 ## Discussion
-- Berfin showed us the Assignment#1 layout.
+- [Berfin Şimşek](https://github.com/berfinsimsekk) showed us the Assignment#1 layout.
 - General discussion about last week's assignments.
-- Hakan Balık offered to create a communication page.
-- Berfin Şimşek assigned to Creation of the Communication page.
+- [Hakan Balık](https://github.com/LehabuL) offered to create a communication page.
+- [Alp Eren İnceoğlu](https://github.com/aeren) assigned to Creation of the Communication page.
 - We took a group photo for homepage.
 
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creating a communication plan page|Berfin Şimşek|08.03.2022 at 10.00|
+|1|Creating a communication plan page|Alp Eren İnceoğlu|08.03.2022 at 10.00|
 
 
 

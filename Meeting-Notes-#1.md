@@ -1,5 +1,5 @@
 ## Meeting Details
-📆  Date: 03.05.2022
+📆  Date: 03.03.2022
 
 ⌛   Duration: 18.00-19.05
 

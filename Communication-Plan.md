@@ -1,6 +1,6 @@
 |Communication Method |Frequency |Participants |Purpose |
 |---|---|---|---|
-|Google Meet |Every Thursday between 18.30-19.30 |All team members |Weekly discussions about new or existing issues, work distribution, analysis of previous progress and questions about various tasks.|
+|Google Meet |Every Thursday between 18.00-19.00 |All team members |Weekly discussions about new or existing issues, work distribution, analysis of previous progress and questions about various tasks.|
 |Face-to-face |When all team members are available |All team members |General warm-ups, tracking weekly progress.|
 |Slack |Always |All team members |Important spontaneous conversations, additional information about upcoming meetings.|
 |WhatsApp |Always |All team members |Casual conversation, urgent communication, additional information about meetings.|

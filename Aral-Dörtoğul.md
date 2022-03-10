@@ -22,6 +22,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 |---|---|---|---|
 |1|Created the personal wiki page | 1 hour  | Documentation |
 |2|Researched some repositories |30 minutes | Research |
+|3|Attended group meeting |35 minutes | Meeting |
 
  
 </details>

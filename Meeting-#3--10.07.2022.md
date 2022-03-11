@@ -3,7 +3,7 @@
 
 ⌛   Duration: 18.05-18.46
 
-📍  Location/Platform:Google Meeting
+📍  Location/Platform: Google Meeting
 
 ## Participants
 - [X] [Artun Akdoğan](https://github.com/artun-akdogan)

@@ -20,7 +20,7 @@
 - [X] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-- Decide how to set the requirements.
+- Deciding how to set the requirements.
 - Creation of a Requirements Page.
 
 ## Discussion

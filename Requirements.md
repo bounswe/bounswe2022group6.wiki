@@ -1,0 +1,55 @@
+#  **Requirements**
+## **1. Functional Requirements**
+### 1.1 User Requirements
+<details>
+<summary><b>1.1.1 John Doe</b></summary>
+
+- 1.1.1.1 **<Topic 1>**
+  * 1.1.1.1.1 <Topic 1_Requirement 1>
+  * 1.1.1.1.2 <Topic 1_Requirement 2>
+- 1.1.1.2 **<Topic 2>**
+</details>
+
+<details>
+<summary><b>1.1.2 Jack Doe</b></summary>
+
+- 1.1.2.1 **<Topic 1>**
+- 1.1.2.2 **<Topic 2>**
+</details>
+
+### 1.2 System Requirements
+<details>
+<summary><b>1.2.1 Johnny Doe</b></summary>
+
+- 1.2.1.1 **<Topic 1>**
+  * 1.2.1.1.1 <Topic 1_Requirement 1>
+  * 1.2.1.1.2 <Topic 1_Requirement 2>
+- 1.2.1.2 **<Topic 2>**
+</details>
+
+<details>
+<summary><b>1.2.2 Jet Doe</b></summary>
+
+- 1.2.2.1 **<Topic 1>**
+- 1.2.2.2 **<Topic 2>**
+</details>
+
+## **2. Non - Functional Requirements**
+<details>
+<summary><b>2.1 Jane Doe</b></summary>
+
+- 2.1.1 **<Topic 1>**
+  * 2.1.1.1 <Topic 1_Requirement 1>
+  * 2.1.1.2 <Topic 1_Requirement 2>
+- 2.1.2 **<Topic 2>**
+</details>
+
+<details>
+<summary><b>2.2 Jean Doe</b></summary>
+
+- 2.2.1 **<Topic 1>**
+  * 2.2.1.1 <Topic 1_Requirement 1>
+  * 2.2.1.2 <Topic 1_Requirement 2>
+- 2.2.2 **<Topic 2>**
+  * 2.2.2.1 <Topic 2_Requirement 1>
+</details>

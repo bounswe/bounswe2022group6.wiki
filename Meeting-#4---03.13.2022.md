@@ -1,0 +1,36 @@
+## Meeting Details
+📆  Date: 13.03.2022
+
+⌛   Duration: 19.30-20.xx
+
+📍  Location/Platform: Google Meeting
+
+## Participants
+- [X] [Artun Akdoğan](https://github.com/artun-akdogan)
+- [X] [Hakan Balık](https://github.com/LehabuL)
+- [X] [Ali Kaan Biber](https://github.com/Aliqaan)
+- [X] [Yasir Dikbaş](https://github.com/yasirdikbas)
+- [X] [Aral Dörtoğul](https://github.com/araldortogul)
+- [X] [Hatice Erk](https://github.com/haticerk)
+- [X] [Alp Eren İnceoğlu](https://github.com/aeren)
+- [X] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
+- [X] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
+- [X] [Berfin Şimşek](https://github.com/berfinsimsekk)
+- [X] [Mustafa Berk Turgut](https://github.com/mberkturgut)
+- [X] [Beyza İrem Urhan](https://github.com/iremmer)
+
+## Agenda
+- Sharing our research about project requirements, dbpedia and GDPR/KVKK with the rest of the team
+
+## Discussion
+- 
+
+## Action Items
+|#|Details|Responsible|Due Date|
+|---|---|---|---|
+|1||||
+|2||||
+|3||||
+
+
+

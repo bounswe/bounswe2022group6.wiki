@@ -45,7 +45,7 @@
 |9|Listing privacy requirements. | Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
 |10|Listing of reliability requirements. | Ali Kaan Biber | dd.mm.yyyy at hh.mm |
 |11|Listing of user types. | Alp Eren İnceoğlu | dd.mm.yyyy at hh.mm |
-|12|Listing of interactions in between users. | Mustafa Berk Turgut & ? | dd.mm.yyyy at hh.mm |
+|12|Listing of interactions in between users. | Mustafa Berk Turgut & Yasir Dikbaş | dd.mm.yyyy at hh.mm |
 |13|Listing of interaction of users and forum. | Aral Dörtoğul | dd.mm.yyyy at hh.mm |
 |14|Listing of forum requirements. Recommendation, searching & filtering. | Yusuf Erdem Nacar & Artun Akdoğan | dd.mm.yyyy at hh.mm |
 |15|Listing of chatbot requirements. | | dd.mm.yyyy at hh.mm |

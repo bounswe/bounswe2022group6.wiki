@@ -44,6 +44,7 @@ You can reach me via any of the following channels:
 |2|Investigated previous years' Requirements pages.|Research|1.5 hours||
 |3|Attended [third meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022) where we discussed the project topic and split the work.|Meeting|41 minutes||
 |4|Opened the [Requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) and created a template.|Documentation / Design|45 minutes|[#15](https://github.com/bounswe/bounswe2022group6/issues/15)|
+|5|Created research page for [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot).|Documentation|2 minutes|[#17](https://github.com/bounswe/bounswe2022group6/issues/17)|
 </details>
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

@@ -43,7 +43,8 @@
 |7|Listation of security & response requirements. | Berfin Şimşek | dd.mm.yyyy at hh.mm |
 |8|Listation of availability requirements. | Hatice Erk | dd.mm.yyyy at hh.mm |
 |9|Listation of privacy requirements. | Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
-|10|Listation of reliability requirements. |  | dd.mm.yyyy at hh.mm |
+|10|Listation of reliability requirements. | Ali Kaan Biber | dd.mm.yyyy at hh.mm |
+|11|Listation of user types. | Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 
 
 

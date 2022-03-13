@@ -39,16 +39,16 @@
 |3|Creating a research page for W3C, adding the links |Ali Kaan Biber | dd.mm.yyyy at hh.mm |
 |4|Creating an issue creation guide |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 |5|Finding example texts to be used for the privacy policy. |Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
-|6|Listation of basic functional user requirements. | Hakan Balık | dd.mm.yyyy at hh.mm |
-|7|Listation of security & response requirements. | Berfin Şimşek | dd.mm.yyyy at hh.mm |
-|8|Listation of availability requirements. | Hatice Erk | dd.mm.yyyy at hh.mm |
-|9|Listation of privacy requirements. | Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
-|10|Listation of reliability requirements. | Ali Kaan Biber | dd.mm.yyyy at hh.mm |
-|11|Listation of user types. | Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
-|12|Listation of interactions in between users. | Mustafa Berk Turgut & ? | dd.mm.yyyy at hh.mm |
-|13|Listation of interaction of users and forum. | | dd.mm.yyyy at hh.mm |
-|14|Listation of forum requirements. Recommendation, searching & filtering. | | dd.mm.yyyy at hh.mm |
-|15|Listation of chatbot requirements. | | dd.mm.yyyy at hh.mm |
+|6|Listing basic functional user requirements. | Hakan Balık | dd.mm.yyyy at hh.mm |
+|7|Listing security & response requirements. | Berfin Şimşek | dd.mm.yyyy at hh.mm |
+|8|Listing availability requirements. | Hatice Erk | dd.mm.yyyy at hh.mm |
+|9|Listing privacy requirements. | Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
+|10|Listing of reliability requirements. | Ali Kaan Biber | dd.mm.yyyy at hh.mm |
+|11|Listing of user types. | Alp Eren İnceoğlu | dd.mm.yyyy at hh.mm |
+|12|Listing of interactions in between users. | Mustafa Berk Turgut & ? | dd.mm.yyyy at hh.mm |
+|13|Listing of interaction of users and forum. | | dd.mm.yyyy at hh.mm |
+|14|Listing of forum requirements. Recommendation, searching & filtering. | Yusuf Erdem Nacar & Artun Akdoğan | dd.mm.yyyy at hh.mm |
+|15|Listing of chatbot requirements. | | dd.mm.yyyy at hh.mm |
 
 
 

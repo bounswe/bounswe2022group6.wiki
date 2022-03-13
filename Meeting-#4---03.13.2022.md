@@ -47,7 +47,8 @@
 |11|Listation of user types. | Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 |12|Listation of interactions in between users. | Mustafa Berk Turgut & ? | dd.mm.yyyy at hh.mm |
 |13|Listation of interaction of users and forum. | | dd.mm.yyyy at hh.mm |
-|14|Listation of forum requirements. | | dd.mm.yyyy at hh.mm |
+|14|Listation of forum requirements. Recommendation, searching & filtering. | | dd.mm.yyyy at hh.mm |
+|15|Listation of chatbot requirements. | | dd.mm.yyyy at hh.mm |
 
 
 

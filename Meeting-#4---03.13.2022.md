@@ -36,6 +36,9 @@
 |1|Creating a research page for dbpedia that more research can be added into |Yusuf Erdem Nacar | Done at the meeting |
 |2|Creating a page for the questions about the project to be asked to the TA's, adding the link to the relevant discussion item | Hakan Balık | dd.mm.yyyy at hh.mm |
 |3|Creating a research page for W3C, adding the links |Ali Kaan Biber | dd.mm.yyyy at hh.mm |
+|4|Creating an issue creation guide |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
+|5|Finding example texts to be used for the privacy policy. |Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
+
 
 
 

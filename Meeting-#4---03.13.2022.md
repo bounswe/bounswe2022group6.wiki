@@ -25,14 +25,14 @@
 - Creating and assigning issues from the action items.
 
 ## Discussion
-- Some topics to be discussed in the customer meetings are determined [here](link)
+- Some topics to be discussed in the customer meetings are determined [here](link by Hakan Balık)
 - Points about the scope of the user data sharing is discussed: filters should be used to ensure only the specified type of data to be shared by the user.
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
 |1|Creating a research page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
-|2|Creating a page for the questions about the project to be asked to the TA's | Hakan Balık | dd.mm.yyyy at hh.mm |
+|2|Creating a page for the questions about the project to be asked to the TA's, adding the link to the relevant discussion item | Hakan Balık | dd.mm.yyyy at hh.mm |
 |3|Creating a research page for W3C, adding the links |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 
 

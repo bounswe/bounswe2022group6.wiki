@@ -29,26 +29,26 @@
 - Points about the scope of the user data sharing is discussed: filters should be used to ensure only the specified type of data to be shared by the user.
 - The outline how to document the research is determined: An overview of the research done and how will it affect the project, Related requirements
 - The form of creating issues is determined: "...ing" will be used
-- Functional requirements are shared among the team members
+- Functional requirements are shared among the team members. Everyone will open an issue on their behalf.
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
 |1|Creating a research page for dbpedia that more research can be added into |Yusuf Erdem Nacar | Done at the meeting |
 |2|Creating a page for the questions about the project to be asked to the TA's, adding the link to the relevant discussion item | Hakan Balık | dd.mm.yyyy at hh.mm |
-|3|Creating a research page for W3C, adding the links |Ali Kaan Biber | dd.mm.yyyy at hh.mm |
-|4|Creating an issue creation guide |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
-|5|Finding example texts to be used for the privacy policy. |Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
-|6|Listing basic functional user requirements. | Hakan Balık | dd.mm.yyyy at hh.mm |
-|7|Listing security & response requirements. | Berfin Şimşek | dd.mm.yyyy at hh.mm |
-|8|Listing availability requirements. | Hatice Erk | dd.mm.yyyy at hh.mm |
-|9|Listing privacy requirements. | Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
-|10|Listing of reliability requirements. | Ali Kaan Biber | dd.mm.yyyy at hh.mm |
-|11|Listing of user types. | Alp Eren İnceoğlu | dd.mm.yyyy at hh.mm |
-|12|Listing of interactions in between users. | Mustafa Berk Turgut & Yasir Dikbaş | dd.mm.yyyy at hh.mm |
-|13|Listing of interaction of users and forum. | Aral Dörtoğul | dd.mm.yyyy at hh.mm |
-|14|Listing of forum requirements. Recommendation, searching & filtering. | Yusuf Erdem Nacar & Artun Akdoğan | dd.mm.yyyy at hh.mm |
-|15|Listing of chatbot requirements. | Bedirhan Pamukçuoğlu | dd.mm.yyyy at hh.mm |
+|3|Creating a research page for W3C, adding the links |Ali Kaan Biber | Mar 15 at 08.00 |
+|4|Creating an issue creation guide |Yusuf Erdem Nacar | Mar 15 at 08.00 |
+|5|Finding example texts to be used for the privacy policy. |Beyza İrem Urhan | Mar 15 at 08.00 |
+|6|Listing basic functional user requirements. | Hakan Balık | Mar 15 at 08.00 |
+|7|Listing security & response requirements. | Berfin Şimşek | Mar 15 at 08.00 |
+|8|Listing availability requirements. | Hatice Erk | Mar 15 at 08.00 |
+|9|Listing privacy requirements. | Beyza İrem Urhan | Mar 15 at 08.00 |
+|10|Listing of reliability requirements. | Ali Kaan Biber | Mar 15 at 08.00 |
+|11|Listing of user types. | Alp Eren İnceoğlu | Mar 15 at 08.00 |
+|12|Listing of interactions in between users. | Mustafa Berk Turgut & Yasir Dikbaş | Mar 15 at 08.00m |
+|13|Listing of interaction of users and forum. | Aral Dörtoğul | Mar 15 at 08.00 |
+|14|Listing of forum requirements. Recommendation, searching & filtering. | Yusuf Erdem Nacar & Artun Akdoğan | Mar 15 at 08.00 |
+|15|Listing of chatbot requirements. | Bedirhan Pamukçuoğlu | Mar 15 at 08.00 |
 
 
 

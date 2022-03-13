@@ -25,7 +25,7 @@
 - Creating and assigning issues from the action items.
 
 ## Discussion
-- Some topics to be discussed in the customer meetings are determined [here](link by Hakan Balık)
+- Some topics to be discussed in the customer meetings are determined [here](link to be added by Hakan Balık)
 - Points about the scope of the user data sharing is discussed: filters should be used to ensure only the specified type of data to be shared by the user.
 
 ## Action Items

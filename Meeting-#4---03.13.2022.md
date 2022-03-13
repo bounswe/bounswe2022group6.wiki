@@ -45,7 +45,7 @@
 |9|Listing privacy requirements. | Beyza İrem Urhan | Mar 15 at 08.00 |
 |10|Listing of reliability requirements. | Ali Kaan Biber | Mar 15 at 08.00 |
 |11|Listing of user types. | Alp Eren İnceoğlu | Mar 15 at 08.00 |
-|12|Listing of interactions in between users. | Mustafa Berk Turgut & Yasir Dikbaş | Mar 15 at 08.00m |
+|12|Listing of interactions in between users. | Mustafa Berk Turgut & Yasir Dikbaş | Mar 15 at 08.00 |
 |13|Listing of interaction of users and forum. | Aral Dörtoğul | Mar 15 at 08.00 |
 |14|Listing of forum requirements. Recommendation, searching & filtering. | Yusuf Erdem Nacar & Artun Akdoğan | Mar 15 at 08.00 |
 |15|Listing of chatbot requirements. | Bedirhan Pamukçuoğlu | Mar 15 at 08.00 |

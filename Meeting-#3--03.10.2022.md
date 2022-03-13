@@ -31,7 +31,7 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creating a Requirements Page |Everyone |12.03.2022 at 14.00 |
+|1|Filling in the Requirements Page |Everyone |12.03.2022 at 14.00 |
 |2|Searching for similar projects|Everyone|13.03.2022 at 17.00 |
 |3|Search about KVKK and write the results in the Requirements Page |Mustafa Berk Turgut, Yasir Dikbaş, Beyza İrem Urhan |13.03.2022 at 17.00|
 |4|Search about Chatbot and write the results in the Requirements Page |Hakan Balık, Aral Dörtoğlu, Artun Akdoğan |13.03.2022 at 17.00|

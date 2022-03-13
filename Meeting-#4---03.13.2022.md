@@ -20,7 +20,8 @@
 - [X] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-- Sharing our research about project requirements, DBPedia and GDPR/KVKK with the rest of the team
+- Sharing our research about project requirements, DBPedia, W3C, and GDPR/KVKK with the rest of the team.
+- Determining the unclear points to be asked to the TA's.
 
 ## Discussion
 - Some topics to be discussed in the customer meetings are determined [here](link)

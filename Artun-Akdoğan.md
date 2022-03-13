@@ -1,4 +1,4 @@
-My name is Artun and I am a junior computer engineering student at Bogazici University. This is my personal Wiki page for CmpE352.
+My name is Artun and I am a junior computer engineering student at Bogazici University. This is my personal Wiki page for CmpE 352 / 451.
 
 ## Programming Languages
 * C/C++

@@ -22,6 +22,7 @@
 ## Agenda
 - Sharing our research about project requirements, DBPedia,  Chatbot, W3C, and GDPR/KVKK with the rest of the team.
 - Determining the unclear points to be asked to the TA's.
+- Creating and assigning issues from the action items.
 
 ## Discussion
 - Some topics to be discussed in the customer meetings are determined [here](link)

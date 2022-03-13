@@ -1,6 +1,5 @@
-#  **Requirements**
-## **1. Functional Requirements**
-### 1.1 User Requirements
+# **1. Functional Requirements**
+## 1.1 User Requirements
 <details>
 <summary><b>1.1.1 John Doe</b></summary>
 
@@ -17,7 +16,7 @@
 - 1.1.2.2 **<Topic 2>**
 </details>
 
-### 1.2 System Requirements
+## 1.2 System Requirements
 <details>
 <summary><b>1.2.1 Johnny Doe</b></summary>
 
@@ -34,7 +33,7 @@
 - 1.2.2.2 **<Topic 2>**
 </details>
 
-## **2. Non - Functional Requirements**
+# **2. Non - Functional Requirements**
 <details>
 <summary><b>2.1 Jane Doe</b></summary>
 

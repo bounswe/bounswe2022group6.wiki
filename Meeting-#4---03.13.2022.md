@@ -28,7 +28,7 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1||||
+|1|Creating a page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm|
 |2||||
 |3||||
 

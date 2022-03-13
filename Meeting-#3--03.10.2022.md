@@ -34,7 +34,7 @@
 |1|Filling in the Requirements Page |Everyone |12.03.2022 at 14.00 |
 |2|Searching for similar projects|Everyone|13.03.2022 at 17.00 |
 |3|Search about KVKK and write the results in the Requirements Page |Mustafa Berk Turgut, Yasir Dikbaş, Beyza İrem Urhan |13.03.2022 at 17.00|
-|4|Search about Chatbot and write the results in the Requirements Page |Hakan Balık, Aral Dörtoğlu, Artun Akdoğan |13.03.2022 at 17.00|
+|4|Search about Chatbot and write the results in the Requirements Page |Hakan Balık, Aral Dörtoğul, Artun Akdoğan |13.03.2022 at 17.00|
 |5|Search about dbpedia and write the results in the Requirements Page |Yusuf Erdem Nacar, Berfin Şimşek, Hatice Erk |13.03.2022 at 17.00|
 |6|Search about W3C and write the results in the Requirements Page |Alp Eren İnceoğlu, Ali Kaan Biber, Ramazan Bedirhan Pamukçuoğlu |13.03.2022 at 17.00|
 

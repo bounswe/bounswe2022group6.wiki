@@ -38,5 +38,5 @@ Here you can find some of my accounts:
 |2|8.03|Homework|Prepared my action summary document that is needed to submit on Moodle| 0h20|
 |3|8.03|Documentation|Took a glance to our group's Wiki and fixed some links in some Wikis including the home page & side bar| 0h15|
 |4|10.03|Organisational|Participated in the regular weekly team meeting, we discussed the best practices that were told by the TA's in the PS and how to implement them| 0h50|
-|5|13.03|Organisational|Participated in and took the notes for the team discussion meeting, xxx| 0h50|
+|5|13.03|Organisational|Participated in and took the meeting notes for the team discussion meeting.| 2h10|
 </details>

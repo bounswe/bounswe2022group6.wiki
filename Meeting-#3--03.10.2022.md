@@ -1,5 +1,5 @@
 ## Meeting Details
-📆  Date: 10.07.2022
+📆  Date: 03.10.2022
 
 ⌛   Duration: 18.05-18.46
 

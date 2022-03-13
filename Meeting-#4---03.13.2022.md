@@ -1,7 +1,7 @@
 ## Meeting Details
 📆  Date: 13.03.2022
 
-⌛   Duration: 19.35-21.42
+⌛   Duration: 19.35-21.43
 
 📍  Location/Platform: Google Meeting
 

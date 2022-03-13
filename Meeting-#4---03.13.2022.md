@@ -31,9 +31,9 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creating a research page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
+|1|Creating a research page for dbpedia that more research can be added into |Yusuf Erdem Nacar | Done at the meeting |
 |2|Creating a page for the questions about the project to be asked to the TA's, adding the link to the relevant discussion item | Hakan Balık | dd.mm.yyyy at hh.mm |
-|3|Creating a research page for W3C, adding the links |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
+|3|Creating a research page for W3C, adding the links |Ali Kaan Biber | dd.mm.yyyy at hh.mm |
 
 
 

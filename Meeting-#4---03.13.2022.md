@@ -28,8 +28,8 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creating a page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm|
-|2||||
+|1|Creating a page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
+|2|Creating a page for the questions about the project to be asked to the TA's | Hakan Balık | dd.mm.yyyy at hh.mm |
 |3||||
 
 

@@ -23,7 +23,7 @@
 - Sharing our research about project requirements, dbpedia and GDPR/KVKK with the rest of the team
 
 ## Discussion
-- Yusuf Erdem Nacar raised a question to be asked in the customer meeting: Will the illness labels be automated or manually entered?
+- Some topics to be discussed in the customer meetings are determined [here](link)
 
 ## Action Items
 |#|Details|Responsible|Due Date|

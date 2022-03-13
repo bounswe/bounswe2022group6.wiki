@@ -25,3 +25,4 @@
 
 # 🔬 Research
 - [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)
+- [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy)

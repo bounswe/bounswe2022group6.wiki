@@ -64,3 +64,11 @@ Go is a statically typed, compiled, open source programming language that is dev
 The main repository of Go is a great example of a typical Github project with informative labels in issues and a detailed wiki page.
 
 Prepared by Aral Dörtoğul
+
+* # [Luckysheet](https://github.com/mengshukeji/Luckysheet)
+
+Luckysheet is an online spreadsheet which is developed to do everything Excel can do with multiple improvements and additions that come with it's open source nature. the main reason this interested me was because of this somewhat monopoly Microsoft Office holds in a huge part of apps, which I believe had some negative effects on the natural progression in this part of technology. Therefore, how people are trying to make a fully sufficient replacements are important.
+
+The language used most in this project is JavaScript, which is a great for web-development. Other than that, the GitHub repository is informative and simplistic enough to provide the important links and details without drowning you in unnecessary parts.
+
+Alp Eren İnceoğlu

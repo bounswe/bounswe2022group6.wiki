@@ -29,6 +29,7 @@
 - Points about the scope of the user data sharing is discussed: filters should be used to ensure only the specified type of data to be shared by the user.
 - The outline how to document the research is determined: An overview of the research done and how will it affect the project, Related requirements
 - The form of creating issues is determined: "...ing" will be used
+- Functional requirements are shared among the team members
 
 ## Action Items
 |#|Details|Responsible|Due Date|
@@ -38,6 +39,11 @@
 |3|Creating a research page for W3C, adding the links |Ali Kaan Biber | dd.mm.yyyy at hh.mm |
 |4|Creating an issue creation guide |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 |5|Finding example texts to be used for the privacy policy. |Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
+|6|Listation of basic functional user requirements. | Hakan Balık | dd.mm.yyyy at hh.mm |
+|7|Listation of security & response requirements. | Berfin Şimşek | dd.mm.yyyy at hh.mm |
+|8|Listation of availability requirements. | Hatice Erk | dd.mm.yyyy at hh.mm |
+|9|Listation of privacy requirements. | Beyza İrem Urhan | dd.mm.yyyy at hh.mm |
+|10|Listation of reliability requirements. |  | dd.mm.yyyy at hh.mm |
 
 
 

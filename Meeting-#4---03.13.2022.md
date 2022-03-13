@@ -20,7 +20,7 @@
 - [X] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-- Sharing our research about project requirements, DBPedia,  Chatbot, W3C, and GDPR/KVKK with the rest of the team.
+- Sharing our research about project requirements, [DBPedia](https://github.com/bounswe/bounswe2022group6/wiki/DBpedia),  [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot), W3C, and [GDPR/KVKK](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy) with the rest of the team.
 - Determining the unclear points to be asked to the TA's.
 - Creating and assigning issues from the action items.
 
@@ -30,9 +30,9 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Creating a page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
+|1|Creating a research page for dbpedia that more research can be added into |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 |2|Creating a page for the questions about the project to be asked to the TA's | Hakan Balık | dd.mm.yyyy at hh.mm |
-|3||||
+|3|Creating a research page for W3C, adding the links |Yusuf Erdem Nacar | dd.mm.yyyy at hh.mm |
 
 
 

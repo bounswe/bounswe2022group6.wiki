@@ -120,12 +120,11 @@
 - **2.4.3.** The server shall scale when needed.
 </details>
 
+<details>
 <summary><b>2.5 Privacy</b></summary>
 
 - **2.5.1.** The system shall store the data securely.
 - **2.5.2.** The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, whom it will be shared with. 
 
 </details>
-
-
 

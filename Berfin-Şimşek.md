@@ -26,6 +26,20 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
  
 </details>
 
+<details>
+<summary>Week 2</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched DBpedia | 1 hour  |Research|
+|2|Researched previous repositories to see some example requirements |1 hour |Research|
+|3|Researched websites' security policies |30 minutes |Research|
+|4|Listed security and response requirements of the project| 30 minutes |Documentation|
+
+
+ 
+</details>
+
 
 ***
 

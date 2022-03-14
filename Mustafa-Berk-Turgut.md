@@ -47,6 +47,6 @@ Here you can find some of my accounts:
 
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
-|1|14.03|Research |Determined and wrote down user requirements for the project under the [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) of the Functional Requirements page.| 0h20|
+|1|14.03|Research |Determined, sorted and wrote down the user requirements for the project under the [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) of the Functional Requirements page.| 0h35|
 |2|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|Reviewing
 </details>

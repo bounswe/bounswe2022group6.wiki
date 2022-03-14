@@ -20,7 +20,6 @@
   * 1.1.2.1.6 The range of file type and size that can be posted by the users shall be restricted (such as jpg, pdf, mp4, max size: 50MB)
   * 1.1.2.1.7 Users shall be verified by uploading their ID and checked by an admin before being able to post an experience in the forum.
 
-  * 1.1.2.1.2 <Topic 1_Requirement 2>
 - 1.1.2.2 **<Topic 2>**
 </details>
 

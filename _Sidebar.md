@@ -29,3 +29,4 @@
 - [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot)
 - [DBpedia](https://github.com/bounswe/bounswe2022group6/wiki/DBpedia)
 - [W3C](https://github.com/bounswe/bounswe2022group6/wiki/W3C)
+- [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions)

@@ -33,7 +33,7 @@
   * 1.2.1.1.2 Each post shall have a type. The types should be “Experience”, “Question” or “Advice”.
   * 1.2.1.1.3 The users shall be able to add geolocation information to their posts.
   * 1.2.1.1.4 Users shall be able to edit or delete their own posts.
-  * 1.2.1.1.5 Editing an existing post should require a confirmation from the admins to prevent malicious intent.
+  * 1.2.1.1.5 Editing an existing post should require confirmation from the admins to prevent malicious intent.
   * 1.2.1.1.6 Users shall be able to add documents/images/videos to their posts via an add button.
   * 1.2.1.1.7 The addition of a document/image/video shall require a confirmation from the admins to prevent the posting of content that may be harmful.
 
@@ -81,7 +81,7 @@
 <details>
 <summary><b>2.1 Security</b></summary>
 
-- **2.1.1** Two-factor authentication should be used for users who tries to log-in their accounts.
+- **2.1.1** Two-factor authentication should be used for users who try to log in to their accounts.
 
 - **2.1.2** The system shall regularly check for malware.
 
@@ -96,7 +96,7 @@
 
 <summary><b>2.2 Response</b></summary>
 
-- **2.2.1**  A request made to the server should be responded in no more than 5 seconds.
+- **2.2.1**  A request made to the server should be responded to in no more than 5 seconds.
 
 </details>
 
@@ -104,7 +104,7 @@
 
 <summary><b>2.3 Availability </b></summary>
 
-- **2.3.1.** The application shall be available as a native web site via modern web browsers.
+- **2.3.1.** The application shall be available as a native website via modern web browsers.
 - **2.3.2.** The application shall be available as a native mobile application on Android platforms.
 - **2.3.3.** The application shall be dockerized.
 - **2.3.4.** The application shall be deployable to a configurable server.
@@ -119,5 +119,13 @@
 - **2.4.2.** The application shall be portable and have a dedicated server.
 - **2.4.3.** The server shall scale when needed.
 </details>
+
+<summary><b>2.5 Privacy</b></summary>
+
+- **2.5.1.** The system shall store the data securely.
+- **2.5.2.** The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, whom it will be shared with. 
+
+</details>
+
 
 

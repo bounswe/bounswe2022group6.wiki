@@ -21,3 +21,16 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |3|Learned Markdown | Research |20 min|
 |4|Searched some repos on Github and explained one for favourite repos page| Research| 40 min|
 </details>
+
+<details>
+<summary><b>Week 2 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022) | Meeting| 35 min|
+|2|Attended [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022) | Meeting| 40 min|
+|3|Researched on W3C Web Annotation | Research|60 min|
+|4|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022) | Meeting| 130 min|
+|5|Listed [Reliability Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non---functional-requirements) under the Non-Functional Requirements of the project| Documentation| 30 min|
+</details>
+

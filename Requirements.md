@@ -65,3 +65,14 @@
 - **2.2.1**  A request made to the server should be responded in no more than 5 seconds.
 
 </details>
+
+<details>
+
+<summary><b>2.3 Availability </b></summary>
+
+- **2.3.1.** The application shall be available as a native web site via modern web browsers.
+- **2.3.2.** The application shall be available as a native mobile application on Android platforms.
+- **2.3.3.** The application shall be dockerized.
+- **2.3.4.** The application shall be deployable to a configurable server.
+- **2.3.5.** The application shall support the English characters.
+</details>

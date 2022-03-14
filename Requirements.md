@@ -1,7 +1,7 @@
 # **1. Functional Requirements**
 ## 1.1 User Requirements
 <details>
-<summary><b>1.1.1 John Doe</b></summary>
+<summary><b>1.1.1 Interactions In Betweeen The Users and Forum</b></summary>
 
 - 1.1.1.1 **<Topic 1>**
   * 1.1.1.1.1 <Topic 1_Requirement 1>
@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary><b>1.1.2 Jack Doe</b></summary>
+<summary><b>1.1.2 Interactions In Betweeen The Users</b></summary>
 
 - 1.1.2.1 **<Topic 1>**
 - 1.1.2.2 **<Topic 2>**

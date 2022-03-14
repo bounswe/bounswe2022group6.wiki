@@ -45,20 +45,23 @@
 
 # **2. Non - Functional Requirements**
 <details>
-<summary><b>2.1 Jane Doe</b></summary>
+<summary><b>2.1 Security</b></summary>
 
-- 2.1.1 **<Topic 1>**
-  * 2.1.1.1 <Topic 1_Requirement 1>
-  * 2.1.1.2 <Topic 1_Requirement 2>
-- 2.1.2 **<Topic 2>**
+- **2.1.1** Two-factor authentication should be used for users who tries to log-in their accounts.
+
+- **2.1.2** The system shall regularly check for malware.
+
+- **2.1.3** Interactions in the website shall use SSL technology.
+
+- **2.1.4** The system shall use the HTTPS protocol.
+
+- **2.1.5** Users' personal information should be hidden to other members.
 </details>
 
 <details>
-<summary><b>2.2 Jean Doe</b></summary>
 
-- 2.2.1 **<Topic 1>**
-  * 2.2.1.1 <Topic 1_Requirement 1>
-  * 2.2.1.2 <Topic 1_Requirement 2>
-- 2.2.2 **<Topic 2>**
-  * 2.2.2.1 <Topic 2_Requirement 1>
+<summary><b>2.2 Response</b></summary>
+
+- **2.2.1**  A request made to the server should be responded in no more than 5 seconds.
+
 </details>

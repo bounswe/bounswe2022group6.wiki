@@ -40,12 +40,14 @@ You can reach me via any of the following channels:
 
 ||Task|Type of Work|Duration|ID|
 |---|---|---|---|---|
-|1|Attended [second meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022) where we overviewed the processes.|Meeting|35 minutes||
-|2|Investigated previous years' Requirements pages.|Research|1.5 hours||
-|3|Attended [third meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022) where we discussed the project topic and split the work.|Meeting|41 minutes||
+|1|Attended [Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022) where we overviewed the processes.|Meeting|35 minutes|-|
+|2|Investigated previous years' Requirements pages.|Research|1.5 hours|-|
+|3|Attended [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022) where we discussed the project topic and split the work.|Meeting|41 minutes|-|
 |4|Opened the [Requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) and created a template.|Documentation / Design|45 minutes|[#15](https://github.com/bounswe/bounswe2022group6/issues/15)|
 |5|Created research page for [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot).|Documentation|2 minutes|[#17](https://github.com/bounswe/bounswe2022group6/issues/17)|
 |6|Added some new links under existing topics in Wiki [Home Page](https://github.com/bounswe/bounswe2022group6/wiki).|Docmentation|10 minutes|-|
+|7|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022), where we shared our research results and decided to split [Requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) work.|Meeting|2 hours 10 minutes|-|
+|8|Created [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions) page and filled it with our initial questions.|Documentation|35 minutes|[#21](https://github.com/bounswe/bounswe2022group6/issues/21)|
 </details>
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

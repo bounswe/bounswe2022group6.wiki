@@ -110,3 +110,14 @@
 - **2.3.4.** The application shall be deployable to a configurable server.
 - **2.3.5.** The application shall support the English characters.
 </details>
+
+<details>
+
+<summary><b>2.4 Reliability</b></summary>
+
+- **2.4.1.** The system shall always run if not intentionally shut down.
+- **2.4.2.** The application shall be portable and have a dedicated server.
+- **2.4.3.** The server shall scale when needed.
+</details>
+
+

@@ -1,19 +1,27 @@
 # **1. Functional Requirements**
 ## 1.1 User Requirements
+
 <details>
-<summary><b>1.1.1 Interactions In Betweeen The Users and Forum</b></summary>
+<summary><b>1.1.1 Basics </b></summary>
 
 - 1.1.1.1 **<Topic 1>**
-  * 1.1.1.1.1 <Topic 1_Requirement 1>
-  * 1.1.1.1.2 <Topic 1_Requirement 2>
-- 1.1.1.2 **<Topic 2>**
+
 </details>
 
 <details>
-<summary><b>1.1.2 Interactions In Betweeen The Users</b></summary>
+<summary><b>1.1.2 Interactions In Betweeen The Users and Forum</b></summary>
 
 - 1.1.2.1 **<Topic 1>**
+  * 1.1.2.1.1 <Topic 1_Requirement 1>
+  * 1.1.2.1.2 <Topic 1_Requirement 2>
 - 1.1.2.2 **<Topic 2>**
+</details>
+
+<details>
+<summary><b>1.1.3 Interactions In Betweeen The Users</b></summary>
+
+- 1.1.3.1 **<Topic 1>**
+- 1.1.3.2 **<Topic 2>**
 </details>
 
 ## 1.2 System Requirements

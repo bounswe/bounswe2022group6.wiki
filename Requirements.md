@@ -2,7 +2,7 @@
 ## 1.1 User Requirements
 
 <details>
-<summary><b>1.1.1 Basics </b></summary>
+<summary><b> 1.1.1 Basics </b></summary>
 
 - 1.1.1.1 **<Topic 1>**
 
@@ -28,13 +28,47 @@
 <details>
 <summary><b>1.2.1 Forum Requirements</b></summary>
 
-- 1.2.1.1 **Recommendation**
-  * 1.2.1.1.1 <Requirement 1>
-- 1.2.1.2 **Searching**
-  * 1.2.1.2.1 <Requirement 2>
-- 1.2.1.3 **Filtering**
-  * 1.2.1.3.1 <Requirement 3>
+* **1.2.1.1 Thread/Post Creation/Editing/Deletion**
+  * 1.2.1.1.1 Users shall be able to create posts/threads on the forum.
+  * 1.2.1.1.2 Each post shall have a type. The types should be “Experience”, “Question” or “Advice”.
+  * 1.2.1.1.3 The users shall be able to add geolocation information to their posts.
+  * 1.2.1.1.4 Users shall be able to edit or delete their own posts.
+  * 1.2.1.1.5 Editing an existing post should require a confirmation from the admins to prevent malicious intent.
+  * 1.2.1.1.6 Users shall be able to add documents/images/videos to their posts via an add button.
+  * 1.2.1.1.7 The addition of a document/image/video shall require a confirmation from the admins to prevent the posting of content that may be harmful.
+
+* **1.2.1.2 Advice Reliability**
+  * 1.2.1.2.1 Creating a post with the type “Advice” should be exclusive to doctor-type users.
+  * 1.2.1.2.2 Doctors should have a “Verified” banner to be separated from regular users.
+
+* **1.2.1.3 Searching**
+  * 1.2.1.3.1 There shall be a search bar where you can select labels from three categories, symptoms, diseases, and drugs. These labels shall be taken from a medical ontology and categorized accordingly.
+  * 1.2.1.3.2 The search bar shall allow searching by the post type.
+  * 1.2.1.3.3 The search bar shall allow searching by location.
+  * 1.2.1.3.4 The search bar shall allow multiple selections of labels from each category.
+  * 1.2.1.3.5 The results of a search shall be sorted by date or relevancy.
+
+* **1.2.1.4 Filtering**
+  * 1.2.1.4.1 There shall be a function to delete/block texts that includes blacklisted keywords.
+  * 1.2.1.4.2 There shall be a page to add keywords to the blacklist.
+  * 1.2.1.4.3 This function should be optimal and fast enough to not block other operations.
+  * 1.2.1.4.4 Admins shall be able to review blocked texts and restore them if necessary.
+
+* **1.2.1.5 Post/Thread Recommendation**
+  * 1.2.1.5.1 When searching with a given set of labels, there shall be a recommended post/thread along with the search results.
+  * 1.2.1.5.2 Deciding what to recommend shall be determined by the relational structure of the ontology that is used.
+  * 1.2.1.5.3 Recommended post/thread does not have to have all of the labels that are being searched.
+  * 1.2.1.5.4 Recommended posts/threads should be chosen from the most visited/used/commented-on posts/threads.
+
+* **1.2.1.6 Report System**
+  * 1.2.1.6.1 Users shall be able to report any post/thread.
+  * 1.2.1.6.2 There shall be a categorization system from which the users can select why they are reporting content.
+  * 1.2.1.6.3 There shall be an additional text box to further elaborate a report.
+  * 1.2.1.6.4 There shall be a system exclusive to doctor-type users and admins where they can discuss reported content.
+  * 1.2.1.6.5 Admins shall be able to remove a published text if necessary.
 </details>
+
+
 
 <details>
 <summary><b>1.2.2 Jet Doe</b></summary>

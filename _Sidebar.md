@@ -1,6 +1,5 @@
 # 🏠 [Home](https://github.com/bounswe/bounswe2022group6/wiki)
 - [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan)
-- [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions)
 
 # 👥 Team Members
 - [Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)

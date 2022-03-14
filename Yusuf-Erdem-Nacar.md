@@ -26,3 +26,17 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Attending the review meeting|Communication|30 minutes|
 
 </details>
+
+<details>
+<summary>Week #2</summary>
+
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending the weekly meeting|Communication|40 minutes|
+|Researcing about DBpedia and other ontologies|Research|1 hour 15 minutes|
+|Reporting findings about DBpedia|Documentation|15 minutes|
+|Attending the review meeting|Communication|2 hours 15 minutes|
+|Filling the forum requirements part of the requirements page|Documentation|30 minutes|
+|Editing type-of-work labels|Issue related|5 minutes|
+
+</details>

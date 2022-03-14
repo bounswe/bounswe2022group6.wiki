@@ -25,7 +25,7 @@
 - Creating and assigning issues from the action items.
 
 ## Discussion
-- Some topics to be discussed in the customer meetings are determined [here](link to be added by Hakan Balık)
+- Some topics to be discussed in the customer meetings are determined [here](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions).
 - Points about the scope of the user data sharing is discussed: filters should be used to ensure only the specified type of data to be shared by the user.
 - The outline how to document the research is determined: An overview of the research done and how will it affect the project, Related requirements
 - The form of creating issues is determined: "...ing" will be used

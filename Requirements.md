@@ -18,12 +18,14 @@
 
 ## 1.2 System Requirements
 <details>
-<summary><b>1.2.1 Johnny Doe</b></summary>
+<summary><b>1.2.1 Forum Requirements</b></summary>
 
-- 1.2.1.1 **<Topic 1>**
-  * 1.2.1.1.1 <Topic 1_Requirement 1>
-  * 1.2.1.1.2 <Topic 1_Requirement 2>
-- 1.2.1.2 **<Topic 2>**
+- 1.2.1.1 **Recommendation**
+  * 1.2.1.1.1 <Requirement 1>
+- 1.2.1.2 **Searching**
+  * 1.2.1.2.1 <Requirement 2>
+- 1.2.1.3 **Filtering**
+  * 1.2.1.3.1 <Requirement 3>
 </details>
 
 <details>

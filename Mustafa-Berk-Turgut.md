@@ -29,6 +29,7 @@ Here you can find some of my accounts:
 |3|6.03|Documentation|Reviewed some Wikis and built my own page| 0h25|
 |4|6.03|Research|Made repository research and filled in the relevant section on our [page](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#tensorflow) with the information I gathered on Tensorflow from the following resources: Wikipedia, Github, Youtube | 0h30|
 </details>
+
 <details>
 <summary><b>7 Mar - 13 Mar </b></summary>
 
@@ -41,11 +42,11 @@ Here you can find some of my accounts:
 |5|13.03|Organisational|Participated in and took the meeting notes for the team discussion meeting.| 2h10|
 </details>
 
+<details>
 <summary><b>14 Mar - 21 Mar </b></summary>
 
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|14.03|Research |Determined and wrote down user requirements for the project under the [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) of the Functional Requirements page.| 0h20|
-|1|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|Reviewing
-
+|2|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|Reviewing
 </details>

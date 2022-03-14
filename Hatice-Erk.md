@@ -19,9 +19,10 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
-|1|Created the personal wiki page |1 hour  | Documentation |
-|2|Documented the first meeting notes  |1 hour | Documentation |
-|3|Researched some repositories |30 minutes | Research |
+|1|Created the personal wiki page. |1 hour  | Documentation |
+|2|Documented the first meeting notes.  |1 hour | Documentation |
+|3|Researched some repositories. |30 minutes | Research |
+|4|Created priority related labels. |5 minutes | Design |
 
  
 </details>

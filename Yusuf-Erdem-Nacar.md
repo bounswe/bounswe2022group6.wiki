@@ -36,7 +36,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Researcing about DBpedia and other ontologies|Research|1 hour 15 minutes|
 |Reporting findings about DBpedia|Documentation|15 minutes|
 |Attending the review meeting|Communication|2 hours 15 minutes|
-|Filling the forum requirements part of the requirements page|Documentation|30 minutes|
+|Filling the forum requirements part of the requirements page|Documentation|1 hour|
 |Editing type-of-work labels|Issue related|5 minutes|
 
 </details>

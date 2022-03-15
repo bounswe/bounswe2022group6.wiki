@@ -111,10 +111,12 @@
 
 
 <details>
-<summary><b>1.2.2 Jet Doe</b></summary>
+<summary><b>1.2.2 ChatBot Requirements</b></summary>
 
-- 1.2.2.1 **<Topic 1>**
-- 1.2.2.2 **<Topic 2>**
+- 1.2.2.1 User should be verified by an admin to use chatbot.
+- 1.2.2.2 User shall be able to ask questions any time.
+- 1.2.2.3 There shall be some quick questions gathered by frequently asked questions.
+- 1.2.2.4 There shall be a notification system to notify related users in case of emergency.
 </details>
 
 # **2. Non - Functional Requirements**

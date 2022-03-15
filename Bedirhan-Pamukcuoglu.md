@@ -23,6 +23,17 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 |4|Helped Nacar to create SideBar |~1 hour  |Documentation|
 |5|Took the notes during the meeting and created the Meeting Notes#2  |~1 hour |Documentation|
 |6|Look around for the cool repositories |~30 minutes |Research|
+</details>
 
+<details>
+<summary>Week 2</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Search about the w3c  |~30 minutes  |Research|
+|2|Search about the similar projects on AppStore  |~60 minutes  |Research|
+|3|Listing ChatBot requirements |~30 minutes |Documentation|
+|4|Attending to the weekly meeting |~30 minutes |Communication|
+|5|Attending to the review meeting |~30 minutes |Communication|
  
 </details>

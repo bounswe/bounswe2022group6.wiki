@@ -23,4 +23,6 @@ Here are our the questions that needs to be clarified by the customer.
 
 7. Should we enforce users to type only ASCII characters, or anything is fine?
 
+8. Will there be follow or connecting structure?
+
 </details>

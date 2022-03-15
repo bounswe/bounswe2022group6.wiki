@@ -1,3 +1,7 @@
+# **User Types**
+- Admin: Users which have highest permissions and are responsible with the current state of the system.
+- Patient: General users who are provided the health care by the doctors.
+- Doctor: Users which have the medical training to provide reliable support to the users in need for medical consultation.
 # **1. Functional Requirements**
 ## 1.1 User Requirements
 

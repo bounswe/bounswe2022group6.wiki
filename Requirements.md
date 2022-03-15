@@ -4,8 +4,39 @@
 <details>
 <summary><b> 1.1.1 Basics </b></summary>
 
-- 1.1.1.1 **<Topic 1>**
+- **1.1.1.1 Registration**
 
+   - 1.1.1.1.1 Users shall be able to register with a non-taken username, password and e-mail. They also shall accept the KVKK / GDPR terms.
+   - 1.1.1.1.2 User shall write password and e-mail twice to avert misinformation.
+   - 1.1.1.1.3 Users should include real name & surname, whether they are a doctor or not, date of birth, state & province, ZIP code, phone number and a profile picture.
+   - 1.1.1.1.4 Users shall verify their e-mail addresses within 5 minutes by clicking on the link that is sent to them.
+ 
+- **1.1.1.2 Doctor Verification**
+
+   - 1.1.1.2.1 Users shall provide a certificate of graduation or an equivalent document for promoting to a doctor. This step can be either done within registration or they can do it within account settings afterwards as stated in 1.1.1.3.3.
+   - 1.1.1.2.2 The admins / moderators (?) should examine and return to the user within 24 hours.
+  
+- **1.1.1.3 Account Management**
+
+   - 1.1.1.3.1 Users should be able to change their name, surname, password, date of birth, state & province, ZIP code, phone number and profile picture whenever they please.
+   - 1.1.1.3.2 To complete changing password in 1.1.1.3.1 they shall verify it via e-mail, the rest of the changes can be done immediately.
+   - 1.1.1.3.3 Users should be able to upload their certificate of graduation or an equivalent document in account settings for promoting to a doctor in the system.
+   - 1.1.1.3.4 Users should be able to delete their accounts whenever they want.
+
+- **1.1.1.4 Log in / Log out**
+
+   - 1.1.1.4.1 Users shall be able to log in to the system by entering either their usename or e-mail and password.
+   - 1.1.1.4.2 Users shall enter correct information within 5 tries, if not account should be locked for security.
+   - 1.1.1.4.3 If the user is from the mobile environment, then they should provide their credentials once and then they should be directly redirected to home page for further log ins.
+   - 1.1.1.4.4 Users shall be able to log out easily by clicking log out button.
+
+- **1.1.1.5 Reset Password**
+
+   - 1.1.1.5.1 Users who can't remember or just want to change their passwords shall click "Forgot Password?" option on log in screen.
+   - 1.1.1.5.2 Users shall apply for password reset either by email or phone number (Since phone number is optional, they should have been entered this previously to use it.)
+   - 1.1.1.5.3 Users should type in the code they were sent to the "Forgot Password" page.
+   - 1.1.1.5.4 If the code is valid users shall be able to change their passwords, providing a different password from the previous one.
+ 
 </details>
 
 <details>

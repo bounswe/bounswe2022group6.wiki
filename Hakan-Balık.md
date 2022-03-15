@@ -48,6 +48,9 @@ You can reach me via any of the following channels:
 |6|Added some new links under existing topics in Wiki [Home Page](https://github.com/bounswe/bounswe2022group6/wiki).|Docmentation|10 minutes|-|
 |7|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022), where we shared our research results and decided to split [Requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) work.|Meeting|2 hours 10 minutes|-|
 |8|Created [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions) page and filled it with our initial questions.|Documentation|35 minutes|[#21](https://github.com/bounswe/bounswe2022group6/issues/21)|
+|9|Filled in Basics section under [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements)|Documentation / Design|2 hours|[#23](https://github.com/bounswe/bounswe2022group6/issues/23)|
+|10|Created issues: [#15](https://github.com/bounswe/bounswe2022group6/issues/15), [#17](https://github.com/bounswe/bounswe2022group6/issues/17), [#21](https://github.com/bounswe/bounswe2022group6/issues/21), [#23](https://github.com/bounswe/bounswe2022group6/issues/23)|Documentation|-|-|
+
 </details>
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

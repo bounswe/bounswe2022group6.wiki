@@ -24,7 +24,9 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 |1|Created the personal wiki page | 1 hour  | Documentation |
 |2|Researched some repositories |30 minutes | Research |
 |3|Attended the group meeting |35 minutes | Meeting |
+</details>
 
+<details>
 <summary>Week 2</summary>
 
 |#|Details|Time| Type of Work|
@@ -33,6 +35,4 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 |2|Reviewed the project description |40 minutes | Research |
 |3|Attended the group meeting |1 hour | Meeting |
 |4|Listed some required features of the project in the Requirements page (1.1.2 Interactions In Betweeen The Users and Forum)| 1 hour| Documentation|
-
- 
 </details>

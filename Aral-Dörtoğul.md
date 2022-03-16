@@ -34,5 +34,5 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 |1|Researched about Telegram's Chatbot API | 2 hours  | Documentation |
 |2|Reviewed the project description |40 minutes | Research |
 |3|Attended the group meeting |1 hour | Meeting |
-|4|Listed some required features of the project in the Requirements page (1.1.2 Interactions In Betweeen The Users and Forum)| 1 hour| Documentation|
+|4|Listed some required features of the project in the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) page (1.1.2 Interactions In Betweeen The Users and Forum)| 1 hour| Documentation|
 </details>

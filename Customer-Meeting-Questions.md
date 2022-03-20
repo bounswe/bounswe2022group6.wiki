@@ -26,3 +26,7 @@ Here are our the questions that needs to be clarified by the customer.
 8. Will there be follow or connecting structure?
 
 </details>
+
+<details>
+ <summary><b> Meeting 2 <\b></summary>
+</details>

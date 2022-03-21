@@ -47,6 +47,6 @@
 * 2.3.1. The application shall be available as a native website via modern web browsers.
 * 2.3.2. The application shall be available as a native mobile application on Android platforms.
 
-### Mockups
+# Mockups
 
 It will be completed.

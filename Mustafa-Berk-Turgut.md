@@ -39,7 +39,7 @@ Here you can find some of my accounts:
 |2|8.03|Homework|Prepared my action summary document that is needed to submit on Moodle| 0h20|
 |3|8.03|Documentation|Took a glance to our group's Wiki and fixed some links in some Wikis including the home page & side bar| 0h15|
 |4|10.03|Organisational|Participated in the regular weekly team meeting, we discussed the best practices that were told by the TA's in the PS and how to implement them| 0h50|
-|5|13.03|Organisational|Participated in and took the meeting notes for the team discussion meeting.| 2h10|
+|5|13.03|Organisational|Participated in and took the meeting notes for the team discussion [meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022).| 2h10|
 </details>
 
 <details>
@@ -48,5 +48,6 @@ Here you can find some of my accounts:
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|14.03|Research |Determined, sorted and wrote down the user requirements for the project under the [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) of the Functional Requirements page.| 0h35|
-|2|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|Reviewing
+|2|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|
+|3|20.03|Organisational|Participated in the [team meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) scheduled to determine our action items regarding the scenerios & mockups assignment | 1h35
 </details>

@@ -49,5 +49,6 @@ Here you can find some of my accounts:
 |---|---|---|---|---|
 |1|14.03|Research |Determined, sorted and wrote down the user requirements for the project under the [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) of the Functional Requirements page.| 0h35|
 |2|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|
-|3|20.03|Organisational|Participated in the [team meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) scheduled to determine our action items regarding the scenerios & mockups assignment | 1h35
+|3|20.03|Reviewing | Reviewed the items stated in [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy) page created as a part of our project research | 0h15|
+|4|20.03|Organisational|Participated in the [team meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) scheduled to determine our action items regarding the scenerios & mockups assignment | 1h35|
 </details>

@@ -6,27 +6,27 @@
 
 <img src="https://user-images.githubusercontent.com/74210334/159339384-83104a53-6f63-44cc-b982-a8f6a1de5192.png"  width="250" height="250" />
 
-### Persona
+## Persona
 
 * Age: 32 
 * Job: Accountant
 * Interest: sketching , solving sudoku, dancing 
 
-### Story 
+## Story 
 
 * She hates spending a lot of time in traffic. That’s why, she bought a new model motorcycle, and she prefers using it over her old car. While driving to work, she had an unlucky traffic accident, and she broke her nose which caused permanent structural damage. She was feeling insecure about her look and looked for a reliable and affordable solution, which caused her to choose plastic surgery. 
 
-### Goals
+## Goals
 
 * She felt like sharing her overall experience for informing other people who are contemplating having a similar surgery.
 
-### Preconditions
+## Preconditions
 
 * Melisa is a registered user.
 * She uses this website time to time and while searching for her own condition, she was not able to come across a similar situation.	
 * She logged in and the website is open in her browser.
 
-###  Actions
+##  Actions
 
 1.	She is on the Home Page.
 2.	She clicks the “New Post” button. A prompt opened which asks for the type of post.
@@ -35,7 +35,7 @@
 5.	She clicks the “Post” button. 
 6.	She logged out.
 
-### Acceptance Criteria
+## Acceptance Criteria
 
 * 1.1.1.4.1 Users shall be able to log in to the system by entering either their usename or e-mail and password.
 * 1.1.2.1.1 A user shall be able to look for information in the forum with a search feature.
@@ -47,6 +47,6 @@
 * 2.3.1. The application shall be available as a native website via modern web browsers.
 * 2.3.2. The application shall be available as a native mobile application on Android platforms.
 
-## Mockups
+### Mockups
 
 It will be completed.

@@ -43,7 +43,7 @@ Here you can find some of my accounts:
 </details>
 
 <details>
-<summary><b>14 Mar - 21 Mar </b></summary>
+<summary><b>14 Mar - 20 Mar </b></summary>
 
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
@@ -54,10 +54,10 @@ Here you can find some of my accounts:
 </details>
 
 <details>
-<summary><b>28 Feb - 6 Mar </b></summary>
+<summary><b>21 Mar - 27 Mar </b></summary>
 
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
-|1|3.03|Documentation |Rearranged the side bar of our Wiki to feature a title with the name of our project and group the relevant items under it |0h5|
+|1|21.03|Documentation |Rearranged the side bar of our Wiki to feature a title with the name of our project and group the relevant items under it |0h5|
 
 </details>

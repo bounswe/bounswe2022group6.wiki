@@ -1,4 +1,6 @@
-# Scenario #1: Sharing A Post
+## [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups#scenario-1-sharing-a-post)
+
+# Scenario #1: Sharing a Post
 
 ### Melisa Dönmez
 

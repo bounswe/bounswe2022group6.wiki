@@ -35,6 +35,7 @@
 - We decided to use Chatbot for the following 2 areas,
    - Assistance for app related stuff.
    - Illness detection using symptoms.
+- We decided not to enable a direct messaging feature due to advice on health being strictly regulated by the Ministry of Health and misleading information spread on private chat not being monitorable.
 - We might use scoring system for Doctor users. (This topic will be discussed with customer.)
 - Semantics related functions will be manual, not automatic.
 - User roles will be moved under [1.1 User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) and patient will be reworded as guest where there will be Registered and Guest ones.

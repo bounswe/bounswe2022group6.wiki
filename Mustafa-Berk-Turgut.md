@@ -52,3 +52,12 @@ Here you can find some of my accounts:
 |3|20.03|Reviewing | Reviewed the items stated in [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy) page created as a part of our project research | 0h15|
 |4|20.03|Organisational|Participated in the [team meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) scheduled to determine our action items regarding the scenerios & mockups assignment | 1h35|
 </details>
+
+<details>
+<summary><b>28 Feb - 6 Mar </b></summary>
+
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|3.03|Documentation |Rearranged the side bar of our Wiki to feature a title with the name of our project and group the relevant items under it |0h5|
+
+</details>

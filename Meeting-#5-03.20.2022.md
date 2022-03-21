@@ -1,5 +1,5 @@
 ## Meeting Details
-📆  Date: 03.21.2022
+📆  Date: 03.20.2022
 
 ⌛   Duration: 18.15 - 19.50
 

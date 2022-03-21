@@ -47,19 +47,19 @@
 <summary><b>1.1.2 User Interactions</b></summary>
 
 - 1.1.2.1 **Interactions In Betweeen The User and Forum**
-  * 1.1.2.1.1 A user should be able to search for information in the forum.
-  * 1.1.2.1.2 A user should be able to share their experiences in the forum
-  * 1.1.2.1.3 A user should be able to comment, upvote or downvote experiences shared by other users.
-  * 1.1.2.1.4 A user should be able to report another user's post.
+  * 1.1.2.1.1 A user shall be able to look for information in the forum with a search feature.
+  * 1.1.2.1.2 A user shall be able to share their experiences in the forum.
+  * 1.1.2.1.3 A user shall be able to comment, upvote or downvote experiences shared by other users.
+  * 1.1.2.1.4 A shall should be able to report another user's post.
   * 1.1.2.1.5 Admin user type shall be able to monitor content of the forum.
-  * 1.1.2.1.6 The range of file type and size that can be posted by the users shall be restricted (such as jpg, pdf, mp4, max size: 50MB)
+  * 1.1.2.1.6 The range of file type and size that can be posted by the users shall be restricted to as jpg, pdf, mp4, and max size: 50MB
   * 1.1.2.1.7 Users shall be verified by uploading their ID and checked by an admin before being able to post an experience in the forum.
 
 - 1.1.2.2 **Interactions In Betweeen The Users**
-  * 1.1.2.2.1 A user shall be able to restricted if it is approved by 3 admins.
+  * 1.1.2.2.1 A user shall be able to restricted if it is approved by 2 admin-type user.
   * 1.1.2.2.2 A user should be able to follow and get notifications from another user.
   * 1.1.2.2.3 A user should be able to block other users.
-  * 1.1.2.2.4 A user shall get approved by 2 verified admins to change the user type (to doctor and admin)
+  * 1.1.2.2.4 A user shall get approved by 2 verified admin-type users to change its user type to doctor or admin.
 </details>
 
 ## 1.2 System Requirements

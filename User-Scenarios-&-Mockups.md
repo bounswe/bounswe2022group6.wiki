@@ -1,10 +1,10 @@
-## [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups#scenario-1-sharing-a-post)
+## [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups#scenario-2-using-chatbot)
 
-# Scenario #1: Sharing a Post
+# Scenario #2: Using Chatbot
 
 ### Melisa Dönmez
 
-<img src="https://user-images.githubusercontent.com/74210334/159339384-83104a53-6f63-44cc-b982-a8f6a1de5192.png"  width="250" height="250" />
+<img src="https://user-images.githubusercontent.com/45121414/159352530-be6bb299-951d-4518-94f0-9654946618e8.jpeg"  width="250" height="250" />
 
 ## Persona
 
@@ -46,6 +46,21 @@
 * 1.2.1.1.7 The addition of a document/image/video shall require a confirmation from the admins to prevent the posting of content that may be harmful.
 * 2.3.1. The application shall be available as a native website via modern web browsers.
 * 2.3.2. The application shall be available as a native mobile application on Android platforms.
+
+## [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups#scenario-1-sharing-a-post)
+
+# Scenario #1: Sharing a Post
+
+### Melisa Dönmez
+
+<img src="https://user-images.githubusercontent.com/74210334/159339384-83104a53-6f63-44cc-b982-a8f6a1de5192.png"  width="250" height="250" />
+
+## Persona
+
+* Age: 32 
+* Job: Accountant
+* Interest: sketching , solving sudoku, dancing 
+
 
 # Mockups
 

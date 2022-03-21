@@ -11,7 +11,6 @@
 * Age: 32 
 * Job: Accountant
 * Interest: sketching , solving sudoku, dancing 
-## [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups#scenario-2-using-chatbot)
 
 ## Story 
 
@@ -49,7 +48,7 @@
 * 2.3.2. The application shall be available as a native mobile application on Android platforms.
 
 
-
+## [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups#scenario-2-using-chatbot)
 # Scenario #2: Using Chatbot
 
 ### Gizem Öztürk
@@ -58,7 +57,9 @@
 
 ## Persona
 
-* Age: 19 
+* Age: 19
+* Job: Student
+* Interest: Gardening, Paintball, Boxing
 
 # Mockups
 

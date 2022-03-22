@@ -27,13 +27,33 @@
 
 ##  Actions
 
+![image](https://user-images.githubusercontent.com/71015118/159557099-fea7f3e6-e1ee-455a-8e66-deea299ce36d.png)
+
 1. She clicks on the "Chatbot".
+
+![image](https://user-images.githubusercontent.com/71015118/159557406-effa101c-05d9-4531-a642-ce69ab8c0abf.png)
+
 2. She selects "Application Assistance" on the prompt.
+
+![image](https://user-images.githubusercontent.com/71015118/159557525-07d5c3b3-1ff6-4f34-9d31-5994674f610d.png)
+
 3. She selects "Search for Experiences" on the prompt.
+
 4. She types "sakura" as a keyword in Chatbot.
+
+![image](https://user-images.githubusercontent.com/71015118/159557582-53929cc8-9017-4189-9e1c-fad1aa0ae213.png)
+
 5. Chatbot redirects her to search page with "sakura" related posts.
+
+![image](https://user-images.githubusercontent.com/71015118/159557740-2f2c5f10-ee42-4b70-87f1-5212e36e6c56.png)
+
 6. She reads 2 experiences shared on the platform.
+
+![image](https://user-images.githubusercontent.com/71015118/159557790-5c323bd9-53bf-4385-9ed8-132cc6ee8c4f.png)![image](https://user-images.githubusercontent.com/71015118/159558086-01ea0752-0983-46e7-b152-c9f169a29bf8.png)
+
 7. She decides to see a doctor for treatment and logs out.
+
+![image](https://user-images.githubusercontent.com/71015118/159558177-1a670734-e5d8-450a-b20b-a63f134275f3.png)
 
 ## Acceptance Criteria
 * 1.1.1.4.1 Users shall be able to log in to the system by entering either their usename or e-mail and password.

@@ -1,6 +1,5 @@
 ### John Sucuksever
 
-<img src="https://user-images.githubusercontent.com/45121414/159352530-be6bb299-951d-4518-94f0-9654946618e8.jpeg"  width="250" height="250" />
 
 ## Persona
 

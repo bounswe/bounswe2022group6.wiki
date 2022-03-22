@@ -15,7 +15,7 @@
 
 ## Goals
 
-* She wants to use the Chatbot feature.
+* She wants to get a quick response from the app therefore uses the Chatbot feature.
 * She wants to find out if there were any prior shared experiences on the platform.
 
 ## Preconditions

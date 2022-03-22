@@ -42,3 +42,11 @@
 * 1.2.1.1.7 The addition of a document/image/video shall require a confirmation from the admins to prevent the posting of content that may be harmful.
 * 2.3.1. The application shall be available as a native website via modern web browsers.
 * 2.3.2. The application shall be available as a native mobile application on Android platforms.
+
+## Mockups
+
+1. She already logged in and the website is open in her browser.
+
+![sayfa1](https://user-images.githubusercontent.com/74210334/159521778-53284979-ed04-46c4-9457-c7b188c9a1f5.png)
+
+2. She clicks the "New Post" button and a prompt appears which asks for the type of post.

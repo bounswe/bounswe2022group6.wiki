@@ -41,7 +41,7 @@
 | 1. John receives a notification  | 2. He taps the notification and he sees the post | 3. He taps the "Create a Reply" button |
 | :---: | :---: | :---: |
 | ![notification](https://user-images.githubusercontent.com/74202008/159579751-cb6417f5-93bf-4adf-89e9-b98818f76e28.png) | ![frame1](https://user-images.githubusercontent.com/74202008/159580784-b36a2509-9712-412e-a3e4-86f1329c0cb9.png) | ![frame2](https://user-images.githubusercontent.com/74202008/159581490-c74d4f90-dc1c-4668-b214-81a990477aaf.png) |
-|4. He writes his response | 5. He taps "Post" and returns to the original post | 6. He receive a notification about his response |
+|4. He writes his response | 5. He taps "Post" and returns to the original post | 6. He receives a notification about his response |
 |![frame3](https://user-images.githubusercontent.com/74202008/159581805-59d811b3-42bb-4d90-be75-306693ce673a.png)|![frame4](https://user-images.githubusercontent.com/74202008/159582712-ab5ad55a-6215-4230-b51d-073ef1dc07cb.png)|![frame5](https://user-images.githubusercontent.com/74202008/159582635-3c2f12e9-4963-4047-86af-b6e477e1c138.png)|
 
 ## Acceptance Criteria

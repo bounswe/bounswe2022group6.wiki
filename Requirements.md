@@ -68,7 +68,7 @@
 <details>
 <summary><b>1.2.1 Forum Requirements</b></summary>
 
-* **1.2.1.1 Thread/Post Creation/Editing/Deletion**
+* **1.2.1.1 Thread/Post Viewing/Creation/Editing/Deletion**
   * 1.2.1.1.1 Users shall be able to create posts/threads on the forum.
   * 1.2.1.1.2 Each post shall have a type. The types should be “Experience”, “Question” or “Advice”.
   * 1.2.1.1.3 The users shall be able to add geolocation information to their posts.
@@ -76,6 +76,7 @@
   * 1.2.1.1.5 Editing an existing post should require confirmation from the admins to prevent malicious intent.
   * 1.2.1.1.6 Users shall be able to add documents/images/videos to their posts via an add button.
   * 1.2.1.1.7 The addition of a document/image/video shall require a confirmation from the admins to prevent the posting of content that may be harmful.
+  * 1.2.1.1.8 Users can view a post by clicking on its notification.
 
 * **1.2.1.2 Advice Reliability**
   * 1.2.1.2.1 Creating a post with the type “Advice” should be exclusive to doctor-type users.

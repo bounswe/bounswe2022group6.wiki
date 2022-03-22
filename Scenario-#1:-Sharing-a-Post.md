@@ -33,7 +33,7 @@
 
 ## Acceptance Criteria
 
-* 1.1.1.4.1 Users shall be able to log in to the system by entering either their usename or e-mail and password.
+* 1.1.1.4.1 Users shall be able to log in to the system by entering either their username or e-mail and password.
 * 1.1.2.1.1 A user shall be able to look for information in the forum with a search feature.
 * 1.1.2.1.2 A user shall be able to share their experiences in the forum.
 * 1.1.2.1.6 The range of file type and size that can be posted by the users shall be restricted to as jpg, pdf, mp4, and max size: 50MB

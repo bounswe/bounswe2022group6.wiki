@@ -61,6 +61,7 @@
   * 1.1.2.2.2 A user should be able to follow and get notifications from another user.
   * 1.1.2.2.3 A user should be able to block other users.
   * 1.1.2.2.4 A user shall get approved by 2 verified admin-type users to change its user type to doctor or admin.
+  * 1.1.2.2.5 A doctor-type user shall be able to tag another doctor-type user in a reply by writing their nicknames after “@” sign in a post.
 </details>
 
 ## 1.2 System Requirements

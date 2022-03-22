@@ -43,3 +43,15 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |6|Wrote Forum Requirements in the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page|Documentation|60 minutes|
 
 </details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1|Attended [Meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Meeting |95 minutes |
+|2|Commented on [Chatbot Usage Scenario Issue](https://github.com/bounswe/bounswe2022group6/issues/35) page| Documentation|5 minutes|
+|3|Initialized scenario page for Chatbox Usage and worked on its mockup with team on [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) |Documentation|270 minutes|
+
+</details>

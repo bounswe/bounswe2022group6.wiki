@@ -15,7 +15,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 
 ## Time Tracking
 <details>
-<summary>Week 1</summary>
+<summary>Week 1 / 01.03.2022 - 08.03.2022</summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -28,13 +28,26 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 </details>
 
 <details>
-<summary>Week 2</summary>
+<summary>Week 2 / 09.03.2022 - 15.03.2022 </summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
 |1|Researched about DBpedia. |1 hour  | Research |
 |2|Investigated previous years' repositories' Requirements pages.  |1 hour | Research |
 |3|Listed availability requirements of the project in [here](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non---functional-requirements).|30 minutes | Documentation |
+
+ 
+</details>
+
+<details>
+<summary>Week 3 / 16.03.2022 - 22.03.2022</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Investigated previous years' scenarios and mockups. |1 hour  | Research |
+|2|Wrote [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post).  | 80 minutes | Documentation |
+|3|Created the first scenario's [Mock-up](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post#mockups). |2 hours| Documentation |
+|4|Updated my personal wiki page adding effort of Week 3. | 15 minutes | Documentation |
 
  
 </details>

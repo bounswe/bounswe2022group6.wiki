@@ -1,5 +1,6 @@
 ### John Sucuksever
 
+<img src="https://i.medyafaresi.com/files/2016/3/17/773068/773068_1.jpg"  width="250" height="250" />
 
 ## Persona
 

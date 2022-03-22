@@ -39,4 +39,8 @@
 
 
 ## Acceptance Criteria
-Work in progress.
+* 1.1.1.3.5 Users can change their notification settings to get updates about a post.
+* 1.2.1.1.8 Users can view a post by clicking on its notification
+* 1.1.2.1.3 A user shall be able to comment, upvote or downvote experiences shared by other users.
+* 1.1.2.2.5 A doctor-type user shall be able to tag another doctor-type user in a reply by writing their nicknames after “@” sign in a post.
+* 1.1.2.1.8 A doctor-type user gets as many points as his/her comment gets upvotes on the forum. 

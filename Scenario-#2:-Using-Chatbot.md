@@ -36,4 +36,10 @@
 7. She decides to see a doctor for treatment and logs out.
 
 ## Acceptance Criteria
-* 
+* 1.1.1.4.1 Users shall be able to log in to the system by entering either their usename or e-mail and password.
+* 1.1.1.4.4 Users shall be able to log out easily by clicking log out button.
+* 1.1.2.1.1 A user shall be able to look for information in the forum with a search feature.
+* 1.2.2.1 User should be verified by an admin to use chatbot.
+* 1.2.2.2 User shall be able to ask questions any time.
+* 1.2.2.3 There shall be some quick questions gathered by frequently asked questions.
+* 2.3.1. The application shall be available as a native website via modern web browsers.

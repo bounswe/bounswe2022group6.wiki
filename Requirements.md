@@ -26,6 +26,7 @@
    - 1.1.1.3.2 To complete changing password in 1.1.1.3.1 they shall verify it via e-mail, the rest of the changes can be done immediately.
    - 1.1.1.3.3 Users should be able to upload their certificate of graduation or an equivalent document in account settings for promoting to a doctor in the system.
    - 1.1.1.3.4 Users should be able to delete their accounts whenever they want.
+   - 1.1.1.3.5 Users can change their notification settings to get updates about a post.
 
 - **1.1.1.4 Log in / Log out**
 

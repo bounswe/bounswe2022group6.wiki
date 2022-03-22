@@ -29,7 +29,7 @@
 
 - **1.1.1.4 Log in / Log out**
 
-   - 1.1.1.4.1 Users shall be able to log in to the system by entering either their usename or e-mail and password.
+   - 1.1.1.4.1 Users shall be able to log in to the system by entering either their username or e-mail and password.
    - 1.1.1.4.2 Users shall enter correct information within 5 tries, if not account should be locked for security.
    - 1.1.1.4.3 If the user is from the mobile environment, then they should provide their credentials once and then they should be directly redirected to home page for further log ins.
    - 1.1.1.4.4 Users shall be able to log out easily by clicking log out button.

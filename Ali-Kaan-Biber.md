@@ -34,3 +34,12 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |5|Listed [Reliability Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non---functional-requirements) under the Non-Functional Requirements of the project| Documentation| 30 min|
 </details>
 
+<details>
+<summary><b>Week 3 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting 5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) | Meeting| 95 min|
+|2|Worked on the mockup of the [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) | Documentation| 240 min|
+</details>
+

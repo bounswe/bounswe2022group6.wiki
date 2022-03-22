@@ -50,3 +50,11 @@
 ![sayfa1](https://user-images.githubusercontent.com/74210334/159521778-53284979-ed04-46c4-9457-c7b188c9a1f5.png)
 
 2. She clicks the "New Post" button and a prompt appears which asks for the type of post.
+
+3. She selects the type as "Experience".
+
+4. Experience type post creation page opens.
+
+5. She fills the title and body part and adds a picture of herself. She clicks the "Post" button. 
+
+6. The post appears in Home page.

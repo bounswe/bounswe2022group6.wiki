@@ -59,5 +59,6 @@ Here you can find some of my accounts:
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|21.03|Documentation |Rearranged the side bar of our Wiki to feature a title with the name of our project and group the relevant items under it |0h5|
+|2|22.03|Documentation |Worked together with the subteam to write down the [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) under the User Scenarios & Mockups of the project. Took down the notes as decided and added the necessary aceptance criteria to the relevant sections in the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) |2h5|
 
 </details>

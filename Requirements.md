@@ -1,7 +1,3 @@
-# **User Types**
-- Admin: Users which have highest permissions and are responsible with the current state of the system.
-- Patient: General users who are provided the health care by the doctors.
-- Doctor: Users which have the medical training to provide reliable support to the users in need for medical consultation.
 # **1. Functional Requirements**
 ## 1.1 User Requirements
 
@@ -63,6 +59,17 @@
   * 1.1.2.2.3 A user should be able to block other users.
   * 1.1.2.2.4 A user shall get approved by 2 verified admin-type users to change its user type to doctor or admin.
   * 1.1.2.2.5 A doctor-type user shall be able to tag another doctor-type user in a reply by writing their nicknames after “@” sign in a post.
+</details>
+
+<details>
+<summary><b>1.1.3 User Types</b></summary>
+
+
+- 1.1.3.1 Admin: Users which have highest permissions and are responsible with the current state of the system.
+- 1.1.3.2 Guest User: General users who are provided the health care by the doctors.
+- 1.1.3.3 Registered Guest: 
+- 1.1.3.4 Doctor: Users which have the medical training to provide reliable support to the users in need for medical consultation.
+  
 </details>
 
 ## 1.2 System Requirements

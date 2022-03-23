@@ -41,6 +41,21 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 </details>
 
 
+<details>
+<summary>Week 3</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched previous years' scenarios and mockups | 1 hour  |Research|
+|2|Researched apps for creating mockups | 30 minutes |Research|
+|3|Created [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) with [Yusuf](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar), [Berk](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut) and [Bedirhan](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) | 2 hours |Documentation|
+|4|Reviewed project requirements| 30 minutes |Documentation|
+
+
+ 
+</details>
+
+
 ***
 
 

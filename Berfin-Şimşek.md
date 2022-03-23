@@ -60,4 +60,4 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 
 
 ### _Here is a photo of my dog Mars_ :heart:
-<img src="https://pbs.twimg.com/media/E1RDCsyWQAYHzft?format=jpg&name=small" width=20% height=20%>
+<img src="https://pbs.twimg.com/media/E1RDCsyWQAYHzft?format=jpg&name=small" width=25% height=25%>

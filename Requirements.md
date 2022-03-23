@@ -65,10 +65,10 @@
 <summary><b>1.1.3 User Types</b></summary>
 
 
-- 1.1.3.1 Admin: Users which have highest permissions and are responsible with the current state of the system.
-- 1.1.3.2 Guest User: General users who are provided the health care by the doctors.
-- 1.1.3.3 Registered Guest: 
-- 1.1.3.4 Doctor: Users which have the medical training to provide reliable support to the users in need for medical consultation.
+- 1.1.3.1 Guest User: General users without accounts who are only allowed to search and look at the posts in the system.
+- 1.1.3.2 Registered Guest: General users with an account which allows them to search, post, comment, upvote and configure their site/app preferences.
+- 1.1.3.3 Doctor: Users with sufficient medical training that are allowed to post using the "Advice" tag in order to provide reliable support to the users in need for medical consultation, in addition to all the permissions registered users have.
+- 1.1.3.4 Admin: Users which have highest permissions, which allows them to verify doctors, remove content and ban users if necessary, in addition to all the permissions Registered Users have.
   
 </details>
 

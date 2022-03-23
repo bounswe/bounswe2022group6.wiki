@@ -43,7 +43,7 @@
 <details>
 <summary><b>1.1.2 User Interactions</b></summary>
 
-- 1.1.2.1 **Interactions In Betweeen The User and Forum**
+- 1.1.2.1 **Interactions In Between The User and Forum**
   * 1.1.2.1.1 A user shall be able to look for information in the forum with a search feature.
   * 1.1.2.1.2 A user shall be able to share their experiences in the forum.
   * 1.1.2.1.3 A user shall be able to comment, upvote or downvote experiences shared by other users.
@@ -53,7 +53,7 @@
   * 1.1.2.1.7 Users shall be verified by uploading their ID and checked by an admin before being able to post an experience in the forum.
   * 1.1.2.1.8 A doctor-type user gets as many points as their comment gets upvotes on the forum. 
 
-- 1.1.2.2 **Interactions In Betweeen The Users**
+- 1.1.2.2 **Interactions In Between The Users**
   * 1.1.2.2.1 A user shall be able to restricted if it is approved by 2 admin-type user.
   * 1.1.2.2.2 A user should be able to follow and get notifications from another user.
   * 1.1.2.2.3 A user should be able to block other users.

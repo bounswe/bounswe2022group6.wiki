@@ -23,7 +23,7 @@ Here is an example:
 ## Contents of the Description
 The Description should include a brief yet more elaborate explanation of the job described in the title in its first paragraph. Any additional info about the task such as why the task is important is nice.
 
-The second paragraph should explain or describe how the given task should be done and what the result of the task should look like. This part may include lists that enumerate the things that the result of the given task should comply with, step-by-step guşde to how to do the task, etc.
+The second paragraph should explain or describe how the given task should be done and what the result of the task should look like. This part may include lists that enumerate the things that the result of the given task should comply with, step-by-step guide to how to do the task, etc.
 
 There should be a deadline at the end of the description with the following style:
 

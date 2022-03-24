@@ -19,20 +19,21 @@ Here you can find some of my accounts:
 - [LinkedIn](https://www.linkedin.com/in/berkturgut/)
 
 # Weekly Efforts
+- [Week 1]()
+- [Week 2]()
+- [Week 3]()
+- [Week 4]()
 <details>
-<summary><b>28 Feb - 6 Mar </b></summary>
+<summary><b>Table </b></summary>
 
+### 28 Feb - 6 Mar
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|3.03|Organisational|Participated in the initial team meeting to get to know each other and familiarize with the tools & tasks|1h|
 |2|5.03|Documentation|Held a meeting with [@Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k) to carry out the issue of preparing the README document|0h50|
 |3|6.03|Documentation|Reviewed some Wikis and built my own page| 0h25|
 |4|6.03|Research|Made repository research and filled in the relevant section on our [page](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#tensorflow) with the information I gathered on Tensorflow from the following resources: Wikipedia, Github, Youtube | 0h30|
-</details>
-
-<details>
-<summary><b>7 Mar - 13 Mar </b></summary>
-
+### 7 Mar - 13 Mar
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|7.03|Organisational|Participated in the team meeting that we scheduled previously to go over and finalize the previously shared action items| 0h35|
@@ -40,22 +41,14 @@ Here you can find some of my accounts:
 |3|8.03|Documentation|Took a glance to our group's Wiki and fixed some links in some Wikis including the home page & side bar| 0h15|
 |4|10.03|Organisational|Participated in the regular weekly team meeting, we discussed the best practices that were told by the TA's in the PS and how to implement them| 0h50|
 |5|13.03|Organisational|Participated in and took the meeting notes for the team discussion [meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022).| 2h10|
-</details>
-
-<details>
-<summary><b>14 Mar - 20 Mar </b></summary>
-
+### 14 Mar - 20 Mar
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|14.03|Research |Determined, sorted and wrote down the user requirements for the project under the [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements) of the Functional Requirements page.| 0h35|
 |2|14.03|Reviewing | Reviewed requirements added by the other team members in the [Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page.| 0h20|
 |3|20.03|Reviewing | Reviewed the items stated in [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy) page created as a part of our project research | 0h15|
 |4|20.03|Organisational|Participated in the [team meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) scheduled to determine our action items regarding the scenerios & mockups assignment | 1h35|
-</details>
-
-<details>
-<summary><b>21 Mar - 27 Mar </b></summary>
-
+### 21 Mar - 27 Mar
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|21.03|Documentation |Rearranged the side bar of our Wiki to feature a title with the name of our project and group the relevant items under it |0h5|

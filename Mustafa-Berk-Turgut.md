@@ -60,5 +60,6 @@ Here you can find some of my accounts:
 |---|---|---|---|---|
 |1|21.03|Documentation |Rearranged the side bar of our Wiki to feature a title with the name of our project and group the relevant items under it |0h5|
 |2|22.03|Documentation |Worked together with the subteam to write down the [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) under the User Scenarios & Mockups of the project. Took down the notes as decided and added the necessary aceptance criteria to the relevant sections in the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) |2h5|
+|3|24.03|Organisational |Participated in the weekly team meeting we held on the feedback we recieved from the TA's about our project requirements. We went through all requirements from an end-to-end user perspective and made improvements. As the next step revision of the [User Scenarios(https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups) is decided. |2h0|
 
 </details>

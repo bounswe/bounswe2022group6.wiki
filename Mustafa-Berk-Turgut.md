@@ -19,10 +19,10 @@ Here you can find some of my accounts:
 - [LinkedIn](https://www.linkedin.com/in/berkturgut/)
 
 # Weekly Efforts
-- [Week 1]()
-- [Week 2]()
-- [Week 3]()
-- [Week 4]()
+- [Week 1](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#28-feb---6-mar)
+- [Week 2](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#7-mar---13-mar)
+- [Week 3](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#14-mar---20-mar)
+- [Week 4](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#21-mar---27-mar)
 <details>
 <summary><b>Table </b></summary>
 

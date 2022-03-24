@@ -23,7 +23,7 @@ Here is an example:
 ## Contents of the Description
 The Description should include a brief yet more elaborate explanation of the job described in the title in its first paragraph. Any additional info about the task such as why the task is important is nice.
 
-The second paragraph should explain or describe how the given task should be done and what the result of the task should look like. This part may include lists that enumerate the things that the result of the given task should comply with, step-by-step guide to how to do the task, etc.
+The second paragraph should explain or describe how the given task should be done and what the result of the task should look like. This part may include lists that enumerate the things that the result of the given task should comply with, a step-by-step guide to how to do the task, etc.
 
 There should be a deadline at the end of the description with the following style:
 
@@ -65,3 +65,22 @@ Each issue should comply with the following rules when it comes to labeling:
 * Each issue has to have one and only one label of type "State"
 * Each Issue has to have at least one label of type "Type"
 * An issue may have one or more additional labels describing the issue itself, such as "Good First Issue" or "Duplicate".
+
+# Comments on an Issue
+The comments on an issue have no special form or grammar rules. Anyone can write however they like.
+
+There can be many reasons to comment on an issue.  
+Here are some reasons why you should comment on an issue:
+* To help the progression of the task described in the issue
+* To remind an assignee of the deadline
+* To thank or compliment someone for their work
+* Closing an issue with some notes
+* Discussing the task described in the issue
+# Closing an Issue
+The issues should be closed with a comment to make sure that it is clear why the issue is closed and what should be the state of the issue after closing it.
+
+The closing comment may include:
+* Why the issue is closed
+* What should people do if there is a change in the task described
+  * Should they reopen it and comment on their changes, create a new issue for the changes, or comment on their changes without reopening the issue?
+* Additional comments on what could follow the closing of the issue

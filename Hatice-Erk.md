@@ -14,6 +14,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 * [GitHub](https://github.com/haticerk)
 
 ## Time Tracking
+
 <details>
 <summary>Week 1 / 01.03.2022 - 08.03.2022</summary>
 
@@ -24,7 +25,6 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |3|Researched some repositories. |30 minutes | Research |
 |4|Created priority related labels. |5 minutes | Design |
 
- 
 </details>
 
 <details>
@@ -36,7 +36,6 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |2|Investigated previous years' repositories' Requirements pages.  |1 hour | Research |
 |3|Listed availability requirements of the project in [here](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non---functional-requirements).|30 minutes | Documentation |
 
- 
 </details>
 
 <details>
@@ -49,5 +48,16 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |3|Created the first scenario's [Mock-up](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post#mockups). |2 hours| Documentation |
 |4|Updated my personal wiki page adding effort of Week 3. | 15 minutes | Documentation |
 
- 
+</details>
+
+<details>
+<summary>Week 4 / 23.03.2022 - 28.03.2022</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended the customer meeting in the PS session. Received feedback for our requirements, scenarios and mockups. |2 hours  | Meeting|
+|2|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022). Reviewed and discussed the feedback we took in the customer meeting. |2 hours  | Meeting|
+|3|Organized and uploaded Meeting #6 notes. [Issue #39](https://github.com/bounswe/bounswe2022group6/issues/39). | 90 minutes | Documentation |
+
+
 </details>

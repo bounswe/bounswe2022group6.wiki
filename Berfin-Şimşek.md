@@ -56,6 +56,20 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 </details>
 
 
+<details>
+<summary>Week 4</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the customer meeting.| 2 hours  |Meeting|
+|2|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) for reviewing feedbacks from the customer and organizing requirements accordingly.| 2 hours |Meeting|
+
+
+
+ 
+</details>
+
+
 ***
 
 

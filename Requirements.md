@@ -14,7 +14,7 @@
     * [1.2.5 Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot)
     * [1.2.6 Home Feed](https://github.com/bounswe/bounswe2022group6/wiki/Requirementsw#126-home-feed)
     * [1.2.7 Messaging](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#127-messaging)
-    * [1.2.8 Account Suspension]()
+    * [1.2.8 Account Suspension](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#128-account-suspension)
 * ## [2 Non-Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non-functional-requirements-1)
   * ### [2.1 Security](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#21-security-1)
   * ### [2.2 Response](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#22-response-1)

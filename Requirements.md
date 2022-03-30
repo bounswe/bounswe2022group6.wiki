@@ -14,16 +14,16 @@
     * [1.2.5 Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot)
     * [1.2.6 Home Feed](https://github.com/bounswe/bounswe2022group6/wiki/Requirementsw#126-home-feed)
     * [1.2.7 Messaging](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#127-messaging)
-* ## [2 Non-Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#1-non-functional-requirements)
-  * ### [2.1 Security]()
-  * ### [2.2 Response]()
-  * ### [2.3 Availability]()
-  * ### [2.4 Reliability]()
-  * ### [2.5 Privacy]()
+* ## [2 Non-Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non-functional-requirements-1)
+  * ### [2.1 Security](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#21-security-1)
+  * ### [2.2 Response](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#22-response-1)
+  * ### [2.3 Availability](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#23-availability-1)
+  * ### [2.4 Reliability](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#24-reliability-1)
+  * ### [2.5 Privacy](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#25-privacy-1)
 
 # Glossary
 
-_admin_: any user user who monitors and moderates the content on the app
+_admin_: any user who monitors and moderates the content on the app
 
 _author_: the user who is the creator of a post
 

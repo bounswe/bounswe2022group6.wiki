@@ -47,10 +47,35 @@ You can reach me via any of the following channels:
 |5|Created research page for [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot).|Documentation|2 minutes|[#17](https://github.com/bounswe/bounswe2022group6/issues/17)|
 |6|Added some new links under existing topics in Wiki [Home Page](https://github.com/bounswe/bounswe2022group6/wiki).|Docmentation|10 minutes|-|
 |7|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022), where we shared our research results and decided to split [Requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) work.|Meeting|2 hours 10 minutes|-|
-|8|Created [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions) page and filled it with our initial questions.|Documentation|35 minutes|[#21](https://github.com/bounswe/bounswe2022group6/issues/21)|
-|9|Filled in Basics section under [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements)|Documentation / Design|2 hours|[#23](https://github.com/bounswe/bounswe2022group6/issues/23)|
-|10|Created issues: [#15](https://github.com/bounswe/bounswe2022group6/issues/15), [#17](https://github.com/bounswe/bounswe2022group6/issues/17), [#21](https://github.com/bounswe/bounswe2022group6/issues/21), [#23](https://github.com/bounswe/bounswe2022group6/issues/23)|Documentation|-|-|
+|8|Created issues: [#15](https://github.com/bounswe/bounswe2022group6/issues/15), [#17](https://github.com/bounswe/bounswe2022group6/issues/17) |Documentation|-|-|
 
 </details>
+
+<details>
+<summary><b>Week 3 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended [Meeting 5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022), where we went over[Requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) and split [Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups) work.|Meeting|1 hour 35 minutes|[#32](https://github.com/bounswe/bounswe2022group6/issues/32)|
+|2|Created [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions) page and filled it with our initial questions.|Documentation|35 minutes|[#21](https://github.com/bounswe/bounswe2022group6/issues/21)|
+|3|Filled in Basics section under [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements).|Documentation / Design|2 hours|[#23](https://github.com/bounswe/bounswe2022group6/issues/23)|
+|4|Reviewed [Chatbot Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot).|Review|30 minutes|[#25](https://github.com/bounswe/bounswe2022group6/issues/25)|
+|4|Created issues: [#21](https://github.com/bounswe/bounswe2022group6/issues/21), [#23](https://github.com/bounswe/bounswe2022group6/issues/23), [#32](https://github.com/bounswe/bounswe2022group6/issues/32); contributed issues: [#25](https://github.com/bounswe/bounswe2022group6/issues/25) |Documentation|-|-|
+
+</details>
+
+<details>
+<summary><b>Week 4 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Worked on [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot).|Design|3.5 hours|[#35](https://github.com/bounswe/bounswe2022group6/issues/35)|
+|2|Restructured [Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups) page and inform necessary people.|Design|30 minutes|[#36](https://github.com/bounswe/bounswe2022group6/issues/36)|
+|3|Reviewed [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) and [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)|Review|1 hour|[#33](https://github.com/bounswe/bounswe2022group6/issues/33), [#34](https://github.com/bounswe/bounswe2022group6/issues/34)|
+|4|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022), where we discussed about the feedback received from customer.|Meeting|2 hours 10 minutes|-|
+|5|Created issues: [#35](https://github.com/bounswe/bounswe2022group6/issues/35), [#36](https://github.com/bounswe/bounswe2022group6/issues/36); contributed issues: [#33](https://github.com/bounswe/bounswe2022group6/issues/33), [#34](https://github.com/bounswe/bounswe2022group6/issues/34)|Documentation|-|-|
+
+</details>
+
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

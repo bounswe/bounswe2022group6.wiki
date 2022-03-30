@@ -20,7 +20,6 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |2|Created my personal wiki page | Documentation |25 min|
 |3|Learned Markdown | Research |20 min|
 |4|Searched some repos on Github and explained one for favourite repos page| Research| 40 min|
-|5|Made some research about git and github and watched [Git for ages 4 and up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)| Research| 100 min|
 </details>
 
 <details>

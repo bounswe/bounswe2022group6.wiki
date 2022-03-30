@@ -426,11 +426,13 @@ _user_: any type of user
 
 ### 1.2.5 Chatbot
 
-* 1.2.5.1 Chatbot shall have a set of questions that are semantically linked to each other
+* 1.2.5.1 Chatbot shall have a set of questions which are preset by the admin that help the users in order to get rapid answers to daily questions.
 
-* 1.2.5.2 Chatbot shall have a set of answers that the user can select for each question
+* 1.2.5.2 Chatbot questions are semantically linked to each other in order to clarify the topic which user is looking for. 
 
-* 1.2.5.3 Chatbot shall give information depending on the answers to the questions asked to the user
+* 1.2.5.2 Chatbot shall have a set of answers that the user can select for each question and continue to get help from chatbot in a fast manner.
+
+* 1.2.5.3 Chatbot shall give information depending on the answers to the questions asked to the user.
 
 ### 1.2.6 Home Feed
 

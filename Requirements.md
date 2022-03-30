@@ -399,7 +399,7 @@ _user_: any type of user
 
   * ##### 1.2.4.4.2 Suggestions
 
-    * 1.2.4.4.2.1 Searchbar shall create a suggestion list, listing all searchables except strings, starting with the character sequence entered to the textbox
+    * 1.2.4.4.2.1 Searchbar shall create a suggestion list, listing all searchables except strings, starting with the character sequence entered into the textbox
 
     * 1.2.4.4.2.2 Suggestion list shall filter out searchables as more characters are typed into the textbox
 
@@ -438,6 +438,22 @@ _user_: any type of user
 * 1.2.6.2 Post previews that should be listed in an account's home feed should be determined using the history of that account (_see: 2.1.1.14_)
 
 ### 1.2.7 Messaging
+
+* 1.2.7.1 Messaging interface shall allow text messages
+
+* 1.2.7.2 Messaging interface shall allow media in the message
+
+* 1.2.7.3 Messaging interface shall allow the user to block another user
+
+* 1.2.7.4 Messaging interface shall allow the user to unblock another user
+
+* 1.2.7.5 Messaging interface shall not carry a message from the sender to the receiver if the receiver blocked the sender
+
+* 1.2.7.6 Messaging interface shall prompt the receiver if they want to receive a message from a user whom they have not received a message before
+
+* 1.2.7.8 Messaging interface shall allow users to turn off the messaging feature for themselves
+
+* 1.2.7.9 Messaging interface shall not carry a message from any user to a user who turned off the messaging feature
 
 # 2 Non-Functional Requirements
 

@@ -14,6 +14,7 @@
     * [1.2.5 Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot)
     * [1.2.6 Home Feed](https://github.com/bounswe/bounswe2022group6/wiki/Requirementsw#126-home-feed)
     * [1.2.7 Messaging](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#127-messaging)
+    * [1.2.8 Account Suspension]()
 * ## [2 Non-Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non-functional-requirements-1)
   * ### [2.1 Security](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#21-security-1)
   * ### [2.2 Response](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#22-response-1)
@@ -455,6 +456,14 @@ _user_: any type of user
 
 * 1.2.7.9 Messaging interface shall not carry a message from any user to a user who turned off the messaging feature
 
+### 1.2.8 Account Suspension
+
+* 1.2.8.1 Banned users shall not be able to create posts
+
+* 1.2.8.2 Banned users shall not be able to comment
+
+* 1.2.8.3 Banned users shall not be able to message any user
+
 # 2 Non-Functional Requirements
 
 ## 2.1 Security
@@ -467,7 +476,7 @@ _user_: any type of user
 
 * 2.1.4 The system shall use the HTTPS protocol.
 
-* 2.1.5 Users' personal information should be hidden to other members.
+* 2.1.5 Users' personal information should be hidden from other members.
 
 ## 2.2 Response
 
@@ -497,4 +506,4 @@ _user_: any type of user
 
 * 2.5.1 The system shall store the data securely.
 
-* 2.5.2 The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, whom it will be shared with.
+* 2.5.2 The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, whom it will be shared.

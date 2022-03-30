@@ -8,7 +8,7 @@
     * [1.1.4 Interactions Between The Users and the Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#114-interactions-between-the-users-and-the-chatbot)
   * ### [1.2 System Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#12-system-requirements-1)
     * [1.2.1 Accounts](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#121-accounts)
-    * [1.2.2 Doctor vericfication](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#122-doctor-vericfication)
+    * [1.2.2 Doctor verification](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#122-doctor-verification)
     * [1.2.3 Reputation System](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#123-reputation-system)
     * [1.2.4 Forum](https://github.com/bounswe/bounswe2022group6/wiki/Requirementsw#124-forum)
     * [1.2.5 Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot)
@@ -245,7 +245,7 @@ _user_: any type of user
 
   * 1.2.1.7.3 Accounts should allow staying logged in
 
-### 1.2.2 Doctor vericfication
+### 1.2.2 Doctor verification
 
 * 1.2.2.1 Doctor verification shall be achievable via either diploma tescil no or e-devlet bilgi bankası
 

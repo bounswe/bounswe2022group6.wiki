@@ -43,3 +43,12 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |2|Worked on the mockup of the [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) | Documentation| 240 min|
 </details>
 
+<details>
+<summary><b>Week 4 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended to the customer meeting | Meeting | 120 min|
+|2|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) | Meeting | 130 min|
+</details>
+

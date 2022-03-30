@@ -37,3 +37,13 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 |5|Attending to the review meeting |~30 minutes |Communication|
  
 </details>
+
+<details>
+<summary>Week 3</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attending the weekly meeting |~2 hours |Communication|
+|2|Creating a scenario and mockups for scenario#3 with Berfin Şimşek, Yusuf Erdem Nacar and Berk Turgut|~3 hours|Documentation|
+|3|Search the BOUNSWE-2021 for the last year's mockups and scenarios|~1 hour|Research|
+</details>

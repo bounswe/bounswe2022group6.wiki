@@ -71,9 +71,10 @@ You can reach me via any of the following channels:
 |---|---|---|---|---|
 |1|Worked on [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot).|Design|3.5 hours|[#35](https://github.com/bounswe/bounswe2022group6/issues/35)|
 |2|Restructured [Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups) page and inform necessary people.|Design|30 minutes|[#36](https://github.com/bounswe/bounswe2022group6/issues/36)|
-|3|Reviewed [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) and [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)|Review|1 hour|[#33](https://github.com/bounswe/bounswe2022group6/issues/33), [#34](https://github.com/bounswe/bounswe2022group6/issues/34)|
-|4|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022), where we discussed about the feedback received from customer.|Meeting|2 hours 10 minutes|-|
-|5|Created issues: [#35](https://github.com/bounswe/bounswe2022group6/issues/35), [#36](https://github.com/bounswe/bounswe2022group6/issues/36); contributed issues: [#33](https://github.com/bounswe/bounswe2022group6/issues/33), [#34](https://github.com/bounswe/bounswe2022group6/issues/34)|Documentation|-|-|
+|3|Reviewed [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post).|Review|30 minutes|[#34](https://github.com/bounswe/bounswe2022group6/issues/34)|
+|4|Reviewed [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum).|Review|30 minutes|[#33](https://github.com/bounswe/bounswe2022group6/issues/33)|
+|5|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022), where we discussed about the feedback received from customer.|Meeting|2 hours 10 minutes|-|
+|6|Created issues: [#35](https://github.com/bounswe/bounswe2022group6/issues/35), [#36](https://github.com/bounswe/bounswe2022group6/issues/36); contributed issues: [#33](https://github.com/bounswe/bounswe2022group6/issues/33), [#34](https://github.com/bounswe/bounswe2022group6/issues/34)|Documentation|-|-|
 
 </details>
 

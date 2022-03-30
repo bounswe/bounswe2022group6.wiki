@@ -1,6 +1,6 @@
 # Table of Contents
-* ## [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary)
-* ## [1 Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#1-functional-requirements)
+* ## [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary-1)
+* ## [1 Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#1-functional-requirements-1)
   * ### [1.1 User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements)
     * [1.1.1 Account Management](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#111-account-management)
     * [1.1.2 Interactions Between The Users and Forum](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#112-interactions-between-the-users-and-forum)

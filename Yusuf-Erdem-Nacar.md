@@ -64,7 +64,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Creating the issue [#40](https://github.com/bounswe/bounswe2022group6/issues/40) for the tasks above | Issue related | 10 minutes |
 |Commenting on the tasks under the issue [#40](https://github.com/bounswe/bounswe2022group6/issues/40)| Issue related | 15 minutes |
 
-# WEEK #4
+# WEEK #5
 |Task|Type of Work|Duration|
 |---|---|---|
 |Attending the weekly meeting|Communication|2 hours|

@@ -11,10 +11,10 @@ A few of my hobbies are origami and drawing and I love cinematography.
 - yusuferdem.n@gmail.com
 ## 📆 Weekly Effort Tracking
 
-* ### [WEEK #1]()
-* ### [WEEK #2]()
-* ### [WEEK #3]()
-* ### [WEEK #4]()
+* ### [WEEK #1](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-1-1)
+* ### [WEEK #2](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-2-1)
+* ### [WEEK #3](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-3-1)
+* ### [WEEK #4](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-4-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|

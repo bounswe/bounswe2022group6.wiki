@@ -15,6 +15,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #2](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-2-1)
 * ### [WEEK #3](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-3-1)
 * ### [WEEK #4](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-4-1)
+* ### [WEEK #5](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-5-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|
@@ -62,3 +63,12 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Organizing the [requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) according to the lectures | Documentation | 25 minutes |
 |Creating the issue [#40](https://github.com/bounswe/bounswe2022group6/issues/40) for the tasks above | Issue related | 10 minutes |
 |Commenting on the tasks under the issue [#40](https://github.com/bounswe/bounswe2022group6/issues/40)| Issue related | 15 minutes |
+
+# WEEK #4
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending the weekly meeting|Communication|2 hours|
+|Attending the weekly customer meeting|Communication|45 minutes|
+|Reviewing and updating [chatbot requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot) | Documentation | 15 minutes |
+|Commenting changes about the [chatbot requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot) to the issue [#25](https://github.com/bounswe/bounswe2022group6/issues/25) | Issue related | 5 minutes |
+|Opening issue [#44](https://github.com/bounswe/bounswe2022group6/issues/44) for the addition of the reporting system requirements to the [requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) | Issue related | 5 minutes |

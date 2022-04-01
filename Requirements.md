@@ -134,7 +134,9 @@ _user_: any type of user
 
 * 1.1.4.1 Users shall be able to ask predetermined questions to the chatbot
 
-* 1.1.4.2 Users shall be able to choose a predetermined answer to the followup questions of the chatbot
+* 1.1.4.2 Users shall be able to choose a predetermined answer to the follow-up questions of the chatbot
+
+* 1.1.4.3 Users shall be able to acquire information from the chatbot depending on their answers to the questions asked by the chatbot.
 
 ## 1.2 System Requirements
 
@@ -200,7 +202,7 @@ _user_: any type of user
 
 * #### 1.2.1.4 Editing the Information in an Account
 
-  * 1.2.1.4.1 Accounts shall allow changing the email addres in it
+  * 1.2.1.4.1 Accounts shall allow changing the email address in it
 
   * 1.2.1.4.2 Accounts shall allow changing the phone number in it
 
@@ -380,7 +382,7 @@ _user_: any type of user
 
     * 1.2.4.3.4.1 Comment deleting process shall allow deleting a comment along with its comments
 
-    * 1.2.4.3.4.2 Comment deleting process shall require confirmation from the user who is deleting the comment
+    * 1.2.4.3.4.2 Comment deleting process shall require a confirmation from the user who is deleting the comment
 
   * ##### 1.2.4.3.5 Viewing a Comment
 
@@ -426,13 +428,17 @@ _user_: any type of user
 
 ### 1.2.5 Chatbot
 
-* 1.2.5.1 Chatbot shall have a set of questions which are preset by the admin that help the users in order to get rapid answers to daily questions.
+* 1.2.5.1 Chatbot shall have a set of questions that are predetermined in the system that the users can select to ask the chatbot.
 
-* 1.2.5.2 Chatbot questions are semantically linked to each other in order to clarify the topic which user is looking for. 
+* 1.2.5.2 The predetermined questions that the chatbot presents should be about how to use the app.
 
-* 1.2.5.2 Chatbot shall have a set of answers that the user can select for each question and continue to get help from chatbot in a fast manner.
+* 1.2.5.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
 
-* 1.2.5.3 Chatbot shall give information depending on the answers to the questions asked to the user.
+* 1.2.5.4 Chatbot questions are semantically linked to each other in order to clarify the topic which the user is looking for.
+
+* 1.2.5.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
+
+* 1.2.5.6 The information presented by the chatbot should contain information about the location or the functionality of a certain feature of the app.
 
 ### 1.2.6 Home Feed
 

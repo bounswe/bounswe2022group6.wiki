@@ -10,9 +10,13 @@ A few of my hobbies are origami and drawing and I love cinematography.
 - [LinkedIn](https://www.linkedin.com/in/yusuf-erdem-nacar-98ab06171/)
 - yusuferdem.n@gmail.com
 ## 📆 Weekly Effort Tracking
-<details>
-<summary>Week #1</summary>
 
+* ### [WEEK #1]()
+* ### [WEEK #2]()
+* ### [WEEK #3]()
+* ### [WEEK #4]()
+
+# WEEK #1
 |Task|Type of Work|Duration|
 |---|---|---|
 |Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)|Communication|1 hour|
@@ -25,11 +29,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Adding a repository description to the [repository research page](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)|Documentation|10 minutes|
 |Attending the [review meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)|Communication|30 minutes|
 
-</details>
-
-<details>
-<summary>Week #2</summary>
-
+# WEEK #2
 |Task|Type of Work|Duration|
 |---|---|---|
 |Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)|Communication|40 minutes|
@@ -39,11 +39,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Filling the forum requirements part of the [requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) with [Artun](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)|Documentation|1 hour|
 |Editing type-of-work labels|Issue related|5 minutes|
 
-</details>
-
-<details>
-<summary>Week #3</summary>
-
+# WEEK #3
 |Task|Type of Work|Duration|
 |---|---|---|
 |Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Communication|1 hour 35 minutes|
@@ -52,3 +48,17 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Creating mockup mobile app screenshots for the [scenario #3 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) and uploading them under the [mockups](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum#mockups) header| Documentation | 3 hours 50 minutes |
 
 </details>
+
+# WEEK #4
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Communication|2 hours 15 minutes|
+|Reviewing forum requirements|Documentation|1 hour 15 minutes|
+|Listing the topics that need to be updated in the requirements| Documentation | 35 minutes |
+|Researching different requirement classification methods| Research | 30 minutes |
+|Planning on how to categorize the requirements for our project| Documentation | 40 minutes |
+|Listing the updated versions of the requirement topics and items that are updated according to the discussions in the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) | Documentation| 4 hours 35 minutes |
+|Updating the [requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) with the updated items | Documentation | 15 minutes |
+|Organizing the [requirements page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) according to the lectures | Documentation | 25 minutes |
+|Creating the issue [#40](https://github.com/bounswe/bounswe2022group6/issues/40) for the tasks above | Issue related | 10 minutes |
+|Commenting on the tasks under the issue [#40](https://github.com/bounswe/bounswe2022group6/issues/40)| Issue related | 15 minutes |

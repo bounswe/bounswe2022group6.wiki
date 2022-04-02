@@ -46,7 +46,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 |Task|Type|Duration|
 |---|---|---|
 |Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) where we discussed the customer meeting thoroughly. | Meeting| 2 hour |
-|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) where we decided which parts to change in the scenarios.| 2 hour |
+|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) where we decided which parts to change in the scenarios.| Meeting| 2 hour |
 |Created [Updating Scenario #1](https://github.com/bounswe/bounswe2022group6/issues/47) issue| Issue Related | 10 min|
 |Reviewed [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) and shared some possible changes under the [Updating Scenario #1](https://github.com/bounswe/bounswe2022group6/issues/47) issue| Issue Related | 30 min|
 |Updated minor inconsistencies in the [Requirements Page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements)| Documentation| 10 min|

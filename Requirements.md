@@ -79,6 +79,8 @@
 
 * 1.1.1.10 Registered users shall be able to turn off the messaging feature in order not to recieve any messages.
 
+* 1.1.1.11 Registered users shall be able to turn off the notifications feature in order not to recieve any notifications related to posts.
+
 ### 1.1.2 Interactions Between The Users and Forum
 
 * #### 1.1.2.1 Interactions Between the Users and the Searchbar
@@ -490,7 +492,7 @@
 * 1.2.8.3 Banned users shall not be able to message any user
 
 ### 1.2.9 Notifications
-* 1.2.9.1 TBA
+* 1.2.9.1 When a post is shared, in the top 5 most active doctor-type users whose notifications are turned on (see 1.1.1.11) 
 
 # 2 Non-Functional Requirements
 

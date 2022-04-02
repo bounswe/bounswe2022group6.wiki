@@ -24,48 +24,55 @@
 
 ##  Actions
 
-1.	She is on the Home Page.
-2.	She clicks the “New Post” button. A prompt opened which asks for the type of post.
-3.	She selects “Experience”. Experience type post creation page opens.
-4.	She fills the body parts and adds an image.
-5.	She clicks the “Post” button. 
-6.	She logged out.
+1.	She is on the Home page.
+2.	She clicks the “New Post” button. Post creation page opens.
+3.	She enters the title, fills the body part, and adds an image of her before and after plastic surgery.
+4.	She selects the related labels to make post be easily findable. Then, she clicks the “Post” button.
+5.	The post appears in Home page. She logged out.
+
 
 ## Acceptance Criteria
 
-* 1.1.1.4.1 Users shall be able to log in to the system by entering either their username or e-mail and password.
-* 1.1.2.1.1 A user shall be able to look for information in the forum with a search feature.
-* 1.1.2.1.2 A user shall be able to share their experiences in the forum.
-* 1.1.2.1.6 The range of file type and size that can be posted by the users shall be restricted to as jpg, pdf, mp4, and max size: 50MB
-* 1.2.1.1.1 Users shall be able to create posts/threads on the forum.
-* 1.2.1.1.6 Users shall be able to add documents/images/videos to their posts via an add button.
-* 1.2.1.1.7 The addition of a document/image/video shall require a confirmation from the admins to prevent the posting of content that may be harmful.
-* 2.3.1. The application shall be available as a native website via modern web browsers.
-* 2.3.2. The application shall be available as a native mobile application on Android platforms.
+* 1.1.2.2.1 Registered users shall be able to create posts
+* 1.2.1.1.15 Accounts shall have a home feed
+* 1.2.1.7.3 Accounts should allow staying logged in
+* 1.2.4.1.1.1 Posts shall have a title
+* 1.2.4.1.1.2 Posts shall have a description
+* 1.2.4.1.1.3 Posts shall have an author
+* 1.2.4.1.1.4 Posts shall have upvote counts
+* 1.2.4.1.1.5 Posts shall have downvote counts
+* 1.2.4.1.1.7 Posts shall have any number of labels
+* 1.2.4.1.1.8 Posts shall not have more than one field label
+* 1.2.4.1.2.1 Post creation process shall require a title
+* 1.2.4.1.2.2 Post creation process shall require a description
+* 1.2.4.1.2.3 Post creation process should require a field label
+* 1.2.4.1.2.4 Post creation process shall allow adding any number of labels
+* 1.2.4.1.2.5 Post creation process shall allow adding media
+* 1.2.4.2.1 Labels shall have a unique name
+* 1.2.4.2.4 Label types shall have a unique and easily distinguishable color
+* 1.2.4.5.1 Post preview shall act as a hyperlink to the post it belongs to
+* 1.2.6.1 Home feed shall be a list of post previews
+* 2.3.1 The application shall be available as a native website via modern web browsers.
+
 
 ## Mockups
 
 1. She already logged in and the website is open in her browser.
 
-![sayfa1](https://user-images.githubusercontent.com/74210334/159521778-53284979-ed04-46c4-9457-c7b188c9a1f5.png)
+![sayfa1](https://user-images.githubusercontent.com/74210334/161385131-235b7d62-2780-4829-b7be-0ac0b7c3c82d.png)
 
-2. She clicks the "New Post" button and a prompt appears which asks for the type of post.
+2. She clicks the "New Post" button and post creation page opens.
 
-![sayfa2](https://user-images.githubusercontent.com/74210334/159528139-11b82ed5-84cf-439c-a2d9-2203426f46a7.png)
+![sayfa2](https://user-images.githubusercontent.com/74210334/161385270-0fa880f5-5efa-452d-8992-2ae906cee6dd.png)
 
-3. She selects the type as "Experience".
+3. She enters the title, fills the body part, and adds an image of her before and after plastic surgery.
 
-![sayfa3](https://user-images.githubusercontent.com/74210334/159528220-97fd5c3a-e49b-4e78-a241-63c476f4a436.png)
+![sayfa3](https://user-images.githubusercontent.com/74210334/161385168-f2ddd1a6-8d2e-4514-8dcf-e269db0c3ec3.png)
 
-4. Experience type post creation page opens.
+4. She selects the related labels to make post be easily findable. Then, she clicks the “Post” button.
 
-![sayfa4](https://user-images.githubusercontent.com/74210334/159528257-cfe5777f-c0c7-40cf-92f5-4d80e0310b88.png)
+![sayfa4](https://user-images.githubusercontent.com/74210334/161385192-899c0de2-a905-41bc-b810-3662b4dece76.png)
 
-5. She fills the title and body part and adds a picture of herself. She clicks the "Post" button. 
+5. The post appears in Home page.
 
-![sayfa5](https://user-images.githubusercontent.com/74210334/159528294-399b7dd4-5302-4383-b596-06e31da3a5e6.png)
-
-6. The post appears in Home page.
-
-![sayfa6](https://user-images.githubusercontent.com/74210334/159528340-8b5f1964-d6a2-4c99-afa3-4fb69556b43f.png)
-
+![sayfa5](https://user-images.githubusercontent.com/74210334/161385220-f03fb5af-e606-499b-aa2d-3234c94aea07.png)

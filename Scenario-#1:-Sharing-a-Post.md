@@ -28,7 +28,7 @@
 2.	She clicks the “New Post” button. Post creation page opens.
 3.	She enters the title, fills the body part, and adds an image of her before and after plastic surgery.
 4.	She selects the related labels to make post be easily findable. Then, she clicks the “Post” button.
-5.	The post appears in Home page. She logged out.
+5.	The post appears in Home page. She logs out.
 
 
 ## Acceptance Criteria

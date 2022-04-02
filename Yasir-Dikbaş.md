@@ -30,15 +30,11 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 
 
 </details>
-<summary>Week #3</summary>
+<summary>Week 3</summary>
 
-|Task|Type of Work|Duration|
-|---|---|---|
-|1|Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Communication|1 hour 35 minutes|
-|2|Checking forum requirements |Documentation|1 hour 15 minutes|
-|3|Creating a scenario about sharing a post [scenario #1 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)|Documentation|1 hour 25 minutes|
-|4|Discussing about mock-up  [scenario #1 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)|Documentation|30 minutes|
-
- 
-</details>
-
+|#|Task|Type of Work|Duration|
+|---|---|---|---|
+|1|Checked our predecessors' scenarios & mock-ups | Research |45 minutes |
+|2|Attended weekly meeting  | Communication |1 hour 35 minutes |
+|3|Created [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) with Hatice, Alp Eren and Aral| Documentation |1 hour 50 minutes|
+|4|Reviewing project requirements| Documentation|40 minutes|

@@ -260,7 +260,7 @@
 
   * 1.2.1.7.2 Accounts shall not allow login after 5 failed attempts due to incorrect password
 
-  * 1.2.1.7.3 Accounts should allow staying logged in
+  * 1.2.1.7.3 Accounts shall allow staying logged in
 
 ### 1.2.2 Doctor verification
 

@@ -26,6 +26,7 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 |3|Reporting findings about KVKK|Documentation|20 minutes|
 |4|Taking part in the review meeting|Meeting|2 hours 15 minutes|
 |5|Brainstorming about the user to user functional requirements and writing them down|Documentation|45 minutes|
+</details>
 
 
 </details>
@@ -36,7 +37,7 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 |1|Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Communication|1 hour 35 minutes|
 |2|Checking forum requirements |Documentation|1 hour 15 minutes|
 |3|Creating a scenario about sharing a post [scenario #1 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)|Documentation|1 hour 25 minutes|
-|4|Discussing about mockup  [scenario #1 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)|Documentation|30 minutes|
+|4|Discussing about mock-up  [scenario #1 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)|Documentation|30 minutes|
 
  
 </details>

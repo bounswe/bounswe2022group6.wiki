@@ -35,7 +35,7 @@
 
 * 1.1.2.2.1 Registered users shall be able to create posts
 * 1.2.1.1.15 Accounts shall have a home feed
-* 1.2.1.7.3 Accounts should allow staying logged in
+* 1.2.1.7.3 Accounts shall allow staying logged in
 * 1.2.4.1.1.1 Posts shall have a title
 * 1.2.4.1.1.2 Posts shall have a description
 * 1.2.4.1.1.3 Posts shall have an author

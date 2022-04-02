@@ -15,6 +15,7 @@
     * [1.2.6 Home Feed](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#126-home-feed)
     * [1.2.7 Messaging](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#127-messaging)
     * [1.2.8 Account Suspension](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#128-account-suspension)
+    * [1.2.9 Notifications](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#129-notifications)
 * ## [2 Non-Functional Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non-functional-requirements-1)
   * ### [2.1 Security](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#21-security-1)
   * ### [2.2 Response](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#22-response-1)
@@ -487,6 +488,9 @@
 * 1.2.8.2 Banned users shall not be able to comment
 
 * 1.2.8.3 Banned users shall not be able to message any user
+
+### 1.2.9 Notifications
+* 1.2.9.1 TBA
 
 # 2 Non-Functional Requirements
 

@@ -163,7 +163,7 @@
 
 ### 1.2.1 Accounts
 
-* #### 1.2.1.1 Properties
+* #### 1.2.1.1 Account Properties
 
   * 1.2.1.1.1 Accounts shall have a unique username
 
@@ -194,6 +194,8 @@
   * 1.2.1.1.14 Accounts shall have a history that keeps track of the posts visited by the owner of that account
 
   * 1.2.1.1.15 Accounts shall have a home feed
+
+  * 1.2.1.1.16 For the pre-defined cases, accounts shall be able to send a revision request to be approved by the admin (will be referred in the relevant requirements)
 
 * #### 1.2.1.2 Creating an Account
 
@@ -275,6 +277,8 @@
 
 * 1.2.2.2 Both doctor verification methods shall require a confirmation from an admin
 
+* 1.2.2.3 The area of expertise of the doctor shall be matched with their account in the process of doctor verification (see 1.2.1.1.16)
+
 ### 1.2.3 Reputation System
 
 * 1.2.3.1 New accounts shall have 0 reputation
@@ -289,7 +293,7 @@
 
 * #### 1.2.4.1 Posts
 
-  * ##### 1.2.4.1.1 Properties
+  * ##### 1.2.4.1.1 Post Properties
 
     * 1.2.4.1.1.1 Posts shall have a title
 
@@ -375,7 +379,7 @@
 
 * #### 1.2.4.3 Comments
 
-  * ##### 1.2.4.3.1 Properties
+  * ##### 1.2.4.3.1 Comment Properties
 
     * 1.2.4.3.1.1 Comments shall have a description
 
@@ -415,7 +419,7 @@
 
 * #### 1.2.4.4 Searchbar
 
-  * ##### 1.2.4.4.1 Properties
+  * ##### 1.2.4.4.1 Searchbar Properties
 
     * 1.2.4.4.1.1 Searchbar shall have a textbox accepting alphanumeric and special characters
 
@@ -492,7 +496,8 @@
 * 1.2.8.3 Banned users shall not be able to message any user
 
 ### 1.2.9 Notifications
-* 1.2.9.1 When a post is shared, in the top 5 most active doctor-type users whose notifications are turned on (see 1.1.1.11) 
+* 1.2.9.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise match the content label of the post (see 1.2.2.3) and notifications are turned on (see 1.1.1.11) should be notified.
+* 1.2.9.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
 
 # 2 Non-Functional Requirements
 

@@ -106,13 +106,13 @@
 
   * 1.1.2.2.11 Registered users and admins shall be able to downvote posts
 
-  * 1.1.2.2.12 Registered users and admins shall be able to remove their votes from a post
+  * 1.1.2.2.12 Registered users and admins shall be able to unvote their votes from a post
 
   * 1.1.2.2.13 Registered users and admins shall be able to upvote comments
 
   * 1.1.2.2.14 Registered users and admins shall be able to downvote comments
 
-  * 1.1.2.2.15 Registered users and admins shall be able to remove their votes from a comment
+  * 1.1.2.2.15 Registered users and admins shall be able to unvote their votes from a comment
 
 ### 1.1.3 Interactions Between The Users
 

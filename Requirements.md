@@ -24,31 +24,31 @@
 
 # Glossary
 
-_admin_: any user who monitors and moderates the content on the app
+- **_admin_**: Any user who monitors and moderates the content on the app.
 
-_author_: the user who is the creator of a post
+- **_author_**: The user who is the creator of a post.
 
-_comment section_: the section of a post/comment where the comments on that post/comment are located
+- **_comment section_**: The section of a post/comment where the comments on that post/comment are located.
 
-_content labels_: any medical label that may be relevant to the content of a post and not a field label (i.e. diseases, symptoms) (DBpedia or any other ontology)
+- **_content labels_**: Any medical label that may be relevant to the content of a post and not a field label (i.e. diseases, symptoms), for example DBpedia or any other ontology.
 
-_doctor_: any registered user who verified that they are a doctor
+- **_doctor_**: Any registered user who has verified that they are a doctor.
 
-_field label_: labels for medical fields
+- **_field label_**: Labels for medical fields.
 
-_label type_: post-type, field or content
+- **_label type_**: Post-type, field or content.
 
-_post preview_: a card containing the title, upvote & comment counts and a brief of the post it belongs to
+- **_post preview_**: A card containing the title, upvote & comment counts and brief of a post.
 
-_post-type labels_: information, experience, advice, question
+- **_post-type labels_**: Information, experience, advice, question.
 
-_registered user_: any user who created an account
+- **_registered user_**: Any user who created an account.
 
-_searchable_: usernames, content labels, field labels, post type labels, strings, location
+- **_searchable_**: Usernames, content labels, field labels, post type labels, strings, location.
 
-_suggestion list_: a scrollable dropdown list of searchables
+- **_suggestion list_**: A scrollable dropdown list of searchables.
 
-_user_: any type of user
+- **_user_**: Any type of user.
 
 # 1 Functional Requirements
 

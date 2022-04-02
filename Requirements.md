@@ -76,6 +76,8 @@
 
 * 1.1.1.9 Admins shall be able to delete an account
 
+* 1.1.1.10 Registered users shall be able to turn off the messaging feature in order not to recieve any messages.
+
 ### 1.1.2 Interactions Between The Users and Forum
 
 * #### 1.1.2.1 Interactions Between the Users and the Searchbar
@@ -476,9 +478,7 @@
 
 * 1.2.7.6 Messaging interface shall prompt the receiver if they want to receive a message from a user whom they have not received a message before
 
-* 1.2.7.8 Messaging interface shall allow users to turn off the messaging feature for themselves
-
-* 1.2.7.9 Messaging interface shall not carry a message from any user to a user who turned off the messaging feature
+* 1.2.7.8 Messaging interface shall prevent any user from writing a message to a user who turned off the messaging feature (see 1.1.1.10)
 
 ### 1.2.8 Account Suspension
 

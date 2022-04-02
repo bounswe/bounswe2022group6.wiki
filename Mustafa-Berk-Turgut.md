@@ -59,6 +59,6 @@ Please open the table below before clicking on the week that you want to look at
 ### 28 Mar - 3 Apr
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
-|1|2.04|Organisational |Participated in the team meeting held to work on Use Case, Class and Sequence Diagrams. I helped review our [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) Page and listed actions to be placed in our diagrams. |2h0|
+|1|2.04|Organisational |Participated in the team meeting held to work on Use Case, Class and Sequence Diagrams. I helped review & update our [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) Page and listed actions to be placed in our diagrams. |3h5|
 
 </details>

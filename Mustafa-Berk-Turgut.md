@@ -60,5 +60,6 @@ Please open the table below before clicking on the week that you want to look at
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|2.04|Organisational |Participated in the team meeting held to work on Use Case, Class and Sequence Diagrams. I helped review & update our [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) Page and listed actions to be placed in our diagrams. |3h5|
+|2|2.04|Documentation |Self assigned and finished the [issue #50](https://github.com/bounswe/bounswe2022group6/issues/50) as decided as an action item in the meeting. |0h55|
 
 </details>

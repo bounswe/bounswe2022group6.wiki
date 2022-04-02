@@ -130,6 +130,20 @@
 
   * 1.1.3.2.3 Registered users shall be able to block another user
 
+* #### 1.1.3.3 Reporting
+
+  * 1.1.3.3.1 Registered users shall be able to report other registered users for spam
+
+  * 1.1.3.3.2 Registered users shall be able to report other registered users for harassment
+
+  * 1.1.3.3.3 Registered users shall be able to report posts or comments for misinformation
+
+  * 1.1.3.3.4 Registered users shall be able to report posts or comments for content violating the app rules
+
+  * 1.1.3.3.5 Registered users shall be able to report posts or comments for content mislabeling
+
+  * 1.1.3.3.6 Admins shall be able to list reported posts along with their reason for reporting.
+
 ### 1.1.4 Interactions Between The Users and the Chatbot
 
 * 1.1.4.1 Users shall be able to ask predetermined questions to the chatbot

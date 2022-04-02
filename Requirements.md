@@ -498,6 +498,8 @@
 ### 1.2.9 Notifications
 * 1.2.9.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise match the content label of the post (see 1.2.2.3) and notifications are turned on (see 1.1.1.11) should be notified.
 * 1.2.9.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
+* 1.2.9.3 When the number of upvotes a post or comment gets surpasses a certain amount, its author shall be notified.
+* 1.2.9.4 When a post gets a comment, its author shall be notified.
 
 # 2 Non-Functional Requirements
 

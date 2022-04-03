@@ -42,3 +42,4 @@
 |3|Improving report user operations|Artun Akdoğan, Bedirhan Pamukcuoglu|04.04.2022|
 |4|Integrity reviews |Berk Turgut, Aral Dörtoğul|04.04.2022|
 |5|Organization review|Ali Kaan Biber, Yasir Dikbaş, Alp Eren İnceoğlu|04.04.2022|
+|6|Updating the requirements with a section for Notifications |Berk Turgut |04.04.2022|

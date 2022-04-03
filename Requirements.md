@@ -225,25 +225,25 @@
 
   * ##### 1.1.2.3.1 Creating a Comment
   
-    * Registered users shall be able to comment under a post
+    * 1.1.2.3.1.1 Registered users shall be able to comment under a post
+    
+    * 1.1.2.3.1.2 Registered users shall be able to comment under a comment
 	
-	* Registered users shall be able to comment under a comment
+    * 1.1.2.3.1.3 Registered users shall be able to add media to their comment
 	
-	* Registered users shall be able to add media to their comment
-	
-	* Registered users shall be able to mark their comments as nsfw and blur the media attached to it
+    * 1.1.2.3.1.4 Registered users shall be able to mark their comments as nsfw and blur the media attached to it
   
-    * Registered users shall be able to mention other registered users in their comment
+    * 1.1.2.3.1.5 Registered users shall be able to mention other registered users in their comment
 	
-	* Banned users shall not be able to create a comment
+    * 1.1.2.3.1.6 Banned users shall not be able to create a comment
 	
   * ##### 1.1.2.3.2 Editing a Comment
   
-    * Registered users shall be able to edit their comments' description
+    * 1.1.2.3.2.1 Registered users shall be able to edit their comments' description
 	
-	* Registered users shall be able to add  media to their comments
+    * 1.1.2.3.2.2 Registered users shall be able to add  media to their comments
 	
-	* Registered users shall be able to remove media from their comments
+    * 1.1.2.3.2.3 Registered users shall be able to remove media from their comments
   
   * ##### 1.1.2.3.3 Deleting a Comment
   

@@ -371,7 +371,7 @@
 
 * 1.2.3.1 Chatbot shall have a set of questions that are predetermined in the system that the users can select to ask the chatbot.
 
-* 1.2.3.2 The predetermined questions that the chatbot presents should be about how to use the app.
+* 1.2.3.2 The predetermined questions that the chatbot presents shall include how to use the app.
 
 * 1.2.3.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
 

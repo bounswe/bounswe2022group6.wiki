@@ -109,6 +109,10 @@
 
   * 1.1.1.3.10 Registered users shall be able to turn off the notifications feature in order not to receive any notifications related to posts.  
 
+  * 1.1.1.3.11 Registered users shall be able to turn on the messaging feature in order to receive messages.
+
+  * 1.1.1.3.12 Registered users shall be able to turn on the notifications feature in order to receive notifications related to posts.
+
 * #### 1.1.1.4 Removing Information from an Account
 
   * 1.1.1.4.1 Registered users shall be able to remove the email address from their account if there is a phone number in it

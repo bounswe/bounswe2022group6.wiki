@@ -261,13 +261,13 @@
 	
 	* 1.1.2.3.4.3 Registered users shall be able to unvote comments
 	
-* #### 1.1.2.5 Labels
+* #### 1.1.2.4 Labels
   
-  * 1.1.2.5.1 Admins shall be able to add a label to the system
+  * 1.1.2.4.1 Admins shall be able to add a label to the system
 
-  * 1.1.2.5.2 Admins shall be able to edit a label
+  * 1.1.2.4.2 Admins shall be able to edit a label
 
-  * 1.1.2.5.3 Admins shall be able to remove a label
+  * 1.1.2.4.3 Admins shall be able to remove a label
 
 ### 1.1.3 Interactions Between The Users
 

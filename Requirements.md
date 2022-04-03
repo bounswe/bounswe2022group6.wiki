@@ -319,85 +319,85 @@
 
 ## 1.2 System Requirements
 
-### 1.2.3 Reputation System
+### 1.2.1 Reputation System
 
-* 1.2.3.1 New accounts shall have 0 reputation
+* 1.2.1.1 New accounts shall have 0 reputation
 
-* 1.2.3.2 Upvotes a user's posts and comments get shall increase their account's reputation
+* 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation
 
-* 1.2.3.3 Downvotes a user's posts and comments get shall decrease their account's reputation
+* 1.2.1.3 Downvotes a user's posts and comments get shall decrease their account's reputation
 
-* 1.2.3.4 Users whose account has a negative reputation gets banned automatically by the system
+* 1.2.1.4 Users whose account has a negative reputation gets banned automatically by the system
 
-### 1.2.4 Forum
+### 1.2.2 Forum
 
-* #### 1.2.4.2 Labels
+* #### 1.2.2.1 Labels
 
-  * 1.2.4.2.1 Labels shall have a unique name
+  * 1.2.2.1.1 Labels shall have a unique name
 
-  * 1.2.4.2.2 Labels shall have a label type
+  * 1.2.2.1.2 Labels shall have a label type
 
-  * 1.2.4.2.3 Content labels shall have an ontological connection to at least one of the field labels
+  * 1.2.2.1.3 Content labels shall have an ontological connection to at least one of the field labels
 
-  * 1.2.4.2.4 Label types shall have a unique and easily distinguishable color
+  * 1.2.2.1.4 Label types shall have a unique and easily distinguishable color
 
-* #### 1.2.4.4 Searchbar
+* #### 1.2.2.2 Searchbar
 
-  * ##### 1.2.4.4.2 Suggestions
+  * ##### 1.2.2.2.1 Suggestion List
 
-    * 1.2.4.4.2.1 Searchbar shall create a suggestion list, listing all searchables except strings, starting with the character sequence entered into the textbox
+    * 1.2.2.2.1.1 Searchbar shall create a suggestion list, listing all searchables except strings, starting with the character sequence entered into the textbox
 
-    * 1.2.4.4.2.2 Suggestion list shall filter out searchables as more characters are typed into the textbox
+    * 1.2.2.2.1.2 Suggestion list shall filter out searchables as more characters are typed into the textbox
 
-    * 1.2.4.4.2.3 Suggestion list shall have a row at the top containing filter switches for the names of the searchable classes.
+    * 1.2.2.2.1.3 Suggestion list shall have a row at the top containing filter switches for the names of the searchable classes.
 
-    * 1.2.4.4.2.4 Flipping a switch other than the string switch shall filter out all other types of searchables from the suggestion list
+    * 1.2.2.2.1.4 Flipping a switch other than the string switch shall filter out all other types of searchables from the suggestion list
 
-    * 1.2.4.4.2.5 Flipping the string switch shall add the string typed into the textbox of the searchbar as a searchable to the search
+    * 1.2.2.2.1.5 Flipping the string switch shall add the string typed into the textbox of the searchbar as a searchable to the search
 
-    * 1.2.4.4.2.6 Selecting a searchable from the suggestion list shall add the selected searchable to the search
+    * 1.2.2.2.1.6 Selecting a searchable from the suggestion list shall add the selected searchable to the search
 
-  * ##### 1.2.4.4.3 Searching
+  * ##### 1.2.2.2.2 Searching
 
-    * 1.2.4.4.3.1 Search results shall be a list of post previews of the posts having the searchables that the search is done by
+    * 1.2.2.2.2.1 Search results shall be a list of post previews of the posts having the searchables that the search is done by
 
-    * 1.2.4.4.3.2 Search results shall be sorted by most upvoted in the last month by default
+    * 1.2.2.2.2.2 Search results shall be sorted by most upvoted in the last month by default
 
-* #### 1.2.4.5 Post Previews
+* #### 1.2.2.3 Post Previews
 
-  * 1.2.4.5.1 Post preview shall act as a hyperlink to the post it belongs to
+  * 1.2.2.3.1 Post preview shall act as a hyperlink to the post it belongs to
 
-### 1.2.5 Chatbot
+### 1.2.3 Chatbot
 
-* 1.2.5.1 Chatbot shall have a set of questions that are predetermined in the system that the users can select to ask the chatbot.
+* 1.2.3.1 Chatbot shall have a set of questions that are predetermined in the system that the users can select to ask the chatbot.
 
-* 1.2.5.2 The predetermined questions that the chatbot presents should be about how to use the app.
+* 1.2.3.2 The predetermined questions that the chatbot presents should be about how to use the app.
 
-* 1.2.5.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
+* 1.2.3.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
 
-* 1.2.5.4 Chatbot questions are semantically linked to each other in order to clarify the topic which the user is looking for.
+* 1.2.3.4 Chatbot questions are semantically linked to each other in order to clarify the topic which the user is looking for.
 
-* 1.2.5.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
+* 1.2.3.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
 
-* 1.2.5.6 The information presented by the chatbot should contain information about the location or the functionality of a certain feature of the app.
+* 1.2.3.6 The information presented by the chatbot should contain information about the location or the functionality of a certain feature of the app.
 
-### 1.2.6 Home Feed
+### 1.2.4 Home Feed
 
-* 1.2.6.1 Every account shall have a home feed
+* 1.2.4.1 Every account shall have a home feed
 
-* 1.2.6.2 Home feed shall be a list of post previews
+* 1.2.4.2 Home feed shall be a list of post previews
 
-* 1.2.6.3 Post previews that should be listed in an account's home feed shall consist of the trending posts grouped 10 by 10.
+* 1.2.4.3 Post previews that should be listed in an account's home feed shall consist of the trending posts grouped 10 by 10.
 
-### 1.2.9 Notifications
+### 1.2.5 Notifications
 
-* 1.2.9.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise match the content label of the post (see 1.2.2.3) and notifications are turned on (see 1.1.1.11) should be notified.
+* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise match the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.10) should be notified.
 
-* 1.2.9.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
+* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
 
-* 1.2.9.3 When the number of upvotes a post or comment gets surpasses a certain amount, its author shall be notified.
+* 1.2.5.3 When the number of upvotes a post or comment gets surpasses a certain amount, its author shall be notified.
 
-* 1.2.9.4 When a post gets a comment, its author shall be notified.
+* 1.2.5.4 When a post gets a comment, its author shall be notified.
 
 # 2 Non-Functional Requirements
 

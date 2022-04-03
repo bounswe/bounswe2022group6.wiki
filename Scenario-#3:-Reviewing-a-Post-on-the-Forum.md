@@ -46,10 +46,11 @@
 
 ## Acceptance Criteria
 * 1.1.1.3.12 Registered users shall be able to turn on the notifications feature in order to receive notifications related to posts.
-* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
+* 1.1.1.6.3 Registered users shall be able to stay logged in.
+* 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post.
 * 1.1.2.2.5.1 Registered users shall be able to upvote posts.
 * 1.1.2.2.5.2 Registered users shall be able to downvote posts.
 * 1.1.2.2.5.3 Registered users shall be able to unvote posts.
 * 1.1.2.3.1.1 Registered users shall be able to comment under a post.
-* 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post.
 * 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation.
+* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.

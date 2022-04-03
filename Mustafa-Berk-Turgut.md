@@ -61,6 +61,6 @@ Please open the table below before clicking on the week that you want to look at
 |---|---|---|---|---|
 |1|2.04|Organisational |Participated in the team meeting held to work on Use Case, Class and Sequence Diagrams. I helped review & update our [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) Page and listed actions to be placed in our diagrams. |3h5|
 |2|2.04|Documentation |Self assigned and finished the [issue #50](https://github.com/bounswe/bounswe2022group6/issues/50) as decided as an action item in the meeting. |0h55|
-|3|3.04| Documentation |Held a meeting with Yusuf Erdem Nacar to review his work on the requirements due to [issue #52](https://github.com/bounswe/bounswe2022group6/issues/52). Fixed typos & numbering errors and helped reorganize the requirement catagories. |0h50|
+|3|3.04| Documentation |Held a meeting with Yusuf Erdem Nacar to review his work on the requirements due to [issue #52](https://github.com/bounswe/bounswe2022group6/issues/52). Fixed typos & numbering errors, helped reorganize the requirement catagories and updated the hyperlinks in the page as necessary. |0h55|
 
 </details>

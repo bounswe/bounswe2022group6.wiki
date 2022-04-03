@@ -261,7 +261,7 @@
 	
 	* 1.1.2.3.4.3 Registered users shall be able to unvote comments
 	
-* #### 1.1.2.4 Labels
+* #### 1.1.2.4 Label Management
   
   * 1.1.2.4.1 Admins shall be able to add a label to the system
 

@@ -379,7 +379,7 @@
 
 * 1.2.3.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
 
-* 1.2.3.4 Chatbot questions are semantically linked to each other to clarify the topic which the user is looking for.
+* 1.2.3.4 Chatbot questions shall be semantically linked to each other to clarify the topic which the user is looking for.
 
 * 1.2.3.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
 

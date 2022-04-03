@@ -105,9 +105,9 @@
 
   * 1.1.1.3.8 Registered users shall be able to change the password of their account
   
-  * 1.1.1.3.8 Registered users shall be able to turn off the messaging feature in order not to recieve any messages.
+  * 1.1.1.3.9 Registered users shall be able to turn off the messaging feature in order not to receive any messages.
 
-  * 1.1.1.3.9 Registered users shall be able to turn off the notifications feature in order not to recieve any notifications related to posts.  
+  * 1.1.1.3.10 Registered users shall be able to turn off the notifications feature in order not to receive any notifications related to posts.  
 
 * #### 1.1.1.4 Removing Information from an Account
 
@@ -137,7 +137,7 @@
 
   * 1.1.1.6.1 Registered users shall be able to log in by either the username, the phone number, or the email of their account
 
-  * 1.1.1.6.2 Registered users shall not be able to login after 5 failed attempts due to incorrect password
+  * 1.1.1.6.2 Registered users shall not be able to log in after 5 failed attempts due to incorrect password
 
   * 1.1.1.6.3 Registered users shall be able to stay logged in
 
@@ -171,31 +171,31 @@
   
     * 1.1.2.2.1.5 Registered users shall be able to add media to their post 
 	
-	* 1.1.2.2.1.6 Registered users shall be able to mark their post as nsfw and blur the attached media
+    * 1.1.2.2.1.6 Registered users shall be able to mark their post as nsfw and blur the attached media
 
-	* 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post
+    * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post
 	
-	* 1.1.2.2.1.8 Banned users shall not be able to create a post
+    * 1.1.2.2.1.8 Banned users shall not be able to create a post
 
   * ##### 1.1.2.2.2 Editing a Post
   
     * 1.1.2.2.2.1 Registered users shall be able to change their posts' title
 
-    * 1.1.2.2.2.1 Registered users shall be able to change their posts' description
+    * 1.1.2.2.2.2 Registered users shall be able to change their posts' description
 	
-	* 1.1.2.2.2.1 Registered users shall be able to change their posts' labels
+    * 1.1.2.2.2.3 Registered users shall be able to change their posts' labels
 	
-	* 1.1.2.2.2.1 Registered users shall be able to remove media from their posts
+    * 1.1.2.2.2.4 Registered users shall be able to remove media from their posts
 	
-	* 1.1.2.2.2.1 Registered users shall be able to add media to their posts
+    * 1.1.2.2.2.5 Registered users shall be able to add media to their posts
 
   * ##### 1.1.2.2.3 Deleting a Post
   
-    * 1.1.2.2.3.1 Registered users shall be able to delete their posts along with its comments
+    * 1.1.2.2.3.1 Registered users shall be able to delete their posts along with their comments
 	
-	* 1.1.2.2.3.2 Admins shall be able to delete any post along with its comments
+    * 1.1.2.2.3.2 Admins shall be able to delete any post along with its comments
 	
-	* 1.1.2.2.3.3 Users who deleting a post shall confirm their request
+    * 1.1.2.2.3.3 Users who are deleting a post shall confirm their request
 
   * ##### 1.1.2.2.4 Viewing a Post
 

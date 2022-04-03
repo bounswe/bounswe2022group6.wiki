@@ -205,11 +205,11 @@
 
     * 1.1.2.2.4.1 Users shall be able to view the title of a post
 
-    * 1.1.2.2.4.2 Users shall be able to view the title of a post the description of a post
+    * 1.1.2.2.4.2 Users shall be able to view the description of a post
 
-    * 1.1.2.2.4.3 Users shall be able to view the title of a post the vote counts of a post
+    * 1.1.2.2.4.3 Users shall be able to view the vote counts of a post
 
-    * 1.1.2.2.4.4 Users shall be able to view the title of a post a truncated list of comments
+    * 1.1.2.2.4.4 Users shall be able to view a truncated list of comments
 
     * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post
 	

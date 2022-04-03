@@ -45,8 +45,11 @@
 |![frame3](https://user-images.githubusercontent.com/74202008/159581805-59d811b3-42bb-4d90-be75-306693ce673a.png)|![frame4](https://user-images.githubusercontent.com/74202008/159582712-ab5ad55a-6215-4230-b51d-073ef1dc07cb.png)|![frame5](https://user-images.githubusercontent.com/74202008/159582635-3c2f12e9-4963-4047-86af-b6e477e1c138.png)|
 
 ## Acceptance Criteria
-* 1.1.1.3.5 Users can change their notification settings to get updates about a post.
-* 1.2.1.1.8 Users can view a post by clicking on its notification
-* 1.1.2.1.3 A user shall be able to comment, upvote or downvote experiences shared by other users.
-* 1.1.2.2.5 A doctor-type user shall be able to tag another doctor-type user in a reply by writing their nicknames after “@” sign in a post.
-* 1.1.2.1.8 A doctor-type user gets as many points as his/her comment gets upvotes on the forum. 
+* 1.1.1.3.12 Registered users shall be able to turn on the notifications feature in order to receive notifications related to posts.
+* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
+* 1.1.2.2.5.1 Registered users shall be able to upvote posts.
+* 1.1.2.2.5.2 Registered users shall be able to downvote posts.
+* 1.1.2.2.5.3 Registered users shall be able to unvote posts.
+* 1.1.2.3.1.1 Registered users shall be able to comment under a post.
+* 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post.
+* 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation.

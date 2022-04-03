@@ -165,7 +165,7 @@
 
     * 1.1.2.2.1.2 Registered users shall provide a description when creating a post
   
-    * 1.1.2.2.1.3 Registered users shall provide a field label when creating a post
+    * 1.1.2.2.1.3 Registered users shall provide a post type label when creating a post
 
     * 1.1.2.2.1.4 Registered users shall be able to add any number of labels to their post
   

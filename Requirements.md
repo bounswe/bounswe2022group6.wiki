@@ -33,7 +33,7 @@
 
 - **_comment section_**: The section of a post/comment where the comments on that post/comment are located.
 
-- **_content labels_**: Any medical label that may be relevant to the content of a post and not a field label (i.e. diseases, symptoms), for example DBpedia or any other ontology.
+- **_content labels_**: Any medical label that may be relevant to the content of a post and not a field label (i.e. diseases, symptoms), for example, DBpedia or any other ontology.
 
 - **_doctor_**: Any registered user who has verified that they are a doctor.
 
@@ -41,7 +41,7 @@
 
 - **_label type_**: Post-type, field or content.
 
-- **_post preview_**: A card containing the title, upvote & comment counts and brief of a post.
+- **_post preview_**: A card containing the title, upvote & comment counts, and brief of a post.
 
 - **_post-type labels_**: Information, experience, advice, question.
 
@@ -51,7 +51,7 @@
 
 - **_suggestion list_**: A scrollable dropdown list of searchables.
 
-- **_trending post_**: Posts that recieved the most upvote in last 30 days.
+- **_trending post_**: Posts that received the most upvote in the last 30 days.
 
 - **_user_**: Any type of user.
 
@@ -69,7 +69,7 @@
 
   * 1.1.1.1.3 Unregistered users shall provide a unique phone number or a unique email address when creating an account
 
-  * 1.1.1.1.4 Unregistered users shall provide the date of birth when creating an account
+  * 1.1.1.1.4 Unregistered users shall provide their date of birth when creating an account
 
 * #### 1.1.1.2 Adding Information to a Account
 
@@ -77,7 +77,7 @@
 
   * 1.1.1.2.2 Registered users shall be able to add a phone number to their account if the account was created using only an email address
 
-  * 1.1.1.2.3 Registered users shall be able to add a first name to their account
+  * 1.1.1.2.3 Registered users shall be able to add the first name to their account
 
   * 1.1.1.2.4 Registered users shall be able to add a last name to their account
 
@@ -127,7 +127,7 @@
 
 * #### 1.1.1.5 Deleting an Account
 
-  * 1.1.1.5.1 Registered users shall be able to delete their account.
+  * 1.1.1.5.1 Registered users shall be able to delete their accounts.
   
   * 1.1.1.5.2 Admins shall be able to delete any account.
 
@@ -135,15 +135,15 @@
 
 * #### 1.1.1.6 Logging in/Logging out
 
-  * 1.1.1.6.1 Registered users shall be able to log in by either the username, the phone number, or the email of their account
+  * 1.1.1.6.1 Registered users shall be able to log in by either the username, phone number, or the email of their account.
 
-  * 1.1.1.6.2 Registered users shall not be able to log in after 5 failed attempts due to incorrect password
+  * 1.1.1.6.2 Registered users shall not be able to log in after 5 failed attempts due to incorrect passwords.
 
-  * 1.1.1.6.3 Registered users shall be able to stay logged in
+  * 1.1.1.6.3 Registered users shall be able to stay logged in.
 
 * #### 1.1.1.7 Doctor verification
 
-  * 1.1.1.7.1 Registered users shall be able to verify that they are doctors via either diploma tescil no or e-devlet bilgi bankası
+  * 1.1.1.7.1 Registered users shall be able to verify that they are doctors via either "diploma tescil no" or "e-devlet bilgi bankası".
 
   * 1.1.1.7.2 Admins shall be able to verify that a user who provided the information in 1.1.1.7.1 is a doctor.
 
@@ -153,7 +153,7 @@
 
 * #### 1.1.2.1 Interactions Between the Users and the Searchbar
 
-  * 1.1.2.1.1 Users shall be able to search for any number searchables
+  * 1.1.2.1.1 Users shall be able to search for any number of searchables
 
   * 1.1.2.1.2 Users shall be able to filter the suggested searchables
 
@@ -171,7 +171,7 @@
   
     * 1.1.2.2.1.5 Registered users shall be able to add media to their post 
 	
-    * 1.1.2.2.1.6 Registered users shall be able to mark their post as nsfw and blur the attached media
+    * 1.1.2.2.1.6 Registered users shall be able to mark their posts as NSFW and blur the attached media
 
     * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post
 	
@@ -207,7 +207,7 @@
 
     * 1.1.2.2.4.4 Users shall be able to view the title of a post a truncated list of comments
 
-    * 1.1.2.2.4.6 Users shall be able to expand the list of comments of a post
+    * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post
 	
     * 1.1.2.2.4.5 Users shall be able to view the title of a post a truncated list of labels
 
@@ -231,7 +231,7 @@
 	
     * 1.1.2.3.1.3 Registered users shall be able to add media to their comment
 	
-    * 1.1.2.3.1.4 Registered users shall be able to mark their comments as nsfw and blur the media attached to it
+    * 1.1.2.3.1.4 Registered users shall be able to mark their comments as NSFW and blur the media attached to it
   
     * 1.1.2.3.1.5 Registered users shall be able to mention other registered users in their comment
 	
@@ -247,11 +247,11 @@
   
   * ##### 1.1.2.3.3 Deleting a Comment
   
-    * 1.1.2.3.3.1 Registered users shall be able to delete their comments along with its comments
+    * 1.1.2.3.3.1 Registered users shall be able to delete their comments along with their comments
 	
 	* 1.1.2.3.3.2 Admins shall be able to delete any comment along with its comments
 	
-	* 1.1.2.3.3.3 Users who deleting a comment shall confirm their request
+	* 1.1.2.3.3.3 Users who delete a comment shall confirm their request
 
   * ##### 1.1.2.3.4 Voting a Comment
   
@@ -353,7 +353,7 @@
 
     * 1.2.2.2.1.4 Flipping a switch other than the string switch shall filter out all other types of searchables from the suggestion list
 
-    * 1.2.2.2.1.5 Flipping the string switch shall add the string typed into the textbox of the searchbar as a searchable to the search
+    * 1.2.2.2.1.5 Flipping the string switch shall add the string typed into the textbox of the search bar as a searchable to the search
 
     * 1.2.2.2.1.6 Selecting a searchable from the suggestion list shall add the selected searchable to the search
 
@@ -375,7 +375,7 @@
 
 * 1.2.3.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
 
-* 1.2.3.4 Chatbot questions are semantically linked to each other in order to clarify the topic which the user is looking for.
+* 1.2.3.4 Chatbot questions are semantically linked to each other to clarify the topic which the user is looking for.
 
 * 1.2.3.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
 
@@ -391,7 +391,7 @@
 
 ### 1.2.5 Notifications
 
-* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise match the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.10) should be notified.
+* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.10) should be notified.
 
 * 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
 
@@ -441,4 +441,4 @@
 
 * 2.5.1 The system shall store the data securely.
 
-* 2.5.2 The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, whom it will be shared.
+* 2.5.2 The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, and with whom it will be shared.

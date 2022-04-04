@@ -53,3 +53,19 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |2|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) | Meeting | 130 min|
 </details>
 
+<details>
+<summary><b>Week 5 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended to the customer meeting | Meeting | 120 min|
+|2|Attended [Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) | Meeting | 130 min|
+|3|Reviewed and updated [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) so it follows the updated requirements | Documentation| 30 min|
+|4|Attended [Meeting 8] (https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to start discussing Use Case Diagrams | Meeting | 180 min|
+|5|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) to finish discussing Use Case Diagram and start discussing Class Diagram. | Meeting | 180 min|
+|6|Design the class diagram of Label class | Documentation | 20 min|
+
+</details>
+
+
+

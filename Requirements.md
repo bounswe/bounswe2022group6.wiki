@@ -29,19 +29,19 @@
 
 - **_comment section_**: The section of a post/comment where the comments on that post/comment are located.
 
-- **_content labels_**: Any medical label that may be relevant to the content of a post and not a field label (i.e. diseases, symptoms), for example, DBpedia or any other ontology.
+- **_label type_**: Post-type, field or content.
 
-- **_doctor_**: Any registered user who has verified that they are a doctor.
+- **_content labels_**: Any medical label that may be relevant to the content of a post and not a field label (i.e. diseases, symptoms), for example, DBpedia or any other ontology.
 
 - **_field label_**: Labels for medical fields.
 
-- **_label type_**: Post-type, field or content.
+- **_post-type labels_**: Information, experience, advice, question.
 
 - **_post preview_**: A card containing the title, upvote & comment counts, and brief of a post.
 
-- **_post-type labels_**: Information, experience, advice, question.
-
 - **_registered user_**: Any user who created an account.
+
+- **_doctor_**: Any registered user who has verified that they are a doctor.
 
 - **_searchable_**: Usernames, content labels, field labels, post type labels, strings, location.
 

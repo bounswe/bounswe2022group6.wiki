@@ -64,9 +64,25 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 |1|Attended the customer meeting.| 2 hours  |Meeting|
 |2|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) for reviewing feedbacks from the customer and organizing requirements accordingly.| 2 hours |Meeting|
 
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the customer meeting.| 2 hours  |Meeting|
+|2|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) to improve requirements.| 2 hours |Meeting|
+|3|Reviewed the updated project requirements| 30 minutes |Documentation|
+|4|Updated and reviewed [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) according to the updated project requirements.| 30 minutes |Documentation|
+|5|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to discuss the Use Case Diagram.|3 hours|Meeting|
+|6|Improved post and comment operations in the Use Case Diagram  with [Hatice](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk) and [İrem](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan).|1 hour| Documentation|
+|7|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) to review and finalize the Use Case Diagram and start discussing Class Diagram.|3 hours|Meeting|
+|8|Designed the Use Case Diagram with colorizing and adding new arrows with [Hatice](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk).|30 minutes|Documentation|
+|9|Created a Class for Post operation.|1 hour|Documentation|
 
 
- 
+
 </details>
 
 

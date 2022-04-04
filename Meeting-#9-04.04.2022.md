@@ -27,7 +27,7 @@
 ## Discussion
 * We reviewed and fixed use case diagrams together.
 * We merged duplicate contents of the use case diagram.
-* We colored the use case diagram.
+* We decided to color the use case diagram.
 * We decided that unregistered users may only view posts and view comments, also they shall be able to use search bar and chatbox.
 * We discussed how to divide our work for class diagrams
 

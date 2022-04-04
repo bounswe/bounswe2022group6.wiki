@@ -27,29 +27,22 @@
 
 ## Acceptance Criteria
 
-* 1.1.1.6 Registered users shall be able to log in to their account.
-* 1.1.1.7 Registered users shall be able to log out of their account.
+* 1.1.1.6.1 Registered users shall be able to log in by providing their password with either the username, phone number, or the email of their account.
+* 1.1.1.6.4 Registered users shall be able to log out from the application.
 * 1.1.2.1.1 Users shall be able to search for any number searchables.
-* 1.1.2.2.5 Users shall be able to view a post.
+* 1.1.2.2.4 Viewing a Post (with all subrequirements).
+* 1.1.2.3.4 Viewing a Comment (with all subrequirements).
 * 1.1.4.1 Users shall be able to ask predetermined questions to the chatbot.
 * 1.1.4.2 Users shall be able to choose a predetermined answer to the follow-up questions of the chatbot.
 * 1.1.4.3 Users shall be able to acquire information from the chatbot depending on their answers to the questions asked by the chatbot.
-* 1.2.4.1.5.1 Post view shall show the title of a post.
-* 1.2.4.1.5.2 Post view shall show the description of a post.
-* 1.2.4.1.5.4 Post view shall show a truncated list of comments.
-* 1.2.4.1.5.6 Post view shall allow listing all of the comments of the post.
-* 1.2.4.3.5.1 Comments shall be visible under the post they belong to.
-* 1.2.4.3.5.2 Comments shall be truncated as default.
-* 1.2.4.3.5.3 Comments shall be expandable to view its full description.
-* 1.2.4.4.3.1 Search results shall be a list of post previews of the relevant posts from most relevant to least relevant by default.
-* 1.2.4.5.1 Post preview shall act as a hyperlink to the post it belongs to.
-* 1.2.5.1 Chatbot shall have a set of questions that are predetermined in the system that the users can select to ask the chatbot.
-* 1.2.5.2 The predetermined questions that the chatbot presents should be about how to use the app.
-* 1.2.5.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
-* 1.2.5.4 Chatbot questions are semantically linked to each other in order to clarify the topic which the user is looking for.
-* 1.2.5.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
-* 1.2.5.6 The information presented by the chatbot should contain information about the location or the functionality of a certain feature of the app.
-* 1.2.6.1 Home feed shall be a list of post previews.
+* 1.2.2.3.1 Post preview shall act as a hyperlink to the post it belongs to.
+* 1.2.3.1 Chatbot shall have a set of questions that are predetermined in the system that the users can select to ask the chatbot.
+* 1.2.3.2 The predetermined questions that the chatbot presents should be about how to use the app.
+* 1.2.3.3 The chatbot shall have a set of predetermined follow-up questions that the users can select to get more detailed information about the topic or to ask about another topic.
+* 1.2.3.4 Chatbot questions are semantically linked to each other in order to clarify the topic which the user is looking for.
+* 1.2.3.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
+* 1.2.3.6 The information presented by the chatbot should contain information about the location or the functionality of a certain feature of the app.
+* 1.2.4 Home Feed (with all subrequirements).
 * 2.3.1 The application shall be available as a native website via modern web browsers.
 * 2.3.5 The application shall support the English characters.
 

@@ -47,8 +47,6 @@
 
 - **_suggestion list_**: A scrollable dropdown list of searchables.
 
-- **_trending post_**: Posts that received the most upvote in the last 30 days.
-
 - **_user_**: Any type of user.
 
 # 1 Functional Requirements
@@ -403,7 +401,9 @@
 
 * 1.2.4.2 Home feed shall be a list of post previews.
 
-* 1.2.4.3 Post previews that should be listed in an account's home feed shall consist of the trending posts grouped 10 by 10.
+* 1.2.4.3 Post previews shall be listed in an account's HomeFeed in the order of the most upvote in the last 30 days.
+
+* 1.2.4.4 HomeFeed shall consist of 50 post previews, grouped 10 by 10 in pages with indexes 1-5.
 
 ### 1.2.5 Notifications
 

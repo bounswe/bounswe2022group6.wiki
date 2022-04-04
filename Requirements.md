@@ -409,7 +409,7 @@
 
 * 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.11) should be notified.
 
-* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
+* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post.
 
 * 1.2.5.3 When the number of upvotes or downvotes surpasses a certain amount, its author shall be notified.
 

@@ -74,12 +74,12 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |#|Task|Type|Duration|
 |-|-----|---|---|
 |1|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022)|Meeting |240 minutes |
-|2|Worked on user case diagrams with [Ramazan Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) | Documentation|60 minutes|
+|2|Worked on use case diagrams with [Ramazan Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) | Documentation|60 minutes|
 |3|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022)|Meeting |210 minutes |
 |4|Self assigned and closed [Meeting #9 documentation issue](https://github.com/bounswe/bounswe2022group6/issues/54)| Documentation|5 minutes|
 |5|Documented and uploaded notes for [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) | Documentation|120 minutes|
-|6|Created and commented on [Class Diagrams for Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/59) | Documentation|5 minutes|
-|7|Created class diagrams for Searchbar and PostPreview classes.| Documentation|60 minutes|
+|6|Created, closed and commented on [Class Diagrams for Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/59) | Documentation|5 minutes|
+|7|Created class diagram for Searchbar class. Added some functions to PostPreview class.| Documentation|60 minutes|
 |8|Reviewed class diagram for Message | Documentation|20 minutes|
 |9|Commented on [Class Diagrams for Message issue](https://github.com/bounswe/bounswe2022group6/issues/56)| Documentation|5 minutes|
 

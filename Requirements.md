@@ -135,11 +135,13 @@
 
 * #### 1.1.1.6 Logging in/Logging out
 
-  * 1.1.1.6.1 Registered users shall be able to log in by either the username, phone number, or the email of their account.
+  * 1.1.1.6.1 Registered users shall be able to log in by providing their password with either the username, phone number, or the email of their account.
 
   * 1.1.1.6.2 Registered users shall not be able to log in after 5 failed attempts due to incorrect passwords.
 
   * 1.1.1.6.3 Registered users shall be able to stay logged in.
+
+  * 1.1.1.6.4 Registered users shall be able to log out from the application. 
 
 * #### 1.1.1.7 Doctor verification
 

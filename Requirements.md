@@ -209,9 +209,9 @@
 
     * 1.1.2.2.4.4 Users shall be able to view a truncated list of comments.
 
-    * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post.
-	
     * 1.1.2.2.4.5 Users shall be able to view the title of a post a truncated list of labels.
+
+    * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post.
 
     * 1.1.2.2.4.7 Users shall be able to expand the list of labels of a post.
 	
@@ -255,13 +255,25 @@
 	
     * 1.1.2.3.3.3 Users who delete a comment shall confirm their request.
 
-  * ##### 1.1.2.3.4 Voting a Comment
+  * ##### 1.1.2.3.4 Viewing a Comment
+
+    * 1.1.2.3.4.1 Users shall be able to view the title of a comment.
+
+    * 1.1.2.3.4.2 Users shall be able to view the description of a comment.
+
+    * 1.1.2.3.4.3 Users shall be able to view the vote counts of a comment.
+
+    * 1.1.2.3.4.4 Users shall be able to view a truncated list of comments.
+
+    * 1.1.2.3.4.6 Users shall be able to expand the list of comments on a comment.
+
+  * ##### 1.1.2.3.5 Voting a Comment
   
-    * 1.1.2.3.4.1 Registered users shall be able to upvote comments.
+    * 1.1.2.3.5.1 Registered users shall be able to upvote comments.
 	
-    * 1.1.2.3.4.2 Registered users shall be able to downvote comments.
+    * 1.1.2.3.5.2 Registered users shall be able to downvote comments.
 	
-    * 1.1.2.3.4.3 Registered users shall be able to unvote comments.
+    * 1.1.2.3.5.3 Registered users shall be able to unvote comments.
 	
 * #### 1.1.2.4 Label Management
   

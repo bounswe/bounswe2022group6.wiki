@@ -105,9 +105,11 @@
 
   * 1.1.1.3.10 Registered users shall be able to turn off the notifications feature in order not to receive any notifications related to posts.  
 
-  * 1.1.1.3.11 Registered users shall be able to turn on the messaging feature in order to receive messages.
+  * 1.1.1.3.11 Registered users shall be able to turn on the notifications feature in order to receive notifications related to posts.
 
-  * 1.1.1.3.12 Registered users shall be able to turn on the notifications feature in order to receive notifications related to posts.
+  * 1.1.1.3.12 Registered users shall be able to turn off the messaging feature in order not to receive messages.
+
+  * 1.1.1.3.13 Registered users shall be able to turn on the messaging feature in order to receive messages.
 
 * #### 1.1.1.4 Removing Information from an Account
 
@@ -405,13 +407,15 @@
 
 ### 1.2.5 Notifications
 
-* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.10) should be notified.
+* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.11) should be notified.
 
 * 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post preview of the post.
 
-* 1.2.5.3 When the number of upvotes a post or comment gets surpasses a certain amount, its author shall be notified.
+* 1.2.5.3 When the number of upvotes or downvotes surpasses a certain amount, its author shall be notified.
 
 * 1.2.5.4 When a post gets a comment, its author shall be notified.
+
+* 1.2.5.5 When a user gets a message, the user shall be notified.
 
 # 2 Non-Functional Requirements
 

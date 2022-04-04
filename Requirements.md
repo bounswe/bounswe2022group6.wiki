@@ -59,47 +59,47 @@
 
 * #### 1.1.1.1 Creating an Account
 
-  * 1.1.1.1.1 Unregistered users shall provide a unique username when creating an account
+  * 1.1.1.1.1 Unregistered users shall provide a unique username when creating an account.
 
-  * 1.1.1.1.2 Unregistered users shall provide a password when creating an account
+  * 1.1.1.1.2 Unregistered users shall provide a password when creating an account.
 
-  * 1.1.1.1.3 Unregistered users shall provide a unique phone number or a unique email address when creating an account
+  * 1.1.1.1.3 Unregistered users shall provide a unique phone number or a unique email address when creating an account.
 
-  * 1.1.1.1.4 Unregistered users shall provide their date of birth when creating an account
+  * 1.1.1.1.4 Unregistered users shall provide their date of birth when creating an account.
 
 * #### 1.1.1.2 Adding Information to a Account
 
-  * 1.1.1.2.1 Registered users shall be able to add an email address to their account if the account was created using only a phone number
+  * 1.1.1.2.1 Registered users shall be able to add an email address to their account if the account was created using only a phone number.
 
-  * 1.1.1.2.2 Registered users shall be able to add a phone number to their account if the account was created using only an email address
+  * 1.1.1.2.2 Registered users shall be able to add a phone number to their account if the account was created using only an email address.
 
-  * 1.1.1.2.3 Registered users shall be able to add the first name to their account
+  * 1.1.1.2.3 Registered users shall be able to add the first name to their account.
 
-  * 1.1.1.2.4 Registered users shall be able to add a last name to their account
+  * 1.1.1.2.4 Registered users shall be able to add a last name to their account.
 
-  * 1.1.1.2.5 Registered users shall be able to add a profession to their account
+  * 1.1.1.2.5 Registered users shall be able to add a profession to their account.
 
-  * 1.1.1.2.6 Registered users shall be able to add a location to their account
+  * 1.1.1.2.6 Registered users shall be able to add a location to their account.
 
-  * 1.1.1.2.7 Registered users shall be able to update their account as a doctor account via doctor verification (see 1.1.1.7)
+  * 1.1.1.2.7 Registered users shall be able to update their account as a doctor account via doctor verification. (see 1.1.1.7)
 
 * #### 1.1.1.3 Editing the Information in an Account
 
-  * 1.1.1.3.1 Registered users shall be able to change the email address in their account
+  * 1.1.1.3.1 Registered users shall be able to change the email address in their account.
 
-  * 1.1.1.3.2 Registered users shall be able to change the phone number in their account
+  * 1.1.1.3.2 Registered users shall be able to change the phone number in their account.
 
-  * 1.1.1.3.3 Registered users shall be able to change the profile picture in their account
+  * 1.1.1.3.3 Registered users shall be able to change the profile picture in their account.
 
-  * 1.1.1.3.4 Registered users shall be able to change the first name in their account
+  * 1.1.1.3.4 Registered users shall be able to change the first name in their account.
 
-  * 1.1.1.3.5 Registered users shall be able to change the last name in their account
+  * 1.1.1.3.5 Registered users shall be able to change the last name in their account.
 
-  * 1.1.1.3.6 Registered users shall be able to change the profession in their account
+  * 1.1.1.3.6 Registered users shall be able to change the profession in their account.
 
-  * 1.1.1.3.7 Registered users shall be able to change the location in their account
+  * 1.1.1.3.7 Registered users shall be able to change the location in their account.
 
-  * 1.1.1.3.8 Registered users shall be able to change the password of their account
+  * 1.1.1.3.8 Registered users shall be able to change the password of their account.
   
   * 1.1.1.3.9 Registered users shall be able to turn off the messaging feature in order not to receive any messages.
 
@@ -111,19 +111,19 @@
 
 * #### 1.1.1.4 Removing Information from an Account
 
-  * 1.1.1.4.1 Registered users shall be able to remove the email address from their account if there is a phone number in it
+  * 1.1.1.4.1 Registered users shall be able to remove the email address from their account if there is a phone number in it.
 
-  * 1.1.1.4.2 Registered users shall be able to remove the phone number from their account if there is an email address in it
+  * 1.1.1.4.2 Registered users shall be able to remove the phone number from their account if there is an email address in it.
 
-  * 1.1.1.4.3 Registered users shall be able to remove the profile picture from their account
+  * 1.1.1.4.3 Registered users shall be able to remove the profile picture from their account.
 
-  * 1.1.1.4.4 Registered users shall be able to remove the first name from their account
+  * 1.1.1.4.4 Registered users shall be able to remove the first name from their account.
 
-  * 1.1.1.4.5 Registered users shall be able to remove the last name from their account
+  * 1.1.1.4.5 Registered users shall be able to remove the last name from their account.
 
-  * 1.1.1.4.6 Registered users shall be able to remove the profession from their account
+  * 1.1.1.4.6 Registered users shall be able to remove the profession from their account.
 
-  * 1.1.1.4.7 Registered users shall be able to remove the location from their account
+  * 1.1.1.4.7 Registered users shall be able to remove the location from their account.
 
 * #### 1.1.1.5 Deleting an Account
 
@@ -147,173 +147,173 @@
 
   * 1.1.1.7.2 Admins shall be able to verify that a user who provided the information in 1.1.1.7.1 is a doctor.
 
-  * 1.1.1.7.3 Admins shall determine the area of expertise of a doctor with the information in 1.1.1.7.1
+  * 1.1.1.7.3 Admins shall determine the area of expertise of a doctor with the information in 1.1.1.7.1.
 
 ### 1.1.2 Interactions Between The Users and Forum
 
 * #### 1.1.2.1 Interactions Between the Users and the Searchbar
 
-  * 1.1.2.1.1 Users shall be able to search for any number of searchables
+  * 1.1.2.1.1 Users shall be able to search for any number of searchables.
 
-  * 1.1.2.1.2 Users shall be able to filter the suggested searchables
+  * 1.1.2.1.2 Users shall be able to filter the suggested searchables.
 
 * #### 1.1.2.2 Interactions Between the Users and the Posts
 
   * ##### 1.1.2.2.1 Creating a Post
 
-    * 1.1.2.2.1.1 Registered users shall provide a title when creating a post
+    * 1.1.2.2.1.1 Registered users shall provide a title when creating a post.
 
-    * 1.1.2.2.1.2 Registered users shall provide a description when creating a post
+    * 1.1.2.2.1.2 Registered users shall provide a description when creating a post.
   
-    * 1.1.2.2.1.3 Registered users shall provide a post type label when creating a post
+    * 1.1.2.2.1.3 Registered users shall provide a post type label when creating a post.
 
-    * 1.1.2.2.1.4 Registered users shall be able to add any number of labels to their post
+    * 1.1.2.2.1.4 Registered users shall be able to add any number of labels to their post.
   
-    * 1.1.2.2.1.5 Registered users shall be able to add media to their post 
+    * 1.1.2.2.1.5 Registered users shall be able to add media to their post.
 	
-    * 1.1.2.2.1.6 Registered users shall be able to mark their posts as NSFW and blur the attached media
+    * 1.1.2.2.1.6 Registered users shall be able to mark their posts as NSFW and blur the attached media.
 
-    * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post
+    * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post.
 	
-    * 1.1.2.2.1.8 Banned users shall not be able to create a post
+    * 1.1.2.2.1.8 Banned users shall not be able to create a post.
 
   * ##### 1.1.2.2.2 Editing a Post
   
-    * 1.1.2.2.2.1 Registered users shall be able to change their posts' title
+    * 1.1.2.2.2.1 Registered users shall be able to change their posts' title.
 
-    * 1.1.2.2.2.2 Registered users shall be able to change their posts' description
+    * 1.1.2.2.2.2 Registered users shall be able to change their posts' description.
 	
-    * 1.1.2.2.2.3 Registered users shall be able to change their posts' labels
+    * 1.1.2.2.2.3 Registered users shall be able to change their posts' labels.
 	
-    * 1.1.2.2.2.4 Registered users shall be able to remove media from their posts
+    * 1.1.2.2.2.4 Registered users shall be able to remove media from their posts.
 	
-    * 1.1.2.2.2.5 Registered users shall be able to add media to their posts
+    * 1.1.2.2.2.5 Registered users shall be able to add media to their posts.
 
   * ##### 1.1.2.2.3 Deleting a Post
   
-    * 1.1.2.2.3.1 Registered users shall be able to delete their posts along with their comments
+    * 1.1.2.2.3.1 Registered users shall be able to delete their posts along with their comments.
 	
-    * 1.1.2.2.3.2 Admins shall be able to delete any post along with its comments
+    * 1.1.2.2.3.2 Admins shall be able to delete any post along with its comments.
 	
-    * 1.1.2.2.3.3 Users who are deleting a post shall confirm their request
+    * 1.1.2.2.3.3 Users who are deleting a post shall confirm their request.
 
   * ##### 1.1.2.2.4 Viewing a Post
 
-    * 1.1.2.2.4.1 Users shall be able to view the title of a post
+    * 1.1.2.2.4.1 Users shall be able to view the title of a post.
 
-    * 1.1.2.2.4.2 Users shall be able to view the description of a post
+    * 1.1.2.2.4.2 Users shall be able to view the description of a post.
 
-    * 1.1.2.2.4.3 Users shall be able to view the vote counts of a post
+    * 1.1.2.2.4.3 Users shall be able to view the vote counts of a post.
 
-    * 1.1.2.2.4.4 Users shall be able to view a truncated list of comments
+    * 1.1.2.2.4.4 Users shall be able to view a truncated list of comments.
 
-    * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post
+    * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post.
 	
-    * 1.1.2.2.4.5 Users shall be able to view the title of a post a truncated list of labels
+    * 1.1.2.2.4.5 Users shall be able to view the title of a post a truncated list of labels.
 
-    * 1.1.2.2.4.7 Users shall be able to expand the list of labels of a post
+    * 1.1.2.2.4.7 Users shall be able to expand the list of labels of a post.
 	
   * ##### 1.1.2.2.5 Voting a Post
   
-    * 1.1.2.2.5.1 Registered users shall be able to upvote posts
+    * 1.1.2.2.5.1 Registered users shall be able to upvote posts.
 	
-	* 1.1.2.2.5.2 Registered users shall be able to downvote posts
+    * 1.1.2.2.5.2 Registered users shall be able to downvote posts.
 	
-	* 1.1.2.2.5.3 Registered users shall be able to unvote posts
+    * 1.1.2.2.5.3 Registered users shall be able to unvote posts.
 	
 * #### 1.1.2.3 Interactions Between the Users and the Comments
 
   * ##### 1.1.2.3.1 Creating a Comment
   
-    * 1.1.2.3.1.1 Registered users shall be able to comment under a post
+    * 1.1.2.3.1.1 Registered users shall be able to comment under a post.
     
-    * 1.1.2.3.1.2 Registered users shall be able to comment under a comment
+    * 1.1.2.3.1.2 Registered users shall be able to comment under a comment.
 	
-    * 1.1.2.3.1.3 Registered users shall be able to add media to their comment
+    * 1.1.2.3.1.3 Registered users shall be able to add media to their comment.
 	
-    * 1.1.2.3.1.4 Registered users shall be able to mark their comments as NSFW and blur the media attached to it
+    * 1.1.2.3.1.4 Registered users shall be able to mark their comments as NSFW and blur the media attached to it.
   
-    * 1.1.2.3.1.5 Registered users shall be able to mention other registered users in their comment
+    * 1.1.2.3.1.5 Registered users shall be able to mention other registered users in their comment.
 	
-    * 1.1.2.3.1.6 Banned users shall not be able to create a comment
+    * 1.1.2.3.1.6 Banned users shall not be able to create a comment.
 	
   * ##### 1.1.2.3.2 Editing a Comment
   
-    * 1.1.2.3.2.1 Registered users shall be able to edit their comments' description
+    * 1.1.2.3.2.1 Registered users shall be able to edit their comments' description.
 	
-    * 1.1.2.3.2.2 Registered users shall be able to add  media to their comments
+    * 1.1.2.3.2.2 Registered users shall be able to add media to their comments.
 	
-    * 1.1.2.3.2.3 Registered users shall be able to remove media from their comments
+    * 1.1.2.3.2.3 Registered users shall be able to remove media from their comments.
   
   * ##### 1.1.2.3.3 Deleting a Comment
   
-    * 1.1.2.3.3.1 Registered users shall be able to delete their comments along with their comments
+    * 1.1.2.3.3.1 Registered users shall be able to delete their comments along with their comments.
 	
-	* 1.1.2.3.3.2 Admins shall be able to delete any comment along with its comments
+    * 1.1.2.3.3.2 Admins shall be able to delete any comment along with its comments.
 	
-	* 1.1.2.3.3.3 Users who delete a comment shall confirm their request
+    * 1.1.2.3.3.3 Users who delete a comment shall confirm their request.
 
   * ##### 1.1.2.3.4 Voting a Comment
   
-    * 1.1.2.3.4.1 Registered users shall be able to upvote comments
+    * 1.1.2.3.4.1 Registered users shall be able to upvote comments.
 	
-	* 1.1.2.3.4.2 Registered users shall be able to downvote comments
+    * 1.1.2.3.4.2 Registered users shall be able to downvote comments.
 	
-	* 1.1.2.3.4.3 Registered users shall be able to unvote comments
+    * 1.1.2.3.4.3 Registered users shall be able to unvote comments.
 	
 * #### 1.1.2.4 Label Management
   
-  * 1.1.2.4.1 Admins shall be able to add a label to the system
+  * 1.1.2.4.1 Admins shall be able to add a label to the system.
 
-  * 1.1.2.4.2 Admins shall be able to edit a label
+  * 1.1.2.4.2 Admins shall be able to edit a label.
 
-  * 1.1.2.4.3 Admins shall be able to remove a label
+  * 1.1.2.4.3 Admins shall be able to remove a label.
 
 ### 1.1.3 Interactions Between The Users
 
 * #### 1.1.3.1 Banning/Unbanning
 
-  * 1.1.3.1.1 Admins shall be able to ban a registered user for a duration of their choosing
+  * 1.1.3.1.1 Admins shall be able to ban a registered user for a duration of their choosing.
 
-  * 1.1.3.1.2 Admins shall be able to unban a registered user
+  * 1.1.3.1.2 Admins shall be able to unban a registered user.
 
 * #### 1.1.3.2 Messaging
 
-  * 1.1.3.2.1 Registered users shall be able to send text messages to each other
+  * 1.1.3.2.1 Registered users shall be able to send text messages to each other.
   
-  * 1.1.3.2.2 Registered users shall be able to send media messages to each other
+  * 1.1.3.2.2 Registered users shall be able to send media messages to each other.
 
-  * 1.1.3.2.3 Registered users shall be able to choose if they want to see the message sent to them
+  * 1.1.3.2.3 Registered users shall be able to choose if they want to see the message sent to them.
 
-  * 1.1.3.2.4 Registered users shall be able to block another user
+  * 1.1.3.2.4 Registered users shall be able to block another user.
   
-  * 1.1.3.2.5 Registered users shall be able to unblock a user that they blocked
+  * 1.1.3.2.5 Registered users shall be able to unblock a user that they blocked.
   
-  * 1.1.3.2.6 Registered users shall not be able to send a message to a user who blocked them
+  * 1.1.3.2.6 Registered users shall not be able to send a message to a user who blocked them.
   
-  * 1.1.3.2.7 Registered users shall not be able to send a message to a user who turned off their messaging feature
+  * 1.1.3.2.7 Registered users shall not be able to send a message to a user who turned off their messaging feature.
   
-  * 1.1.3.2.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged with before
+  * 1.1.3.2.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged with before.
 
 * #### 1.1.3.3 Reporting
 
-  * 1.1.3.3.1 Registered users shall be able to report other registered users for spam
+  * 1.1.3.3.1 Registered users shall be able to report other registered users for spam.
 
-  * 1.1.3.3.2 Registered users shall be able to report other registered users for harassment
+  * 1.1.3.3.2 Registered users shall be able to report other registered users for harassment.
 
-  * 1.1.3.3.3 Registered users shall be able to report posts or comments for misinformation
+  * 1.1.3.3.3 Registered users shall be able to report posts or comments for misinformation.
 
-  * 1.1.3.3.4 Registered users shall be able to report posts or comments for content violating the app rules
+  * 1.1.3.3.4 Registered users shall be able to report posts or comments for content violating the app rules.
 
-  * 1.1.3.3.5 Registered users shall be able to report posts or comments for content mislabeling
+  * 1.1.3.3.5 Registered users shall be able to report posts or comments for content mislabeling.
 
   * 1.1.3.3.6 Admins shall be able to list reported posts along with their reason for reporting.
 
 ### 1.1.4 Interactions Between The Users and the Chatbot
 
-* 1.1.4.1 Users shall be able to ask predetermined questions to the chatbot
+* 1.1.4.1 Users shall be able to ask predetermined questions to the chatbot.
 
-* 1.1.4.2 Users shall be able to choose a predetermined answer to the follow-up questions of the chatbot
+* 1.1.4.2 Users shall be able to choose a predetermined answer to the follow-up questions of the chatbot.
 
 * 1.1.4.3 Users shall be able to acquire information from the chatbot depending on their answers to the questions asked by the chatbot.
 
@@ -321,51 +321,51 @@
 
 ### 1.2.1 Reputation System
 
-* 1.2.1.1 New accounts shall have 0 reputation
+* 1.2.1.1 New accounts shall have 0 reputation.
 
-* 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation
+* 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation.
 
-* 1.2.1.3 Downvotes a user's posts and comments get shall decrease their account's reputation
+* 1.2.1.3 Downvotes a user's posts and comments get shall decrease their account's reputation.
 
-* 1.2.1.4 Users whose account has a negative reputation gets banned automatically by the system
+* 1.2.1.4 Users whose account has a certain level of negative reputation gets banned automatically by the system.
 
 ### 1.2.2 Forum
 
 * #### 1.2.2.1 Labels
 
-  * 1.2.2.1.1 Labels shall have a unique name
+  * 1.2.2.1.1 Labels shall have a unique name.
 
-  * 1.2.2.1.2 Labels shall have a label type
+  * 1.2.2.1.2 Labels shall have a label type.
 
-  * 1.2.2.1.3 Content labels shall have an ontological connection to at least one of the field labels
+  * 1.2.2.1.3 Content labels shall have an ontological connection to at least one of the field labels.
 
-  * 1.2.2.1.4 Label types shall have a unique and easily distinguishable color
+  * 1.2.2.1.4 Label types shall have a unique and easily distinguishable color.
 
 * #### 1.2.2.2 Searchbar
 
   * ##### 1.2.2.2.1 Suggestion List
 
-    * 1.2.2.2.1.1 Searchbar shall create a suggestion list, listing all searchables except strings, starting with the character sequence entered into the textbox
+    * 1.2.2.2.1.1 Searchbar shall create a suggestion list, listing all searchables except strings, starting with the character sequence entered into the textbox.
 
-    * 1.2.2.2.1.2 Suggestion list shall filter out searchables as more characters are typed into the textbox
+    * 1.2.2.2.1.2 Suggestion list shall filter out searchables as more characters are typed into the textbox.
 
     * 1.2.2.2.1.3 Suggestion list shall have a row at the top containing filter switches for the names of the searchable classes.
 
-    * 1.2.2.2.1.4 Flipping a switch other than the string switch shall filter out all other types of searchables from the suggestion list
+    * 1.2.2.2.1.4 Flipping a switch other than the string switch shall filter out all other types of searchables from the suggestion list.
 
-    * 1.2.2.2.1.5 Flipping the string switch shall add the string typed into the textbox of the search bar as a searchable to the search
+    * 1.2.2.2.1.5 Flipping the string switch shall add the string typed into the textbox of the search bar as a searchable to the search.
 
-    * 1.2.2.2.1.6 Selecting a searchable from the suggestion list shall add the selected searchable to the search
+    * 1.2.2.2.1.6 Selecting a searchable from the suggestion list shall add the selected searchable to the search.
 
   * ##### 1.2.2.2.2 Searching
 
-    * 1.2.2.2.2.1 Search results shall be a list of post previews of the posts having the searchables that the search is done by
+    * 1.2.2.2.2.1 Search results shall be a list of post previews of the posts having the searchables that the search is done by.
 
-    * 1.2.2.2.2.2 Search results shall be sorted by most upvoted in the last month by default
+    * 1.2.2.2.2.2 Search results shall be sorted by most upvoted in the last month by default.
 
 * #### 1.2.2.3 Post Previews
 
-  * 1.2.2.3.1 Post preview shall act as a hyperlink to the post it belongs to
+  * 1.2.2.3.1 Post preview shall act as a hyperlink to the post it belongs to.
 
 ### 1.2.3 Chatbot
 
@@ -379,13 +379,13 @@
 
 * 1.2.3.5 Chatbot shall give information on the related topic depending on the questions selected by the user.
 
-* 1.2.3.6 The information presented by the chatbot should contain information about the location or the functionality of a certain feature of the app.
+* 1.2.3.6 The replies generated by the chatbot should contain information about the where to find and the functionality of a certain feature of the app.
 
 ### 1.2.4 Home Feed
 
-* 1.2.4.1 Every account shall have a home feed
+* 1.2.4.1 Every account shall have a home feed.
 
-* 1.2.4.2 Home feed shall be a list of post previews
+* 1.2.4.2 Home feed shall be a list of post previews.
 
 * 1.2.4.3 Post previews that should be listed in an account's home feed shall consist of the trending posts grouped 10 by 10.
 

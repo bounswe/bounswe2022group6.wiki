@@ -1,5 +1,5 @@
 ## Meeting Details
-📆  Date: 04.04.2022
+📆  Date: 04.03.2022
 
 ⌛   Duration: 19.15-22.35
 

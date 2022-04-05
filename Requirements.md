@@ -149,6 +149,9 @@
 
   * 1.1.1.7.3 Admins shall determine the area of expertise of a doctor with the information in 1.1.1.7.1.
 
+  * 1.1.1.7.3 Admins shall determine the area of expertise of a doctor with the information in 1.1.1.7.1.
+
+
 ### 1.1.2 Interactions Between The Users and Forum
 
 * #### 1.1.2.1 Interactions Between the Users and the Searchbar

@@ -149,8 +149,9 @@
 
   * 1.1.1.7.3 Admins shall determine the area of expertise of a doctor with the information in 1.1.1.7.1.
 
-  * 1.1.1.7.3 Admins shall determine the area of expertise of a doctor with the information in 1.1.1.7.1.
+  * 1.1.1.7.4 Admins shall determine the graduation year of a doctor with the information in 1.1.1.7.1.
 
+  * 1.1.1.7.5 Admins shall determine the graduation place of a doctor with the information in 1.1.1.7.1.
 
 ### 1.1.2 Interactions Between The Users and Forum
 

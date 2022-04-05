@@ -25,8 +25,6 @@
 
 - **_author_**: The user who is the creator of a post.
 
-- **_banned user_**: Registered user who is banned.
-
 - **_comment section_**: The section of a post/comment where the comments on that post/comment are located.
 
 - **_label type_**: Post-type, field or content.
@@ -176,8 +174,6 @@
     * 1.1.2.2.1.6 Registered users shall be able to mark their posts as NSFW and blur the attached media.
 
     * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post.
-	
-    * 1.1.2.2.1.8 Banned users shall not be able to create a post.
 
   * ##### 1.1.2.2.2 Editing a Post
   
@@ -237,8 +233,6 @@
   
     * 1.1.2.3.1.5 Registered users shall be able to mention other registered users in their comments.
 	
-    * 1.1.2.3.1.6 Banned users shall not be able to create a comment.
-	
   * ##### 1.1.2.3.2 Editing a Comment
   
     * 1.1.2.3.2.1 Registered users shall be able to edit their comments' description.
@@ -285,43 +279,37 @@
 
 ### 1.1.3 Interactions Between The Users
 
-* #### 1.1.3.1 Banning/Unbanning
+* #### 1.1.3.1 Messaging
 
-  * 1.1.3.1.1 Admins shall be able to ban a registered user for a duration of their choosing.
-
-  * 1.1.3.1.2 Admins shall be able to unban a registered user.
-
-* #### 1.1.3.2 Messaging
-
-  * 1.1.3.2.1 Registered users shall be able to send text messages to each other.
+  * 1.1.3.1.1 Registered users shall be able to send text messages to each other.
   
-  * 1.1.3.2.2 Registered users shall be able to send media messages to each other.
+  * 1.1.3.1.2 Registered users shall be able to send media messages to each other.
 
-  * 1.1.3.2.3 Registered users shall be able to choose if they want to see the message sent to them.
+  * 1.1.3.1.3 Registered users shall be able to choose if they want to see the message sent to them.
 
-  * 1.1.3.2.4 Registered users shall be able to block another user.
+  * 1.1.3.1.4 Registered users shall be able to block another user.
   
-  * 1.1.3.2.5 Registered users shall be able to unblock a user that they blocked.
+  * 1.1.3.1.5 Registered users shall be able to unblock a user that they blocked.
   
-  * 1.1.3.2.6 Registered users shall not be able to send a message to a user who blocked them.
+  * 1.1.3.1.6 Registered users shall not be able to send a message to a user who blocked them.
   
-  * 1.1.3.2.7 Registered users shall not be able to send a message to a user who turned off their messaging feature.
+  * 1.1.3.1.7 Registered users shall not be able to send a message to a user who turned off their messaging feature.
   
-  * 1.1.3.2.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged with before.
+  * 1.1.3.1.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged with before.
 
-* #### 1.1.3.3 Reporting
+* #### 1.1.3.2 Reporting
 
-  * 1.1.3.3.1 Registered users shall be able to report other registered users for spam.
+  * 1.1.3.2.1 Registered users shall be able to report other registered users for spam.
 
-  * 1.1.3.3.2 Registered users shall be able to report other registered users for harassment.
+  * 1.1.3.2.2 Registered users shall be able to report other registered users for harassment.
 
-  * 1.1.3.3.3 Registered users shall be able to report posts or comments for misinformation.
+  * 1.1.3.2.3 Registered users shall be able to report posts or comments for misinformation.
 
-  * 1.1.3.3.4 Registered users shall be able to report posts or comments for content violating the app rules.
+  * 1.1.3.2.4 Registered users shall be able to report posts or comments for content violating the app rules.
 
-  * 1.1.3.3.5 Registered users shall be able to report posts or comments for content mislabeling.
+  * 1.1.3.2.5 Registered users shall be able to report posts or comments for content mislabeling.
 
-  * 1.1.3.3.6 Admins shall be able to list reported posts along with their reason for reporting.
+  * 1.1.3.2.6 Admins shall be able to list reported posts along with their reason for reporting.
 
 ### 1.1.4 Interactions Between The Users and the Chatbot
 
@@ -341,7 +329,7 @@
 
 * 1.2.1.3 Downvotes a user's posts and comments get shall decrease their account's reputation.
 
-* 1.2.1.4 Users whose account has a certain level of negative reputation shall get banned automatically by the system.
+* 1.2.1.4 Accounts with a certain amount of negative reputation shall be deleted by the system automatically
 
 ### 1.2.2 Forum
 

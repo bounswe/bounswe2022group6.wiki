@@ -80,6 +80,7 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 |7|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) to review and finalize the Use Case Diagram and start discussing Class Diagram.|3 hours|Meeting|
 |8|Designed the Use Case Diagram with colorizing and adding new arrows with [Hatice](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk).|30 minutes|Documentation|
 |9|Created a Class for Post operation.|1 hour|Documentation|
+|10|Attended the Meeting #10 to work on Class Diagram with the group.|3 hours|Meeting|
 
 
 

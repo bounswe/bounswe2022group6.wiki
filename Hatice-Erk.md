@@ -59,5 +59,22 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |2|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022). Reviewed and discussed the feedback we took in the customer meeting. |2 hours  | Meeting|
 |3|Organized and uploaded Meeting #6 notes. [Issue #39](https://github.com/bounswe/bounswe2022group6/issues/39). | 90 minutes | Documentation |
 
+</details>
+
+<details>
+<summary>Week 5 / 29.03.2022 - 04.04.2022</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) to finalize the project requirements. |2 hours  | Meeting|
+|2|Attended the [Customer Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-3).  | 30 minutes  | Meeting|
+|3|Reviewed the updated [requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements). |30 minutes|Documentation|
+|4|Updated [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) after the changes in requirements. [Issue #47](https://github.com/bounswe/bounswe2022group6/issues/47)|2 hours  | Documentation|
+|5|Attended the [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to discuss Use Case Diagram. | 3 hours| Meeting|
+|6|Improved post and comment operations in the Use Case Diagram with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek) and [İrem](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan).| 1 hour| Documentation|
+|6|Attended the [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022) to review and finalize the Use Case Diagram and start discussing Class Diagram.|3 hours|Meeting|
+|7|Designed the Use Case Diagram with colorizing and adding new arrows with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek).| 1 hour| Documentation|
+|8|Created a class for Message. |30 minutes|Documentation|
+|9|Attended the Meeting #10 to work on Class Diagram.|3 hours|Meeting|
 
 </details>

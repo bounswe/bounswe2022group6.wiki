@@ -25,6 +25,7 @@ Please open the table below before clicking on the week that you want to look at
 - [Week 3](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#14-mar---20-mar)
 - [Week 4](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#21-mar---27-mar)
 - [Week 5](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#28-mar---3-apr)
+- [Week 6](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#4-apr---10-apr)
 <details>
 <summary><b>Table </b></summary>
 
@@ -63,6 +64,10 @@ Please open the table below before clicking on the week that you want to look at
 |2|2.04|Documentation |Self assigned and finished the [issue #50](https://github.com/bounswe/bounswe2022group6/issues/50) as decided as an action item in the meeting. |0h55|
 |3|3.04|Documentation |Held a meeting with Yusuf Erdem Nacar to review his work on the requirements due to [issue #52](https://github.com/bounswe/bounswe2022group6/issues/52). Fixed typos & numbering errors, helped reorganize the requirement catagories and updated the hyperlinks in the page as necessary. |0h55|
 |4|3.04|Organisational | Held a 2nd team meeting ([team meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022)) for the Software Design Assignment. Reviewed the case diagrams we worked on previous day and discussed & determined action items for how to proceed for the class diagram. Self issued [issue #65](https://github.com/bounswe/bounswe2022group6/issues/65) |3h10|
-|5|4.04|Documentation | Prepared the Notifications part of the Class Diagram as decided in issue #65. |1h0|
-|6|4.04|Organisational | Participated in the [team meeting #10](INSERT LINK HERE) held as the 3rd meeting for the Software Design Assignment. This time we worked on the Class Diagram we created. I helped move the relevant notification creation functions the post class, for relevant classes like comment, message, etc. to be able to create notifications. We decided that the pushNotification() method will be called by the notification created at that instance, like a comment posting operation calling a createNotification(parameters), which creates it and calls pushNotification() for it to send the notification to the reciever. |3h0|
+### 4 Apr - 10 Apr
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|4.04|Documentation | Prepared the Notifications part of the Class Diagram as decided in issue #65. |1h0|
+|2|4.04|Organisational | Participated in the [team meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) held as the 3rd meeting for the Software Design Assignment. This time we worked on the Class Diagram we created. During the meeting, I realized the relevant action items and helped move the relevant notification creation functions the post class for relevant classes like comment, message, etc. to be able to create notifications. We decided that the pushNotification() method will be called by the notification created at that instance, like a comment posting operation calling a createNotification(parameters), which creates it and calls pushNotification() for it to send the notification to the reciever. |3h10|
+|3|4.04|Organisational | Participated in the [team meeting #10](
 </details>

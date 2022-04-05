@@ -71,10 +71,10 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |3|Reviewed the updated [requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements). |30 minutes|Documentation|
 |4|Updated [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) after the changes in requirements. [Issue #47](https://github.com/bounswe/bounswe2022group6/issues/47)|2 hours  | Documentation|
 |5|Attended the [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to discuss Use Case Diagram. | 3 hours| Meeting|
-|6|Improved post and comment operations in the Use Case Diagram with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek) and [İrem](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan).| 1 hour| Documentation|
+|6|Improved post and comment operations in the Use Case Diagram with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek) and [İrem](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan). [Issue #53](https://github.com/bounswe/bounswe2022group6/issues/53)| 1 hour| Documentation|
 |6|Attended the [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022) to review and finalize the Use Case Diagram and start discussing Class Diagram.|3 hours|Meeting|
-|7|Designed the Use Case Diagram with colorizing and adding new arrows with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek).| 1 hour| Documentation|
-|8|Created a class for Message. |30 minutes|Documentation|
+|7|Designed the Use Case Diagram with colorizing and adding new arrows with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek). [Issue #55](https://github.com/bounswe/bounswe2022group6/issues/55)| 1 hour| Documentation|
+|8|Created a class for Message. [Issue #56](https://github.com/bounswe/bounswe2022group6/issues/56)|30 minutes|Documentation|
 |9|Attended the Meeting #10 to work on Class Diagram.|3 hours|Meeting|
 
 </details>

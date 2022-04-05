@@ -12,7 +12,7 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 * [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)
 * [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)
 * [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022)
-* [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022)
+* [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022)
 
 
 ## Researches

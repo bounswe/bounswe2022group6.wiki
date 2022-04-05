@@ -76,5 +76,6 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |7|Designed the Use Case Diagram with colorizing and adding new arrows with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek). [Issue #55](https://github.com/bounswe/bounswe2022group6/issues/55)| 1 hour| Documentation|
 |8|Created a class for Message. [Issue #56](https://github.com/bounswe/bounswe2022group6/issues/56)|30 minutes|Documentation|
 |9|Attended the Meeting #10 to work on Class Diagram.|3 hours|Meeting|
+|10|Updated my personal wiki page adding effort of Week 5.|30 minutes|Documentation|
 
 </details>

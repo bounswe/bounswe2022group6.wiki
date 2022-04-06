@@ -44,7 +44,8 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Task|Type of Work|Duration|
 |---|---|---|
 |Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Communication|1 hour 35 minutes|
-|Reviewing forum requirements|Documentation|1 hour 15 minutes|
+|Attending the [customer meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-1)|Communication|45 minutes|
+|Reviewing [forum requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#122-forum)|Documentation|1 hour 15 minutes|
 |Creating a scenario about a doctor and a mockup for the MESP and filling in the [scenario #3 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) with [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek), [Bedirhan](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) and [Berk](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)|Documentation|1 hour 25 minutes|
 |Creating mockup mobile app screenshots for the [scenario #3 page](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum) and uploading them under the [mockups](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum#mockups) header| Documentation | 3 hours 50 minutes |
 
@@ -55,7 +56,6 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |---|---|---|
 |Attending the [weekly meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Communication|2 hours 15 minutes|
 |Attending the [customer meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-2)|Communication|45 minutes|
-|Reviewing forum requirements|Documentation|1 hour 15 minutes|
 |Listing the topics that need to be updated in the requirements| Documentation | 35 minutes |
 |Researching different requirement classification methods| Research | 30 minutes |
 |Planning on how to categorize the requirements for our project| Documentation | 40 minutes |

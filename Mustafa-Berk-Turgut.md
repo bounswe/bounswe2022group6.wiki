@@ -26,7 +26,7 @@ Please open the table below before clicking on the week that you want to look at
 - [Week 4](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#21-mar---27-mar)
 - [Week 5](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#28-mar---3-apr)
 - [Week 6](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#4-apr---10-apr)
-<details>
+<details open>
 <summary><b>Table </b></summary>
 
 ### 28 Feb - 6 Mar

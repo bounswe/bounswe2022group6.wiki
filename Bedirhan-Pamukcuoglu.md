@@ -54,7 +54,23 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attending the weekly meeting|2 hours 15 minutes|Communication|
-|2|Attending the customer meeting #2|45 minutes|Communication|
+|2|Attending the customer meeting #2|2 hours|Communication|
 |3|Updating Chatbot Requirements based on customer feedback and our decisions|1 hour|Documentation|
 |4|Commenting on Forum Scenario & Mockup|30 minutes|Documentation|
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the customer meeting.| 2 hours  |Meeting|
+|2|Attended Meeting #7| 2 hours |Meeting|
+|3|Attended Meeting #8 to discuss the Use Case Diagram and took notes.|3 hours|Meeting|
+|4|Improved user reporting in the Use Case Diagram  with Aral.|1 hour| Documentation|
+|5|Attended Meeting #9 to review and finalize the Use Case Diagram and start discussing Class Diagram.|3 hours|Meeting|
+|6|Created a Class for Comment operation.|1 hour|Documentation|
+|7|Attended the Meeting #10 to work on Class Diagram with the group and took notes.|3 hours|Meeting|
+|8|Creating Meeting #8 Notes page. |30 minutes|Documentation|
+|9|Creating Meeting #10 Notes page. |30 minutes|Documentation|
 </details>

@@ -51,5 +51,17 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 |Reviewed [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) and shared some possible changes under the [Updating Scenario #1](https://github.com/bounswe/bounswe2022group6/issues/47) issue| Issue Related | 30 min|
 |Updated minor inconsistencies in the [Requirements Page](https://github.com/bounswe/bounswe2022group6/wiki/Requirements)| Documentation| 10 min|
 |Checked the previously decided changes in [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post) and closed [Updating Scenario #1](https://github.com/bounswe/bounswe2022group6/issues/47) issue afterwards| Issue Related | 15 min|
+</details>
+<details>
+<summary><b>Week 5 </b></summary>
 
+|Task|Type|Duration|
+|---|---|---|
+|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) where we started creating the case diagram on lucid.app and divided the work partly until Meeting #9| Meeting| 4 hours|
+|Reviewed the overall design and organization of the class diagram and made necessary adjustments| Meeting| 20 min|
+|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022) where we worked thoroughly on the case diagram using lucid.app and divided the work of creating different Class diagrams until Meeting #10| Meeting| 5 hours|
+|Created issues [Class Diagram: Creating a Class for Report](https://github.com/bounswe/bounswe2022group6/issues/63) and [Class Diagram: Creating a Class for Chat ](https://github.com/bounswe/bounswe2022group6/issues/62) in accordance to the decisions taken on Meeting #9| Issue Related| 15 min|
+|Created the Class for Chat and declared it's variables and functions using lucid.app |Diagram Related|30 min|
+|Reviewed the Report Class created on lucid.app, discussed certain properties and possible changes under the issues comments and closed the issue after this discussion| Issue Related| 15 min|
+|Attended [Meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) where we discussed some possible changes to previously made Class Diagrams and improved the general connections in-between and explained the decisions I took while creating the Chat Class| Meeting|3 hours|
 </details>

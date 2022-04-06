@@ -50,6 +50,7 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 4</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attending the weekly meeting|2 hours 15 minutes|Communication|

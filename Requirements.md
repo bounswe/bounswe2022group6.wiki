@@ -155,11 +155,15 @@
 
 ### 1.1.2 Interactions Between The Users and Forum
 
-* #### 1.1.2.1 Interactions Between the Users and the Searchbar
+* #### 1.1.2.1 Interactions Between the Users and the Searchbar/Search Results
 
   * 1.1.2.1.1 Users shall be able to search for any number of searchables.
 
   * 1.1.2.1.2 Users shall be able to filter the suggested searchables.
+
+  * 1.1.2.1.3 Users shall be able to sort the search results by time.
+
+  * 1.1.2.1.4 Users shall be able to sort the search results by vote count.
 
 * #### 1.1.2.2 Interactions Between the Users and the Posts
 

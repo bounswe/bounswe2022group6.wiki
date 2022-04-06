@@ -47,3 +47,13 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 |2|Creating a scenario and mockups for scenario#3 with Berfin Şimşek, Yusuf Erdem Nacar and Berk Turgut|~3 hours|Documentation|
 |3|Search the BOUNSWE-2021 for the last year's mockups and scenarios|~1 hour|Research|
 </details>
+
+<details>
+<summary>Week 4</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attending the weekly meeting|2 hours 15 minutes|Communication|
+|2|Attending the customer meeting #2|45 minutes|Communication|
+|3|Updating Chatbot Requirements based on customer feedback and our decisions|1 hour|Documentation|
+|4|Commenting on Forum Scenario & Mockup|30 minutes|Documentation|
+</details>

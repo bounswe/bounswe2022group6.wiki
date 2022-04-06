@@ -83,4 +83,4 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Reviewing the work done for post preview class by [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-D%C3%B6rto%C4%9Ful) | Documentation | 15 minutes |
 | Reviewing the classes created and discussing about how to design a more uniform and understandable class design with the team in [meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) | Documentation | 3 hours 10 minutes |
 |Removing ban system from the [requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) in accordance with the discussions in [meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) and reporting the work done in #68 | Documentation | 5 minutes |
-| Continuing on discussions on class design, adding user classes and finalizing the classes in meeting #11 | Documentation | . |
+| Continuing on discussions on class design, adding user classes and finalizing the classes in meeting #11 | Documentation | will be updated the notes are uploaded |

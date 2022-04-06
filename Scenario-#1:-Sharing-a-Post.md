@@ -33,27 +33,18 @@
 
 ## Acceptance Criteria
 
-* 1.1.2.2.1 Registered users shall be able to create posts
-* 1.2.1.1.15 Accounts shall have a home feed
-* 1.2.1.7.3 Accounts shall allow staying logged in
-* 1.2.4.1.1.1 Posts shall have a title
-* 1.2.4.1.1.2 Posts shall have a description
-* 1.2.4.1.1.3 Posts shall have an author
-* 1.2.4.1.1.4 Posts shall have upvote counts
-* 1.2.4.1.1.5 Posts shall have downvote counts
-* 1.2.4.1.1.7 Posts shall have any number of labels
-* 1.2.4.1.1.8 Posts shall not have more than one field label
-* 1.2.4.1.2.1 Post creation process shall require a title
-* 1.2.4.1.2.2 Post creation process shall require a description
-* 1.2.4.1.2.3 Post creation process should require a field label
-* 1.2.4.1.2.4 Post creation process shall allow adding any number of labels
-* 1.2.4.1.2.5 Post creation process shall allow adding media
-* 1.2.4.2.1 Labels shall have a unique name
-* 1.2.4.2.4 Label types shall have a unique and easily distinguishable color
-* 1.2.4.5.1 Post preview shall act as a hyperlink to the post it belongs to
-* 1.2.6.1 Home feed shall be a list of post previews
+* 1.1.1.6.3 Registered users shall be able to stay logged in.
+* 1.1.2.2.1.1 Registered users shall provide a title when creating a post.
+* 1.1.2.2.1.2 Registered users shall provide a description when creating a post.
+* 1.1.2.2.1.3 Registered users shall provide a post type label when creating a post.
+* 1.1.2.2.1.4 Registered users shall be able to add any number of labels to their posts.
+* 1.1.2.2.1.5 Registered users shall be able to add media to their posts.
+* 1.2.2.1.1 Labels shall have a unique name.
+* 1.2.2.1.2 Labels shall have a label type.
+* 1.2.2.3.1 Post preview shall act as a hyperlink to the post that it belongs to.
+* 1.2.4.1 Every account shall have a home feed.
+* 1.2.4.2 Home feed shall be a list of post previews.
 * 2.3.1 The application shall be available as a native website via modern web browsers.
-
 
 ## Mockups
 

@@ -31,11 +31,11 @@
 |5|Report|Bedirhan|Ali Kaan|
 |6|Chatbot|Hakan|Berk|
 |7|Account edit|İrem|Hakan|
-|8|Post edit|Yasir||
+|8|Post edit|Yasir|Aral|
 |9|Label edit|Hatice|Berfin|
 |10|Notification|Berk|Alp Eren|
 |11|Message|Alp Eren|Artun|
-|12|Vote post/comment||
+|12|Vote post/comment|Aral|
 ## Discussion
 
 ## Action Items

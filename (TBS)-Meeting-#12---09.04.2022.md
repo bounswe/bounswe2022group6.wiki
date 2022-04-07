@@ -20,7 +20,21 @@
 - [ ] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-* Reviewing the sequence diagram 
+* Reviewing the sequence diagram:
+|#|Responsibility|Responsible|Reviewer|
+|---|---|---|---|
+|1|Create post|Yusuf Erdem Nacar|Hatice|
+|2|Create comment|Berfin|Yusuf Erdem Nacar|
+|3|Admin label creation|Ali Kaan||
+|4|Search|Artun|İrem|
+|5|Report|Bedirhan|Ali Kaan|
+|6|Chatbot|Hakan|Berk|
+|7|Account edit|İrem|Hakan|
+|8|Post edit|Yasir||
+|9|Label edit|Hatice|Berfin|
+|10|Notification|Berk|Alp Eren|
+|11|Message|Alp Eren|Artun|
+|12|Vote post/comment||
 ## Discussion
 
 ## Action Items

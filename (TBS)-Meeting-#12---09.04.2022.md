@@ -21,6 +21,7 @@
 
 ## Agenda
 * Reviewing the sequence diagram:
+
 |#|Responsibility|Responsible|Reviewer|
 |---|---|---|---|
 |1|Create post|Yusuf Erdem Nacar|Hatice|

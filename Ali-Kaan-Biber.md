@@ -28,10 +28,10 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 
 ||Task|Type|Duration|
 |---|---|---|---|
-|1|Attended [Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022) | Meeting| 35 min|
-|2|Attended [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022) | Meeting| 40 min|
+|1|Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022) | Meeting| 35 min|
+|2|Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022) | Meeting| 40 min|
 |3|Researched on W3C Web Annotation | Research|60 min|
-|4|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022) | Meeting| 130 min|
+|4|Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022) | Meeting| 130 min|
 |5|Listed [Reliability Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#2-non---functional-requirements) under the Non-Functional Requirements of the project| Documentation| 30 min|
 </details>
 
@@ -40,7 +40,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 
 ||Task|Type|Duration|
 |---|---|---|---|
-|1|Attended [Meeting 5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) | Meeting| 95 min|
+|1|Attended [Meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022) | Meeting| 95 min|
 |2|Worked on the mockup of the [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) | Documentation| 240 min|
 </details>
 
@@ -50,7 +50,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended to the customer meeting | Meeting | 120 min|
-|2|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) | Meeting | 130 min|
+|2|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022) | Meeting | 130 min|
 </details>
 
 <details>
@@ -59,9 +59,9 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended to the customer meeting | Meeting | 120 min|
-|2|Attended [Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) | Meeting | 130 min|
+|2|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022) | Meeting | 130 min|
 |3|Reviewed and updated [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) so it follows the updated requirements | Documentation| 30 min|
-|4|Attended [Meeting 8] (https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to start discussing Use Case Diagrams | Meeting | 180 min|
+|4|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to start discussing Use Case Diagrams | Meeting | 180 min|
 |5|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) to finish discussing Use Case Diagram and start discussing Class Diagram. | Meeting | 180 min|
 |6|Design the class diagram of Label class | Documentation | 30 min|
 |7|Attended [Meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) to review our work on Class Diagram | Meeting | 180 min|

@@ -41,7 +41,7 @@
 ## Discussion
 * In order to increase the efficiency of the meetings, we decided to review to give feedback to the previously assigned tasks, rather than fixing them altogether in the meeting.
 * Hakan presented the Chatbot diagram. Yusuf Erdem Nacar brought a feedback about activation.
-* Following questions about the sequence diagrams are decided to be asked to the assistants.
+* The following items about the sequence diagrams are decided to be asked to the assistants.
   * Interaction with the database
   * "Insert" of the 'Create Post' Diagram
   * While we are in a class, in order to call the private fields of a class, do we need getters?

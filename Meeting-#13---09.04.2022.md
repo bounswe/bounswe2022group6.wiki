@@ -10,7 +10,7 @@
 - [X] [Hakan Balık](https://github.com/LehabuL)
 - [X] [Ali Kaan Biber](https://github.com/Aliqaan)
 - [X] [Yasir Dikbaş](https://github.com/yasirdikbas)
-- [ ] [Aral Dörtoğul](https://github.com/araldortogul)
+- [X] [Aral Dörtoğul](https://github.com/araldortogul)
 - [X] [Hatice Erk](https://github.com/haticerk)
 - [X] [Alp Eren İnceoğlu](https://github.com/aeren)
 - [X] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)

@@ -53,12 +53,19 @@
   * While we are in a class, in order to call the private fields of a class, do we need getters?
 * Deliverables for the milestone report and how to proceed are discussed.
 
+Proje planına gelecekte de yapılacaklar girilmeli mi
+
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Doing LaTeX work when the milestone report will be converted to pdf|Yusuf Erdem Nacar||
-|2||||
-|3||||
-
-
+|1|Finalizing the sequence diagrams|Everyone|04.13.2022 at 17.00|
+|2|Writing the part #1 of milestone report|Hakan Balık|04.13.2022 at 17.00|
+|3|Writing the part #2 of milestone report|Hakan Balık|04.14.2022 at 19.00|
+|4|Writing the parts #3, #6 of milestone report |Yusuf Erdem Nacar|04.13.2022 at 17.00|
+|5|Writing the parts #4, #5 of milestone report |Yasir Dikbaş & Berk Turgut|04.14.2022 at 19.00|
+|6|Writing the parts #7 of milestone report |Aral Dörtoğul|04.13.2022 at 17.00|
+|7|Preparing the deliverable #1 |Alp Eren İnceoğlu|04.13.2022 at 17.00|
+|8|Preparing the deliverable #2 |Ali Kaan Biber|04.13.2022 at 17.00|
+|9|Preparing the deliverable #4 |Berfin Şimşek & Hatice Erk|04.13.2022 at 17.00|
+|10|Reviewing the wiki pages for documentation mistakes, broken links etc. |Berk Turgut|04.13.2022 at 17.00|
 

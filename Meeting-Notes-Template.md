@@ -1,9 +1,9 @@
 ## Meeting Details
-📆  Date: 
+📆  Date: mm.dd.yyyy
 
-⌛   Duration: 
+⌛   Duration: hh.mm -hh.mm
 
-📍  Location/Platform:
+📍  Location/Platform: Google Meet/CmpE Lounge
 
 ## Participants
 - [ ] [Artun Akdoğan](https://github.com/artun-akdogan)

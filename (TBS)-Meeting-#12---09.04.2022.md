@@ -14,13 +14,13 @@
 - [X] [Hatice Erk](https://github.com/haticerk)
 - [X] [Alp Eren İnceoğlu](https://github.com/aeren)
 - [X] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
-- [ ] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
+- [X] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 - [X] [Berfin Şimşek](https://github.com/berfinsimsekk)
 - [X] [Mustafa Berk Turgut](https://github.com/mberkturgut)
 - [ ] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-* Reviewing the sequence diagrams:
+* Reviewing the completed sequence diagrams
 * Distributing tasks for milestone report
 
 
@@ -40,6 +40,9 @@
 |12|Vote post/comment|Aral|Bedirhan|
 ## Discussion
 * In order to increase the efficiency of the meetings, we decided to review to give feedback to the previously assigned tasks, rather than fixing it altogether in the meeting.
+* Hakan presented the Chatbot diagram. Activation
+Interaction with the database will be brought up
+
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

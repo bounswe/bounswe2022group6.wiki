@@ -26,7 +26,7 @@
 |---|---|---|---|
 |1|Create post|Yusuf Erdem Nacar|Hatice|
 |2|Create comment|Berfin|Yusuf Erdem Nacar|
-|3|Admin label creation|Ali Kaan||
+|3|Admin label creation|Ali Kaan|Yasir|
 |4|Search|Artun|İrem|
 |5|Report|Bedirhan|Ali Kaan|
 |6|Chatbot|Hakan|Berk|
@@ -35,7 +35,7 @@
 |9|Label edit|Hatice|Berfin|
 |10|Notification|Berk|Alp Eren|
 |11|Message|Alp Eren|Artun|
-|12|Vote post/comment|Aral|
+|12|Vote post/comment|Aral|Bedirhan|
 ## Discussion
 
 ## Action Items

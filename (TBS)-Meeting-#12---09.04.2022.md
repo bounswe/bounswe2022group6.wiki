@@ -39,7 +39,7 @@
 |11|Message|Alp Eren|Artun|
 |12|Vote post/comment|Aral|Bedirhan|
 ## Discussion
-* In order to increase the efficiency of the meetings, we decided to review to give feedback to the previously assigned tasks, rather than fixing them altogether in the meeting.
+* Berfin suggested that in order to increase the efficiency of the meetings, we shall prioritize the tasks whose assignees have questions to bring up, and keep the reviewing as giving feedback to them, rather than fixing the previously assigned tasks altogether in the meeting.
 * Hakan presented the Chatbot diagram. Yusuf Erdem Nacar brought a feedback about activation.
 * The following items about the sequence diagrams are decided to be asked to the assistants.
   * Interaction with the database

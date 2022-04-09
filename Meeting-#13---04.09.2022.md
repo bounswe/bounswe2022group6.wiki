@@ -68,4 +68,6 @@ Proje planına gelecekte de yapılacaklar girilmeli mi
 |8|Preparing the deliverable #2 |Ali Kaan Biber|04.13.2022 at 17.00|
 |9|Preparing the deliverable #4 |Berfin Şimşek & Hatice Erk|04.13.2022 at 17.00|
 |10|Reviewing the wiki pages for documentation mistakes, broken links etc. |Berk Turgut|04.13.2022 at 17.00|
+|11|Creating a Meeting #12 page to hold the meeting held during the PS in 04.06.2022|Yusuf Erdem Nacar|04.14.2022 at 19.00|
+|12|Adding the notes taken in the customer meeting held during the PS in 04.06.2022 to the [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)|Hakan Balık|04.14.2022 at 19.00|
 

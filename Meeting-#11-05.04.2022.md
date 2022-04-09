@@ -35,6 +35,6 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Adding Doctor Work Experience to Requirements Page |One of group members |15-04-2022|
+|1|Adding Doctor Work Experience to Requirements Page |Hakan Balık|15-04-2022|
 |2|Reviewing mock-up drawings |Everyone |15-04-2022|
 |4|General improvements on the diagrams|Everyone|15-05-2022|

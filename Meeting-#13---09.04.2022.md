@@ -1,7 +1,7 @@
 ## Meeting Details
 📆  Date: 09.04.2022
 
-⌛   Duration: 21.00-hh.mm
+⌛   Duration: 21.00-23.00
 
 📍  Location/Platform: Google Meet
 

@@ -39,9 +39,9 @@
 |11|Message|Alp Eren|Artun|
 |12|Vote post/comment|Aral|Bedirhan|
 ## Discussion
-* In order to increase the efficiency of the meetings, we decided to review to give feedback to the previously assigned tasks, rather than fixing it altogether in the meeting.
-* Hakan presented the Chatbot diagram. Activation
-Interaction with the database will be brought up
+* In order to increase the efficiency of the meetings, we decided to review to give feedback to the previously assigned tasks, rather than fixing them altogether in the meeting.
+* Hakan presented the Chatbot diagram. Yusuf Erdem Nacar brought a feedback about activation.
+* About the sequence diagrams, interaction with the database will be asked to the assistants.
 
 ## Action Items
 |#|Details|Responsible|Due Date|

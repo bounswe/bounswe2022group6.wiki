@@ -43,6 +43,7 @@
 * Hakan presented the Chatbot diagram. Yusuf Erdem Nacar brought a feedback about activation.
 * Following questions about the sequence diagrams are decided to be asked to the assistants.
   * Interaction with the database
+  * "Insert" of the 'Create Post' Diagram
   * While we are in a class, in order to call the private fields of a class, do we need getters?
 
 ## Action Items

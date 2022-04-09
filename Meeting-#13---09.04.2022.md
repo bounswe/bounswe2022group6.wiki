@@ -35,21 +35,28 @@
 |7|Account edit|İrem|Hakan|
 |8|Post edit|Yasir|Aral|
 |9|Label edit|Hatice|Berfin|
-|10|Notification|Berk|Alp Eren|
-|11|Message|Alp Eren|Artun|
+|10|Notification|Berk|Alp Eren| --
+|11|Message|Alp Eren|Artun| --
 |12|Vote post/comment|Aral|Bedirhan|
 ## Discussion
 * Berfin suggested prioritizing discussing the tasks whose assignees have questions to bring up, and keep the reviewing as giving feedback to them, rather than fixing the previously assigned tasks altogether in the meeting.
-* Hakan presented the Chatbot diagram. Yusuf Erdem Nacar brought a feedback about activation.
+* Sequence diagrams 1, 2, 3, 4, 5, 6, 9 are presented by the assignees.
+* Chatbot, Create post, Create comment,  Hakan, Nacar, Berfin, Bedirhan, Ali Kaan, Hatice
+* The following items about the sequence diagrams are given as feedback.
+  * Chatbot: A feedback about activation
+  * Create comment: 
+  1- The created comment needs to be added in the "comments of the post" list
+  2- Lifeline needs to be moved to constructor 
 * The following items about the sequence diagrams are decided to be asked to the assistants.
   * Interaction with the database
   * "Insert" of the 'Create Post' Diagram
   * While we are in a class, in order to call the private fields of a class, do we need getters?
+* Deliverables for the milestone report and how to proceed are discussed.
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1||||
+|1|Doing LaTeX work when the milestone report will be converted to pdf|Yusuf Erdem Nacar||
 |2||||
 |3||||
 

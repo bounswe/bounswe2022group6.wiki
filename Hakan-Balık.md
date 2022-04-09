@@ -91,11 +91,26 @@ You can reach me via any of the following channels:
 |6|Deleted Customer Meeting Questions page since we introduced [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback) page. |Documentation|5 minutes|[#49](https://github.com/bounswe/bounswe2022group6/issues/49)|
 |7|Attended [Meeting 8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022), where we worked on crafting basics of the Use-Case Diagram collaboratively and distributed ongoing work.|Meeting / UML Diagram|4 hours|-|
 |8|Worked on use cases depending on Account Operations.|UML Diagram|1 hour|[#51](https://github.com/bounswe/bounswe2022group6/issues/51)|
-|9|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022), where we finalized the Use-Case Diagram collaboratively, iniated Class Diagram studies altogether and distributed ongoing work of Class Diagrams.|Meeting / UML Diagram|2 hours 20 minutes|-|
-|10|Created issues: [#45](https://github.com/bounswe/bounswe2022group6/issues/45), [#49](https://github.com/bounswe/bounswe2022group6/issues/49), [#51](https://github.com/bounswe/bounswe2022group6/issues/51); contributed issues: [#42](https://github.com/bounswe/bounswe2022group6/issues/42), [#43](https://github.com/bounswe/bounswe2022group6/issues/43), [#48](https://github.com/bounswe/bounswe2022group6/issues/48)|Documentation|-|-|
+|9|Added use cases depending on Chatbot usage.|UML Diagram|15 minutes|-|
+|10|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022), where we finalized the Use-Case Diagram collaboratively, initiated Class Diagram studies altogether and distributed ongoing work of Class Diagrams.|Meeting / UML Diagram|2 hours 20 minutes|-|
+|11|Created issues: [#45](https://github.com/bounswe/bounswe2022group6/issues/45), [#49](https://github.com/bounswe/bounswe2022group6/issues/49), [#51](https://github.com/bounswe/bounswe2022group6/issues/51); contributed issues: [#42](https://github.com/bounswe/bounswe2022group6/issues/42), [#43](https://github.com/bounswe/bounswe2022group6/issues/43), [#48](https://github.com/bounswe/bounswe2022group6/issues/48)|Documentation|-|-|
 
 </details>
 
+<details>
+<summary><b>Week 6 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Organised the arrows in the middle part of the use case diagram. |UML Diagram|45 minutes|[#55](https://github.com/bounswe/bounswe2022group6/issues/55)|
+|2|Created the Class Diagram of Chatbot.|UML Diagram|1 hour|[#58](https://github.com/bounswe/bounswe2022group6/issues/58)|
+|3|Reviewed the Class Diagram of Notifications.|UML Diagram|15 minutes|[#65](https://github.com/bounswe/bounswe2022group6/issues/65)|
+|4|Attended [Meeting 10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022), where we reviewed all of the class diagram collaboratively and split the work for improving this diagram and use case diagram.|Meeting / UML Diagram|3 hours 10 minutes|-|
+|5|Investigated [Meeting 11 Notes](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-05.04.2022) and revisions on UML Diagrams to keep up with the team.|Meeting|30 minutes|-|
+|6|Created Chatbot Usage diagram for sequence diagram.|1 hour 30 minutes|UML Diagram|[#74](https://github.com/bounswe/bounswe2022group6/issues/74)|
+|7|Created issues: [#58](https://github.com/bounswe/bounswe2022group6/issues/58), [#74](https://github.com/bounswe/bounswe2022group6/issues/74); contributed issues: [#55](https://github.com/bounswe/bounswe2022group6/issues/55), [#65](https://github.com/bounswe/bounswe2022group6/issues/65)|Documentation|-|-|
+
+</details>
 
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

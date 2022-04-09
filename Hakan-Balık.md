@@ -70,13 +70,32 @@ You can reach me via any of the following channels:
 ||Task|Type of Work|Duration|ID|
 |---|---|---|---|---|
 |1|Worked on [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot).|Design|3.5 hours|[#35](https://github.com/bounswe/bounswe2022group6/issues/35)|
-|2|Restructured [Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups) page and inform necessary people.|Design|30 minutes|[#36](https://github.com/bounswe/bounswe2022group6/issues/36)|
+|2|Restructured [Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups) page and informed necessary people.|Design|30 minutes|[#36](https://github.com/bounswe/bounswe2022group6/issues/36)|
 |3|Reviewed [Scenario #1](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post).|Review|30 minutes|[#34](https://github.com/bounswe/bounswe2022group6/issues/34)|
 |4|Reviewed [Scenario #3](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum).|Review|30 minutes|[#33](https://github.com/bounswe/bounswe2022group6/issues/33)|
 |5|Attended [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022), where we discussed about the feedback received from customer.|Meeting|2 hours 10 minutes|-|
 |6|Created issues: [#35](https://github.com/bounswe/bounswe2022group6/issues/35), [#36](https://github.com/bounswe/bounswe2022group6/issues/36); contributed issues: [#33](https://github.com/bounswe/bounswe2022group6/issues/33), [#34](https://github.com/bounswe/bounswe2022group6/issues/34)|Documentation|-|-|
 
 </details>
+
+<details>
+<summary><b>Week 5 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Reviewed the [Chatbot requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#123-chatbot). |Review|30 minutes|[#43](https://github.com/bounswe/bounswe2022group6/issues/43)|
+|2|Documented the [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback) of the past 3 weeks with [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar). | Documentation |2 hours 30 minutes|[#45](https://github.com/bounswe/bounswe2022group6/issues/45)|
+|3|Reviewed and updated [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements), check [version](https://github.com/bounswe/bounswe2022group6/wiki/Requirements/7d9997fa7878bcbcce555764acc81768d37821c1).| Review / Documentation|1 hour 30 minutes|[#42](https://github.com/bounswe/bounswe2022group6/issues/42)|
+|4|Attended [Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022), where we discussed requirements and split mock up review work.|Meeting|2 hours|-|
+|5|Gathered with [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber) to review [Scenario #2 Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot).|Design|1 hour|[#48](https://github.com/bounswe/bounswe2022group6/issues/48)|
+|6|Deleted Customer Meeting Questions page since we introduced [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback) page. |Documentation|5 minutes|[#49](https://github.com/bounswe/bounswe2022group6/issues/49)|
+|7|Attended [Meeting 8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022), where we worked on crafting basics of the Use-Case Diagram collaboratively and distributed ongoing work.|Meeting / UML Diagram|4 hours|-|
+|8|Worked on use cases depending on Account Operations.|UML Diagram|1 hour|[#51](https://github.com/bounswe/bounswe2022group6/issues/51)|
+|9|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022), where we finalized the Use-Case Diagram collaboratively, iniated Class Diagram studies altogether and distributed ongoing work of Class Diagrams.|Meeting / UML Diagram|2 hours 20 minutes|-|
+|10|Created issues: [#45](https://github.com/bounswe/bounswe2022group6/issues/45), [#49](https://github.com/bounswe/bounswe2022group6/issues/49), [#51](https://github.com/bounswe/bounswe2022group6/issues/51); contributed issues: [#42](https://github.com/bounswe/bounswe2022group6/issues/42), [#43](https://github.com/bounswe/bounswe2022group6/issues/43), [#48](https://github.com/bounswe/bounswe2022group6/issues/48)|Documentation|-|-|
+
+</details>
+
 
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

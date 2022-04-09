@@ -39,7 +39,7 @@
 |11|Message|Alp Eren|Artun|
 |12|Vote post/comment|Aral|Bedirhan|
 ## Discussion
-
+* In order to increase the efficiency of the meetings, we decided to review to give feedback to the previously assigned tasks, rather than fixing it altogether in the meeting.
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

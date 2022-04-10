@@ -77,3 +77,25 @@ Q5) Should we have a reporting system?
 Q6) Can you give feedback about our requirements?
 
 > You should move most of the items under the 1.2.1 Accounts to the user requirements. There are also some items under the 1.2.4.2 Labels that should be moved to the user requirements. You should also remove the items that specify UI design choices. The chatbot requirements should be populated.
+
+## Week 4
+
+Q1) Should we do any enhancements regarding searchbar?
+
+> Searchbar seems Ok; however, you better add sorting features within home and forum pages as well.
+
+Q2) Is it alright to bind similar use cases of post and comment features?
+
+> I think it is not a problem but I will refer to Mrs. Uskudarli about this topic.
+
+Q3) How is our Class Diagram?
+
+> Overall it is good, you did a great job. One minor suggestion would be adding True / False feedback mechanism for classes with interaction.
+
+Q4) How should we decide on which sequences should we include in the Sequence Diagram?
+
+> Include important ones which have detailed information that would demonstrate the flow in the application such as post creation steps and chatbot interaction. You can omit sequences such as log in and log out.
+
+Q5) How can we improve the Homepage?
+
+> You can add the suggested posts Requirement back and we can discuss this later on at our next meeting.

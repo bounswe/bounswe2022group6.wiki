@@ -3,7 +3,7 @@
 
 ⌛   Duration: 17.00-19.00
 
-📍  Location/Platform: Google Meet
+📍  Location/Platform: Zoom
 
 ## Participants
 - [X] [Artun Akdoğan](https://github.com/artun-akdogan)

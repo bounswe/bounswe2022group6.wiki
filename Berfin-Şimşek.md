@@ -86,6 +86,22 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 
 </details>
 
+<details>
+<summary>Week 6</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022) to complete admin, registered user, doctor and unregistered user classes.| 3 hours |Meeting|
+|2|Researched class diagrams' arrows and how to use them. | 30 minutes |Research|
+|3|Attended the customer meeting and finalized the class diagram with the group.| 2 hours  |Meeting|
+|4|Worked on sequence diagrams with [Yusuf](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar) and [Hatice](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk).|2 hours| Documentation|
+|5|Researched sequence diagrams from previous years' repositories. | 1 hour| Research|
+|6|Completed Create Comment on a Post sequence diagram and reviewed Edit Label diagram. | 1 hour| Documentation|
+|7|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022) to review completed sequence diagrams and distributing tasks for milestone report.|2 hours| Meeting|
+
+
+</details>
+
 
 ***
 

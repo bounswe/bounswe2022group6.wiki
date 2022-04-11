@@ -16,6 +16,8 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #3](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-3-1)
 * ### [WEEK #4](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-4-1)
 * ### [WEEK #5](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-5-1)
+* ### [WEEK #5](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-5-1)
+* ### [WEEK #6](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-6-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|
@@ -83,4 +85,14 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Reviewing the work done for post preview class by [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-D%C3%B6rto%C4%9Ful) | Documentation | 15 minutes |
 | Reviewing the classes created and discussing about how to design a more uniform and understandable class design with the team in [meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) | Documentation | 3 hours 10 minutes |
 |Removing ban system from the [requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) in accordance with the discussions in [meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) and reporting the work done in [#68](https://github.com/bounswe/bounswe2022group6/issues/68) | Documentation | 5 minutes |
-| Continuing on discussions on class design, adding user classes and finalizing the classes in meeting #11 | Documentation | will be updated the notes are uploaded |
+| Continuing on discussions on class design, adding user classes and finalizing the classes in [meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022) | Documentation | 2 hours 40 minutes |
+
+# WEEK #6
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending and taking notes for [meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)|Communication|2 hours 15 minutes|
+|Research about sequence diagrams| Research | 1 hour 25 minutes |
+|Working on sequence diagram for creating a post and reporting the work done under the issue [#73](https://github.com/bounswe/bounswe2022group6/issues/73)| Documentation | 2 hours 10 minutes |
+|Reviewing [Berfin's](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek) work on creating a comment sequence diagram | Documentation | 30 minutes |
+|Attending [meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|Communication|2 hours|
+|Creating a page and uploading the notes for [meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022) | Documentation | 20 minutes |

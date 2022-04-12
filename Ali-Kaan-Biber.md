@@ -68,5 +68,19 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 
 </details>
 
+<details>
+<summary><b>Week 6 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022) | Meeting | 160 min|
+|2|Attended [Meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022) to start discussing Use Case Diagrams | Meeting | 120 min|
+|3|Designed the Sequence Diagram of Admin Label Creation process and reported under the relevant [issue](https://github.com/bounswe/bounswe2022group6/issues/75)  | Documentation | 90 min|
+|4|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022) to review some Sequence Diagrams | Meeting | 120 min|
+
+
+
+</details>
+
 
 

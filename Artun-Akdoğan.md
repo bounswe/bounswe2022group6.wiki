@@ -64,6 +64,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)|Meeting |130 minutes |
 |2|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)|Meeting |120 minutes |
+|3|Revieved requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 | Documentation 60 minutes |
 
 </details>
 

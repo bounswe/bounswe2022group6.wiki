@@ -25,6 +25,15 @@
 * She is currently at the Home Page.
 * She knows where the Chatbot is placed but she had never used it before.
 
+## Actions
+1. She clicks on the "Chatbot".
+1. She selects "Search for Experiences" on the prompt.
+1. She selects "Keyword" on the prompt.
+1. She types "sakura" as a keyword in Chatbot.
+1. Chatbot redirects her to search page with "sakura" related posts.
+1. She reads 2 experiences shared on the platform.
+1. She decides to see a doctor for treatment and logs out.
+
 ## Acceptance Criteria
 
 * 1.1.1.6.1 Registered users shall be able to log in by providing their password with either the username, phone number, or the email of their account.
@@ -46,7 +55,7 @@
 * 2.3.1 The application shall be available as a native website via modern web browsers.
 * 2.3.5 The application shall support the English characters.
 
-## Actions / Mockup
+## Mockup
 
 1. She clicks on the "Chatbot".
 

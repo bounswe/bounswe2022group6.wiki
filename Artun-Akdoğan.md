@@ -64,7 +64,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)|Meeting |130 minutes |
 |2|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)|Meeting |120 minutes |
-|3|Revieved requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 | Documentation 60 minutes |
+|3|Revieved requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 | Documentation | 60 minutes |
 
 </details>
 
@@ -82,6 +82,21 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |6|Created, closed and commented on [Class Diagrams for Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/59) | Documentation|5 minutes|
 |7|Created class diagram for Searchbar class. Added some functions to PostPreview class.| Documentation|60 minutes|
 |8|Reviewed class diagram for Message | Documentation|20 minutes|
-|9|Commented on [Class Diagrams for Message issue](https://github.com/bounswe/bounswe2022group6/issues/56)| Documentation|5 minutes|
+|9|Commented on [Class Diagrams for Message issue](https://github.com/bounswe/bounswe2022group6/issues/56)| Documentation| 5 minutes|
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1|Attended [Meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022)|Meeting |190 minutes |
+|2|Attended [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022)|Meeting |160 minutes |
+|3|Attended [Meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)|Meeting |120 minutes |
+|4|Created sequence diagram for Searchbar.| Documentation|120 minutes|
+|5|Created and commented on [Sequence Diagram: Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/70)| Documentation|5 minutes|
+|6|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|Meeting |120 minutes |
 
 </details>

@@ -11,7 +11,7 @@
 
 ## Story 
 
-* She loves the nature and taking pictures. She has had saved enough for an abroad trip and recently been to Japan and took some awesome shots. While returning home she thought it would be great to plant some Sakura trees ,that she admired most, to her garden so she brought some seeds. After 10 weeks the seeds sprouted and she was very excited about it. But unfortunately she felt itchy on her hands. She wanted to the find out if the reason was the seedlings and if she was allergic to sakura.
+* She loves the nature and taking pictures. She has had saved enough for an abroad trip and recently been to Japan and took some awesome shots. While returning home she thought it would be great to plant some Sakura trees ,that she admired most, to her garden so she brought some seeds. After 10 weeks the seeds sprouted and she was very excited about it. But unfortunately she felt itchy on her hands. She wanted to find out if the reason was the seedlings and if she was allergic to sakura.
 
 ## Goals
 

@@ -63,7 +63,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |3|Reviewed and updated [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) so it follows the updated requirements | Documentation| 30 min|
 |4|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022) to start discussing Use Case Diagrams | Meeting | 180 min|
 |5|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) to finish discussing Use Case Diagram and start discussing Class Diagram. | Meeting | 180 min|
-|6|Design the class diagram of Label class | Documentation | 30 min|
+|6|Designed the class diagram of Label class | Documentation | 30 min|
 |7|Attended [Meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) to review our work on Class Diagram | Meeting | 180 min|
 
 </details>
@@ -75,9 +75,9 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |---|---|---|---|
 |1|Attended [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022) | Meeting | 160 min|
 |2|Attended [Meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022) to start discussing Use Case Diagrams | Meeting | 120 min|
-|3|Designed the Sequence Diagram of Admin Label Creation process and reported under the relevant [issue](https://github.com/bounswe/bounswe2022group6/issues/75)  | Documentation | 90 min|
+|3|Designed the Sequence Diagram of Admin Label Creation process and reported under the relevant [#75](https://github.com/bounswe/bounswe2022group6/issues/75)  | Documentation | 90 min|
 |4|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022) to review some Sequence Diagrams | Meeting | 120 min|
-
+|5|Reviewed the Sequence Diagram of Report Content process and reported under the relevant [#71](https://github.com/bounswe/bounswe2022group6/issues/71)  | Documentation | 20 min|
 
 
 </details>

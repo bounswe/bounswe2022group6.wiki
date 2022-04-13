@@ -96,3 +96,4 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Reviewing [Berfin's](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek) work on creating a comment sequence diagram | Documentation | 30 minutes |
 |Attending [meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|Communication|2 hours|
 |Creating a page and uploading the notes for [meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022) | Documentation | 20 minutes |
+| Writing the executive summary and evaluation of the tools parts of the milestone report (see [#83](https://github.com/bounswe/bounswe2022group6/issues/83)) | Documentation | 3 hours 50 minutes |

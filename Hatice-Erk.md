@@ -16,7 +16,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 ## Time Tracking
 
 <details>
-<summary>Week 1 / 01.03.2022 - 08.03.2022</summary>
+<summary>Week 1 / 1.3.22 - 8.3.22</summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -28,7 +28,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 </details>
 
 <details>
-<summary>Week 2 / 09.03.2022 - 15.03.2022 </summary>
+<summary>Week 2 / 9.3.22 - 15.3.22 </summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -39,7 +39,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 </details>
 
 <details>
-<summary>Week 3 / 16.03.2022 - 22.03.2022</summary>
+<summary>Week 3 / 16.3.22 - 22.3.22</summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -51,7 +51,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 </details>
 
 <details>
-<summary>Week 4 / 23.03.2022 - 28.03.2022</summary>
+<summary>Week 4 / 23.3.22 - 28.3.22</summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -62,7 +62,7 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 </details>
 
 <details>
-<summary>Week 5 / 29.03.2022 - 04.04.2022</summary>
+<summary>Week 5 / 29.3.22 - 4.4.22</summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -77,5 +77,21 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |8|Created a class for Message. [Issue #56](https://github.com/bounswe/bounswe2022group6/issues/56)|30 minutes|Documentation|
 |9|Attended the Meeting #10 to work on Class Diagram.|3 hours|Meeting|
 |10|Updated my personal wiki page adding effort of Week 5.|30 minutes|Documentation|
+
+</details>
+
+<details>
+<summary>Week 6 / 5.4.22 - 11.4.22</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022) to complete missing parts of class diagram. |3 hours  | Meeting|
+|2|Researched the structure of class diagrams.  | 30 minutes  | Research|
+|3|Attended the [Meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022) to finalize the class diagram and to assign people to sequence diagrams.|2 hours  | Meeting|
+|4|Created Label Edit diagram for sequence diagram task.|1 hour|Documentation|
+|5|Worked on sequence diagrams with [Yusuf](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar) and [Berfin](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek).|2 hours|Documentation|
+|6|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022) to review sequence diagrams and distributing tasks for milestone report.|2 hours|Meeting|
+|7|Updated Label Edit Sequence Diagram after the feedback from Meeting #13|1 hour|Documentation|
+|8|Updated my personal wiki page adding effort of Week 6.|30 minutes|Documentation|
 
 </details>

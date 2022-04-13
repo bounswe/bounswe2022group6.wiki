@@ -64,7 +64,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)|Meeting |130 minutes |
 |2|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)|Meeting |120 minutes |
-|3|Revieved requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 | Documentation | 60 minutes |
+|3|Reviewed requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 | Documentation | 60 minutes |
 
 </details>
 
@@ -75,7 +75,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |#|Task|Type|Duration|
 |-|-----|---|---|
 |1|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022)|Meeting |240 minutes |
-|2|Worked on use case diagrams with [Ramazan Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) | Documentation|60 minutes|
+|2|Worked on use case diagrams for Report User Operations | Documentation|60 minutes|
 |3|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022)|Meeting |210 minutes |
 |4|Self assigned and closed [Meeting #9 documentation issue](https://github.com/bounswe/bounswe2022group6/issues/54)| Documentation|5 minutes|
 |5|Documented and uploaded notes for [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) | Documentation|120 minutes|
@@ -98,5 +98,16 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |4|Created sequence diagram for Searchbar.| Documentation|120 minutes|
 |5|Created and commented on [Sequence Diagram: Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/70)| Documentation|5 minutes|
 |6|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|Meeting |120 minutes |
+
+</details>
+
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1|Reviewed RAM and filled my work |Documentation |40 minutes |
 
 </details>

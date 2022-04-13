@@ -78,6 +78,6 @@ Please open the table below before clicking on the week that you want to look at
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|13.04|Documentation |Prepared the Notification part of the Sequence Diagram as decided in [issue #77](https://github.com/bounswe/bounswe2022group6/issues/77). |1h0|
-|2|13.04|Documentation |I reviewed of the diagrams Sequence Diagram for [issue #85](https://github.com/bounswe/bounswe2022group6/issues/85). |0h30|
+|2|13.04|Documentation |I reviewed all three diagrams for the sake of integrity and did the mentioned edits in [issue #85](https://github.com/bounswe/bounswe2022group6/issues/85). |0h30|
 
 </details>

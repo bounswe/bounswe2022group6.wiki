@@ -108,6 +108,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1|Reviewed RAM and filled my work |Documentation |40 minutes |
+|1|Reviewed and fixed minor errors on the Chatbot Research page. |Documentation |20 minutes |
+|2|Filled my work on RAM |Documentation |40 minutes |
 
 </details>

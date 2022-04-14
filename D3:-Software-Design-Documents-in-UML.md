@@ -1,3 +1,3 @@
-- [Case Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3--Case-Diagrams)
-- [Class Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D4-Class-Diagrams)
-- [Sequence Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3:-Sequence-Diagrams)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2022group6/wiki/Use-Case-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2022group6/wiki/Class-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/Sequence-Diagrams)

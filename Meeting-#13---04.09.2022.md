@@ -38,8 +38,6 @@
   * While we are in a class, in order to call the private fields of a class, do we need getters?
 * Deliverables for the milestone report and how to proceed are discussed.
 
-Proje planına gelecekte de yapılacaklar girilmeli mi
-
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

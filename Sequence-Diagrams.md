@@ -6,7 +6,8 @@ For a better view you can visit [Lucidchart](https://lucid.app/lucidchart/596a52
 
 ### Creating a Comment
 
-![Sequence Diagram - Creating a Comment](https://user-images.githubusercontent.com/56560206/163482784-d11026df-90fb-4eff-bc55-da9a14377763.png)
+![Sequence Diagram - Creating a Comment](https://user-images.githubusercontent.com/56560206/163483313-417d9935-031f-40b2-89b0-9e6cd8c854da.png)
+
 
 ### Creating a Label
 
@@ -18,27 +19,32 @@ For a better view you can visit [Lucidchart](https://lucid.app/lucidchart/596a52
 
 ### Reporting a Post/Comment
 
-![Sequence Diagram - Reporting a Post_Comment](https://user-images.githubusercontent.com/56560206/163482828-95eb8447-1341-4e4a-9de0-f3b4ee7d5eb8.png)
+![Sequence Diagram - Reporting a Post_Comment](https://user-images.githubusercontent.com/56560206/163483391-bcc40eaf-1899-498c-adae-ec1f523954d8.png)
+
 
 ### Using Chatbot
 
-![Sequence Diagram - Using Chatbot](https://user-images.githubusercontent.com/56560206/163482848-5a41a546-bb9f-43ef-b19c-f685e32c0726.png)
+![Sequence Diagram - Using Chatbot](https://user-images.githubusercontent.com/56560206/163483567-975f1633-d8c8-4c57-bfe3-936fa0919090.png)
+
 
 ### Editing an Account
 
-![Sequence Diagram - Editing an Account](https://user-images.githubusercontent.com/56560206/163482859-07ccfa7d-7d52-4604-b078-1194539dfa64.png)
+![Sequence Diagram - Editing an Account](https://user-images.githubusercontent.com/56560206/163483506-4cb6f5f7-ce60-47c6-8ccf-1ab6c82cd6ca.png)
+
 
 ### Editing a Label's Name
 
-![Sequence Diagram - Editing a Label's Name](https://user-images.githubusercontent.com/56560206/163482871-32b26ba9-1fd7-45c9-b842-5daf176432de.png)
+![Sequence Diagram - Editing a Label's Name](https://user-images.githubusercontent.com/56560206/163483642-a1392735-292e-4223-b9a7-981c84dab56c.png)
+
 
 ### Notifying the Doctor of a Post
 
-![Sequence Diagram - Notifying the Doctor of a Post](https://user-images.githubusercontent.com/56560206/163482880-a81777ae-8a35-4939-bd3d-93e4cc8fb5cc.png)
+![Sequence Diagram - Notifying the Doctor of a Post](https://user-images.githubusercontent.com/56560206/163483708-4a0bb54f-0929-4cf5-9c5b-8f5f2b52821a.png)
+
 
 ### Voting a Post/Comment
 
-![Sequence Diagram - Voting a Post_Comment](https://user-images.githubusercontent.com/56560206/163482890-ce9e322a-edc8-48cf-be38-248a0123c456.png)
+![Sequence Diagram - Voting a Post_Comment](https://user-images.githubusercontent.com/56560206/163483253-b241fa0a-aa01-46c2-9309-30f39dff6110.png)
 
 ### Editing a Post
 

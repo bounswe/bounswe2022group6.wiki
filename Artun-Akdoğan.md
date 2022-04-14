@@ -21,10 +21,10 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |1|Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)|Meeting |60 minutes |
 |2|Studied Markdown syntax|Research|40 minutes|
 |3|Refreshed my knowledge on Git |Research|30 minutes|
-|4|Created issue for [Home Wiki](https://github.com/bounswe/bounswe2022group6/wiki) page| Documentation|5 minutes|
+|4|Created issue for [Home Wiki](https://github.com/bounswe/bounswe2022group6/wiki) page [(#3)](https://github.com/bounswe/bounswe2022group6/issues/3)| Documentation|5 minutes|
 |5|Created my personal Wiki page|Documentation|30 minutes|
-|6|Initialized Home Wiki page to meet the requested standard| Documentation | 20 minutes|
-|7|Searched some GitHub repositories and documented my favorite on the [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#keras) page|Research|50 minutes|
+|6|Initialized Home Wiki page to meet the requested standard [(#4)](https://github.com/bounswe/bounswe2022group6/issues/4)| Documentation | 20 minutes|
+|7|Searched some GitHub repositories and documented my favorite on the [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research#keras) page [(#6)](https://github.com/bounswe/bounswe2022group6/issues/6)|Research|50 minutes|
 |8|Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)|Meeting| 30 minutes|
 
 </details>
@@ -40,7 +40,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |3|Researched other repositories for an example requirements page|Research|60 minutes|
 |4|Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022) |Meeting|130 minutes|
 |5|Created/Closed issue for [Forum Requirements](https://github.com/bounswe/bounswe2022group6/wiki) page| Documentation|5 minutes|
-|6|Wrote Forum Requirements in the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) page|Documentation|60 minutes|
+|6|Wrote Forum Requirements in the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) [(#24)](https://github.com/bounswe/bounswe2022group6/issues/24) page|Documentation|60 minutes|
 
 </details>
 
@@ -52,7 +52,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1|Attended [Meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)|Meeting |95 minutes |
 |2|Commented on [Chatbot Usage Scenario Issue](https://github.com/bounswe/bounswe2022group6/issues/35) page| Documentation|5 minutes|
-|3|Initialized scenario page for Chatbox Usage and worked on its mockup with team on [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) |Documentation|270 minutes|
+|3|Initialized scenario page for Chatbox Usage and worked on its mockup with team on [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot) [(#35)](https://github.com/bounswe/bounswe2022group6/issues/35) |Documentation|270 minutes|
 
 </details>
 
@@ -64,7 +64,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)|Meeting |130 minutes |
 |2|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)|Meeting |120 minutes |
-|3|Reviewed requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 | Documentation | 60 minutes |
+|3|Reviewed requirements page and fixed minor grammar mistakes at 1.1.1.2, 1.1.1.3, 1.1.2.2, 1.1.2.3, 1.2.1.4, 1.2.2.3, and 1.2.3.6 [(#42)](https://github.com/bounswe/bounswe2022group6/issues/42)| Documentation | 60 minutes |
 
 </details>
 
@@ -78,10 +78,10 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |2|Worked on use case diagrams for Report User Operations | Documentation|60 minutes|
 |3|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022)|Meeting |210 minutes |
 |4|Self assigned and closed [Meeting #9 documentation issue](https://github.com/bounswe/bounswe2022group6/issues/54)| Documentation|5 minutes|
-|5|Documented and uploaded notes for [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) | Documentation|120 minutes|
+|5|Documented and uploaded notes for [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.04.2022) [(#54)](https://github.com/bounswe/bounswe2022group6/issues/54) | Documentation|120 minutes|
 |6|Created, closed and commented on [Class Diagrams for Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/59) | Documentation|5 minutes|
-|7|Created class diagram for Searchbar class. Added some functions to PostPreview class.| Documentation|60 minutes|
-|8|Reviewed class diagram for Message | Documentation|20 minutes|
+|7|Created class diagram for Searchbar class. Added some functions to PostPreview class. [(#59)](https://github.com/bounswe/bounswe2022group6/issues/59)| Documentation|60 minutes|
+|8|Reviewed class diagram for Message [(#56)](https://github.com/bounswe/bounswe2022group6/issues/56)| Documentation|20 minutes|
 |9|Commented on [Class Diagrams for Message issue](https://github.com/bounswe/bounswe2022group6/issues/56)| Documentation| 5 minutes|
 
 </details>
@@ -95,7 +95,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |1|Attended [Meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022)|Meeting |190 minutes |
 |2|Attended [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022)|Meeting |160 minutes |
 |3|Attended [Meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)|Meeting |120 minutes |
-|4|Created sequence diagram for Searchbar.| Documentation|120 minutes|
+|4|Created sequence diagram for Searchbar [(#70)](https://github.com/bounswe/bounswe2022group6/issues/70)| Documentation|120 minutes|
 |5|Created and commented on [Sequence Diagram: Searchbar issue](https://github.com/bounswe/bounswe2022group6/issues/70)| Documentation|5 minutes|
 |6|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|Meeting |120 minutes |
 
@@ -108,7 +108,8 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1|Reviewed and fixed minor errors on the Chatbot Research page. |Documentation |20 minutes |
-|2|Filled my work on RAM |Documentation |40 minutes |
+|1|Reviewed and fixed minor errors on the Chatbot Research page [(#17)](https://github.com/bounswe/bounswe2022group6/issues/17) |Documentation |20 minutes |
+|2|Reviewed sequence diagram for Message [(#88)](https://github.com/bounswe/bounswe2022group6/issues/88) |Documentation |20 minutes |
+|3|Filled my work on RAM |Documentation |40 minutes |
 
 </details>

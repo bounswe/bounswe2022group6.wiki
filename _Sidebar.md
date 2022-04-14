@@ -44,3 +44,14 @@
 - [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot)
 - [DBpedia](https://github.com/bounswe/bounswe2022group6/wiki/DBpedia)
 - [W3C](https://github.com/bounswe/bounswe2022group6/wiki/W3C)
+# Milestone
+- [**Deliverables**](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables)
+  - [D1](https://github.com/bounswe/bounswe2022group6/wiki/Deliverable:-D1)
+  - [D2](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D2)
+  - [D3](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D3)
+    - [Case Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3--Case-Diagrams)
+    - [Class Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D4-Class-Diagrams)
+    - [Sequence Diagrams]()
+  - [D4]()
+  - [D5]()
+

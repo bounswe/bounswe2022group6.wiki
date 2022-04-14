@@ -52,7 +52,7 @@
    - [Use Case Diagram](https://github.com/bounswe/bounswe2022group6/wiki/Use-Case-Diagram)
    - [Class Diagram](https://github.com/bounswe/bounswe2022group6/wiki/Class-Diagram)
    - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/Sequence-Diagrams)
-- [D4 - Project Plan & RAM & Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/D4:-Project-Plan-&-RAM-&-Communication-Plan)
+- [D4 - Project Plan & RAM & Com. Plan](https://github.com/bounswe/bounswe2022group6/wiki/D4:-Project-Plan-&-RAM-&-Communication-Plan)
    - [Project Plan](https://github.com/bounswe/bounswe2022group6/wiki/Project-Plan)
    - [RAM](https://github.com/bounswe/bounswe2022group6/wiki/RAM)
    - [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan-(For-D4))

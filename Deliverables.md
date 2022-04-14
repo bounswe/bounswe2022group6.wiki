@@ -1,5 +1,5 @@
-d1:
-d2:
-d3:
-d4:
-d5:
+- [D1](https://github.com/bounswe/bounswe2022group6/wiki/Deliverable:-D1)
+- [D2](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D2)
+- [D3](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D3)
+- [D4](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D4)
+- [D5](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D5)

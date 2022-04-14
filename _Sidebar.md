@@ -51,7 +51,7 @@
   - [D3](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D3)
     - [Case Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3--Case-Diagrams)
     - [Class Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D4-Class-Diagrams)
-    - [Sequence Diagrams]()
-  - [D4]()
-  - [D5]()
+    - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3:-Sequence-Diagrams)
+  - [D4](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D4)
+  - [D5](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D5)
 

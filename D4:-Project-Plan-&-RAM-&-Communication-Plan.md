@@ -1,3 +1,3 @@
-- [Project Plan](https://github.com/bounswe/bounswe2022group6/wiki/D4:-Project-Plan)
-- [RAM](https://github.com/bounswe/bounswe2022group6/wiki/D4:-RAM)
-- [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/D4:-Communication-Plan)
+- [Project Plan](https://github.com/bounswe/bounswe2022group6/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group6/wiki/RAM)
+- [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan-(For-D4))

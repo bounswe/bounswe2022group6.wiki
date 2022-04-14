@@ -44,14 +44,17 @@
 - [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot)
 - [DBpedia](https://github.com/bounswe/bounswe2022group6/wiki/DBpedia)
 - [W3C](https://github.com/bounswe/bounswe2022group6/wiki/W3C)
-# Milestone
+# Deliverables
 - [**Deliverables**](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables)
-  - [D1](https://github.com/bounswe/bounswe2022group6/wiki/Deliverable:-D1)
-  - [D2](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D2)
-  - [D3](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D3)
+  - [Project Repository](https://github.com/bounswe/bounswe2022group6/wiki/Deliverable:-D1)
+  - [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D2)
+  - [Software Design Documents in UML](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D3)
     - [Case Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3--Case-Diagrams)
     - [Class Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D4-Class-Diagrams)
     - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group6/wiki/D3:-Sequence-Diagrams)
-  - [D4](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D4)
-  - [D5](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D5)
+  - [Project Plan, RAM, Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D4)
+    - [Project Plan](https://github.com/bounswe/bounswe2022group6/wiki/D4:-Project-Plan)
+    - [RAM](https://github.com/bounswe/bounswe2022group6/wiki/D4:-RAM)
+    - [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/D4:-Communication-Plan)
+  - [Milestone Report](https://github.com/bounswe/bounswe2022group6/wiki/Deliverables:-D5)
 

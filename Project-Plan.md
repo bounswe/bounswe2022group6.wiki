@@ -1,1 +1,1 @@
-d4
+## You can find the project plan [here](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/projectplan.pdf).

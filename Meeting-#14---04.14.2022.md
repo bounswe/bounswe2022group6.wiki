@@ -30,6 +30,8 @@
 * Irem created a title page.
 * We decided which members will work in front-end or back-end for the time being.
 * Berfin ve Hatice inserted Ram to the Project Plan.
+* Hakan uploaded the charts to github.
+* Eren created the deliverable pages on github.
 
 ## Action Items
 |#|Details|Responsible|Due Date|

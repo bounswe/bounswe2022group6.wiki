@@ -1,7 +1,7 @@
 ## Meeting Details
 📆  Date: 04.14.2022
 
-⌛   Duration: 21.10 -hh.mm
+⌛   Duration: 21.10 -23.00
 
 📍  Location/Platform: Google Meet
 
@@ -16,7 +16,7 @@
 - [X] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
 - [ ] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 - [X] [Berfin Şimşek](https://github.com/berfinsimsekk)
-- [ ] [Mustafa Berk Turgut](https://github.com/mberkturgut)
+- [X] [Mustafa Berk Turgut](https://github.com/mberkturgut)
 - [X] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
@@ -34,11 +34,7 @@
 * Eren created the deliverable pages on github.
 
 ## Action Items
-|#|Details|Responsible|Due Date|
-|---|---|---|---|
-|1||||
-|2||||
-|3||||
+No action items are decided.
 
 
 

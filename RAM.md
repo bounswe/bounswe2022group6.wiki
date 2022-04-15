@@ -1,1 +1,1 @@
-ram
+## You can find the RAM [here](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/RAM.pdf).

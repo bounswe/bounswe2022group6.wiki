@@ -31,6 +31,7 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 |2|Researched KVKK and other privacy policies and presented to teammates |1.5 hour |Research|
 |3|Taking part in the review meeting |2 hours|Meeting|
 |4|Brainstorming about the user to user functional requirements and writing them down| 50 minutes |Documentation|
+|5|Uploaded our [team's photo](https://github.com/bounswe/bounswe2022group6/blob/master/group_photo.png) to home page |25 minutes|Documentation|
 
 
  

@@ -17,6 +17,7 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 * [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022)
 * [Meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)
 * [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)
+* [Meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)
 
 ## Researches
 * [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)

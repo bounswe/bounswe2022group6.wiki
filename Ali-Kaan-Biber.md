@@ -78,9 +78,18 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 |3|Designed the Sequence Diagram of Admin Label Creation process and reported under the relevant [#75](https://github.com/bounswe/bounswe2022group6/issues/75)  | Documentation | 90 min|
 |4|Attended [Meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022) to review some Sequence Diagrams | Meeting | 120 min|
 |5|Reviewed the Sequence Diagram of Report Content process and reported under the relevant [#71](https://github.com/bounswe/bounswe2022group6/issues/71)  | Documentation | 20 min|
-
-
 </details>
 
+<details>
+<summary><b>Week 7 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Prepared the D2:Requirements as a part of the milestone report| Documentation | 30 min|
+|2|Filled my work summary for milestone report | Documentation | 30 min|
+|3|Filled my part of RAM | Documentation | 20 min|
+|4|Attended [Meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022) to finish milestone report with the team | Meeting | 110 min|
+
+</details>
 
 

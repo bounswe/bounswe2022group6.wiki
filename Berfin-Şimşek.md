@@ -102,6 +102,21 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 
 </details>
 
+<details>
+<summary>Week 7</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Filled table of work done for milestone report.| 30 minutes |Documentation|
+|2|Created RAM with [Hatice](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk).| 2 hours |Documentation|
+|3|Attended the customer meeting to finalize sequence diagrams and review milestone report.| 2 hours  |Meeting|
+|4|Created and filled project plan with [Hatice](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk). |3 hours| Documentation|
+|5|Attended [Meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022) to finalize the milestone report. | 2 hour| Meeting|
+|6|Converted RAM & Project Plan to png file and uploaded them into repository.| 15 minutes| Documentation|
+|7|Reviewed the milestone report before submission.|30 minutes| Documentation|
+
+
+</details>
 
 ***
 

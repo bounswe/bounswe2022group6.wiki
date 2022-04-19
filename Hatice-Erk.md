@@ -95,3 +95,19 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |8|Updated my personal wiki page adding effort of Week 6.|30 minutes|Documentation|
 
 </details>
+
+<details>
+<summary>Week 7 / 12.4.22 - 18.4.22</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Created RAM with Berfin as a part of deliverables. [#82](https://github.com/bounswe/bounswe2022group6/issues/82) |1 hour | Documentation|
+|2|Prepared my work summary for milestone report. [#86](https://github.com/bounswe/bounswe2022group6/issues/86)  | 30 minutes  | Documentation|
+|3|Attended the PS session to both follow the session and review the status of milestone report with teammates.|2 hours  | Meeting|
+|4|Created the project plan with Berfin as a part of deliverables. [#82](https://github.com/bounswe/bounswe2022group6/issues/82) |2 hours|Documentation|
+|5|Attended [Meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022) to finalize the milestone report|3 hours|Meeting|
+|6|Uploaded [RAM](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/RAM.pdf) & [Project Plan](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/projectplan.pdf) to repository.|10 minutes|Documentation|
+|7|Reviewed the [milestone report](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/Milestone%20Report%201.pdf) before submission.|30 minutes|Documentation|
+|8|Updated my personal wiki page adding effort of Week 7.|30 minutes|Documentation|
+
+</details>

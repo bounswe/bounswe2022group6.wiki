@@ -18,6 +18,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #5](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-5-1)
 * ### [WEEK #5](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-5-1)
 * ### [WEEK #6](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-6-1)
+* ### [WEEK #7](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-7-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|
@@ -97,3 +98,13 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Attending [meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|Communication|2 hours|
 |Creating a page and uploading the notes for [meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022) | Documentation | 20 minutes |
 | Writing the executive summary and evaluation of the tools parts of the milestone report (see [#83](https://github.com/bounswe/bounswe2022group6/issues/83)) | Documentation | 3 hours 50 minutes |
+
+# WEEK #7
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending [meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)|Communication|2 hours|
+| Filling in my part for the summary of work done part in the milestone report | Documentation | 1 hour 10 minutes |
+|Attending meeting #15 to review the deliverables before submission | Documentation | 1 hour 45 minutes |
+| Reviewing and editing all sequence diagrams to prepare them for submission during meeting #15 | Documentation | 50 minutes|
+| Reviewing the milestone report as a whole during meeting #15 | Documentation | 20 minutes |
+|Research about RESTful APIs| Research | 45 minutes |

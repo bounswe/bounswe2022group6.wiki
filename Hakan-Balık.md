@@ -60,7 +60,7 @@ You can reach me via any of the following channels:
 |2|Created [Customer Meeting Questions](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Questions) page and filled it with our initial questions.|Documentation|35 minutes|[#21](https://github.com/bounswe/bounswe2022group6/issues/21)|
 |3|Filled in Basics section under [User Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#11-user-requirements).|Documentation / Design|2 hours|[#23](https://github.com/bounswe/bounswe2022group6/issues/23)|
 |4|Reviewed [Chatbot Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#125-chatbot).|Review|30 minutes|[#25](https://github.com/bounswe/bounswe2022group6/issues/25)|
-|4|Created issues: [#21](https://github.com/bounswe/bounswe2022group6/issues/21), [#23](https://github.com/bounswe/bounswe2022group6/issues/23), [#32](https://github.com/bounswe/bounswe2022group6/issues/32); contributed issues: [#25](https://github.com/bounswe/bounswe2022group6/issues/25) |Documentation|-|-|
+|5|Created issues: [#21](https://github.com/bounswe/bounswe2022group6/issues/21), [#23](https://github.com/bounswe/bounswe2022group6/issues/23), [#32](https://github.com/bounswe/bounswe2022group6/issues/32); contributed issues: [#25](https://github.com/bounswe/bounswe2022group6/issues/25) |Documentation|-|-|
 
 </details>
 
@@ -108,8 +108,25 @@ You can reach me via any of the following channels:
 |4|Attended [Meeting 10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022), where we reviewed all of the class diagram collaboratively and split the work for improving this diagram and use case diagram.|Meeting / UML Diagram|3 hours 10 minutes|-|
 |5|Investigated [Meeting 11 Notes](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-05.04.2022) and revisions on UML Diagrams to keep up with the team.|Meeting|30 minutes|-|
 |6|Created Chatbot Usage diagram for sequence diagram.|UML Diagram|1 hour 30 minutes|[#74](https://github.com/bounswe/bounswe2022group6/issues/74)|
-|7|Attended [Meeting 13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022), where we reviewed the sequence diagram process and listed next weeks customer meeting questions, we also distributed milestone report tasks.|Meeting / UML Diagram|2 hours|-|
-|8|Created issues: [#58](https://github.com/bounswe/bounswe2022group6/issues/58), [#74](https://github.com/bounswe/bounswe2022group6/issues/74); contributed issues: [#55](https://github.com/bounswe/bounswe2022group6/issues/55), [#65](https://github.com/bounswe/bounswe2022group6/issues/65)|Documentation|-|-|
+|7|Attended [Meeting 12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022), where we got feedback for use acse and class diagrams from customer and split sequence diagram work.|Meeting|2 hours|-|
+|8|Attended [Meeting 13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022), where we reviewed the sequence diagram process and listed next weeks customer meeting questions, we also distributed milestone report tasks.|Meeting / UML Diagram|2 hours|-|
+|9|Created issues: [#58](https://github.com/bounswe/bounswe2022group6/issues/58), [#74](https://github.com/bounswe/bounswe2022group6/issues/74); contributed issues: [#55](https://github.com/bounswe/bounswe2022group6/issues/55), [#65](https://github.com/bounswe/bounswe2022group6/issues/65)|Documentation|-|-|
+
+</details>
+
+<details>
+<summary><b>Week 7 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended [Meeting 14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022), where we finalized milestone and other deliverables.|Meeting|1 hour 50 minutes|-|
+|2|Added [Customer Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-4) for Week 4.|Documentation|30 minutes|[#78](https://github.com/bounswe/bounswe2022group6/issues/78)|
+|3|Reviewed Account edit on [Sequence Diagram](https://github.com/bounswe/bounswe2022group6/wiki/Sequence-Diagrams#editing-an-account).|UML Diagram|30 minutes|[#81](https://github.com/bounswe/bounswe2022group6/issues/81)|
+|4|Created Table of Contents for both [Milestone Report 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/Milestone%20Report%201.pdf) and [M1 Deliverables](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M1-Group-6-Deliverables.pdf)|Milestone Report|2 hours|[#87](https://github.com/bounswe/bounswe2022group6/issues/87), [#93](https://github.com/bounswe/bounswe2022group6/issues/93)
+|5|Reviewed, updated and uploaded use case, class and especially sequence diagrams|UML Diagram|4 hours|[#92](https://github.com/bounswe/bounswe2022group6/issues/92)|
+|6|Created the [M1-Group Deliverables](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M1-Group-6-Deliverables.pdf) document.|Milestone Report|3 hours|[#94](https://github.com/bounswe/bounswe2022group6/issues/94)|
+|7|Filled my work done for Milestone Report 1|Milestone Report.|1 hour 30 minutes|[#86](https://github.com/bounswe/bounswe2022group6/issues/86)|
+|8|Created issues: [#78](https://github.com/bounswe/bounswe2022group6/issues/78), [#93](https://github.com/bounswe/bounswe2022group6/issues/93), [#94](https://github.com/bounswe/bounswe2022group6/issues/94); contributed issues: [#81](https://github.com/bounswe/bounswe2022group6/issues/81), [#86](https://github.com/bounswe/bounswe2022group6/issues/86), [#87](https://github.com/bounswe/bounswe2022group6/issues/87), [#89](https://github.com/bounswe/bounswe2022group6/issues/89), [#91](https://github.com/bounswe/bounswe2022group6/issues/91), [#92](https://github.com/bounswe/bounswe2022group6/issues/92)|Documentation|-|-|
 
 </details>
 

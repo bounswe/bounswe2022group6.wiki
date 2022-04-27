@@ -19,6 +19,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #5](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-5-1)
 * ### [WEEK #6](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-6-1)
 * ### [WEEK #7](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-7-1)
+* ### [WEEK #8](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-8-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|
@@ -108,3 +109,13 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Reviewing and editing all sequence diagrams to prepare them for submission during meeting #15 | Documentation | 50 minutes|
 | Reviewing the milestone report as a whole during meeting #15 | Documentation | 20 minutes |
 |Research about RESTful APIs| Research | 45 minutes |
+
+# WEEK #8
+|Task|Type of Work|Duration|
+|---|---|---|
+| Practicing with the code snippets handed over after the lecture | Research | 35 minutes |
+| Practicing git by pushing a file to the repository, creating a pull request and reviewing another pull request | Research | 25 minutes |
+| Going through the practice application description document | Research | 20 minutes |
+| Examining the links provided in the description file to get a general idea about API development | Research | 1 hour 10 minutes |
+| Researching for APIs that we can use for developing the practice application | Research | 15 minutes |
+| Researching dockerization | Research | 15 minutes |

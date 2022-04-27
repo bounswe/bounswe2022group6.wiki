@@ -114,8 +114,9 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |Task|Type of Work|Duration|
 |---|---|---|
 | Practicing with the code snippets handed over after the lecture | Research | 35 minutes |
-| Practicing git by pushing a file to the repository, creating a pull request and reviewing another pull request | Research | 25 minutes |
+| Practicing git by pushing a file to the repository, creating a pull request, and reviewing another pull request | Research | 25 minutes |
 | Going through the practice application description document | Research | 20 minutes |
 | Examining the links provided in the description file to get a general idea about API development | Research | 1 hour 10 minutes |
 | Researching for APIs that we can use for developing the practice application | Research | 15 minutes |
 | Researching dockerization | Research | 15 minutes |
+| Uploaded questions and answers for [customer meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-5). See [#97](https://github.com/bounswe/bounswe2022group6/issues/97) | Documentation | 15 minutes |

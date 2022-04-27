@@ -111,3 +111,14 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |8|Updated my personal wiki page adding effort of Week 7.|30 minutes|Documentation|
 
 </details>
+
+<details>
+<summary>Week 8 / 19.4.22 - 25.4.22</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended the PS session about Git. |2 hours  | Meeting|
+|2|Researched about APIs. |1 hour  | Research|
+|3|Updated my personal wiki page adding effort of Week 8. | 10 minutes | Documentation |
+
+</details>

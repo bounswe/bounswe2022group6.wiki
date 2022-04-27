@@ -99,3 +99,29 @@ Q4) How should we decide on which sequences should we include in the Sequence Di
 Q5) How can we improve the Homepage?
 
 > You can add the suggested posts Requirement back and we can discuss this later on at our next meeting.
+
+## Week 5
+
+Q1) How should we represent communication with database in our sequence diagrams?
+
+> You can use general query words aswell as basic words like add, fetch, delete, and update. As long as it conveys what you intended it to convey, it's OK.
+
+Q2) Do we have to show a triggering signal or call for each sequence diagram?
+
+> I think it would be really nice but if your diagram is easily understandable without adding it, you may choose not adding it. I would advise doing it.
+
+Q3) Should we split into the front-end, back-end, and mobile teams?
+
+> Deciding and documenting your plans for the future is necessary but your decision on how you split is not final.
+
+Q4) Do we need to show get methods explicitly within the same object to use an attribute of it in a method it calls?
+
+> You don't need to, you can use the attributes as if you already have them and named them.
+
+Q5) Are we allowed to show the front-end part of the application as a "class" to make a sequence diagram more understandable and clear?
+
+> If you think that the diagram would be hard to follow without it, you can use it.
+
+Q6) Should we show the activation bar explicitly under the user which makes the call?
+
+> Yes you should. It makes it easier to follow where the call begins and where it ends.

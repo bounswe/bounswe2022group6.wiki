@@ -118,6 +118,18 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 
 </details>
 
+<details>
+<summary>Week 8</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched what APIs are and why do we need them.| 1 hour |Research|
+|2|Attended the PS session.| 2 hours  |Meeting|
+
+
+
+</details>
+
 ***
 
 

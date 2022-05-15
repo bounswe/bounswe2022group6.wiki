@@ -92,4 +92,13 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 
 </details>
 
+<details>
+<summary><b>Week 8 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1| Made some research about what API is and what they are useful for| Research| 60 min|
+|2|Examined the linsk provided in the pdf explaining the practice app project for a better understanding| Research | 40 min|
+
+</details>
 

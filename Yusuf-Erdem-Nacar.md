@@ -107,10 +107,10 @@ A few of my hobbies are origami and drawing and I love cinematography.
 |---|---|---|
 |Attending [meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)|Communication|2 hours|
 | Filling in my part for the summary of work done part in the milestone report | Documentation | 1 hour 10 minutes |
-|Attending meeting #15 to review the deliverables before submission | Documentation | 1 hour 45 minutes |
-| Reviewing and editing all sequence diagrams to prepare them for submission during meeting #15 | Documentation | 50 minutes|
-| Reviewing the milestone report as a whole during meeting #15 | Documentation | 20 minutes |
-|Research about RESTful APIs| Research | 45 minutes |
+| Gathering with the team to review the deliverables before submission | Documentation | 1 hour 45 minutes |
+| Reviewing and editing all sequence diagrams to prepare them for submission with the team | Documentation | 50 minutes |
+| Reviewing the milestone report as a whole with the team | Documentation | 20 minutes |
+| Research about RESTful APIs| Research | 45 minutes |
 
 # WEEK #8
 |Task|Type of Work|Duration|

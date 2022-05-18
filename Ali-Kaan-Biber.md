@@ -98,7 +98,45 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1| Made some research about what API is and what they are useful for| Research| 60 min|
-|2|Examined the linsk provided in the pdf explaining the practice app project for a better understanding| Research | 40 min|
+|2|Examined the links provided in the pdf explaining the practice app project for a better understanding| Research | 40 min|
+
+</details>
+
+<details>
+<summary><b>Week 9 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1| Reviewed the Flask code shared through moodle and play with it to understand how it works | Research | 40 min|
+|2| Made some research about Django and built an example app| Research | 60 min|
+
+</details>
+
+<details>
+<summary><b>Week 10 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1| Attended [Meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) | Meeting| 45 min|
+|2| Searched APIs online to use as an external API in my app | Research | 30 min|
+|3| Cloned the [Initial Files](https://github.com/bounswe/bounswe2022group6/pull/98) for practice-app to make the workspace ready | Development| 10 min|
+
+</details>
+
+<details>
+<summary><b>Week 11 </b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1| Implemented an app called Article for practice-app that supports GET and POST request as well as offers an UI. See [#103](https://github.com/bounswe/bounswe2022group6/issues/103) | Development| 330 min|
+|2| Researched some css styles for better visuals and added them to my app | Research | 45 min|
+|3| Created a pull request to merge article_app branch to main branch. [#107](https://github.com/bounswe/bounswe2022group6/pull/107) | Development| 10 min|
+|4| Made small changes according to the feedback given by Artun and Hatice | Development| 25 min|
+|5| Reviewed Aral's pull request to merge comment_app to main. [#116](https://github.com/bounswe/bounswe2022group6/pull/116)| Review | 25 min|
+|6| Reviewed Hakan's pull request to merge news_app to main. [#130](https://github.com/bounswe/bounswe2022group6/pull/130)| Review | 25 min|
+|7| Attended [Meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) | Meeting| 60 min|
+|8| Corrected my unit tests after I was told there was an error. | Development| 35 min|
+|9| Created a pull request to merge article_test_fix branch to main branch. [#129](https://github.com/bounswe/bounswe2022group6/pull/129) | Development| 10 min|
 
 </details>
 

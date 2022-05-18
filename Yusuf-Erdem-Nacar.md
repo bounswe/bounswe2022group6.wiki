@@ -22,6 +22,8 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #8](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-8-1)
 * ### [WEEK #9](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-9-1)
 * ### [WEEK #10](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-10-1)
+* ### [WEEK #11](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-11-1)
+
 
 # WEEK #1
 |Task|Type of Work|Duration|
@@ -137,5 +139,16 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Learning about GET and POST requests in more detail | Research | 45 minutes |
 | Attending [meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) | Communication | 45 minutes |
 | Deciding on and planning what my API should be/should do and what resources should it use | Research | 35 minutes |
-| Initializing the project files on the repository. See [#99](https://github.com/bounswe/bounswe2022group6/issues/99) and [#98](https://github.com/bounswe/bounswe2022group6/pull/98) | Coding | 35 minutes |
+| Initializing the project files on the repository. See [#99](https://github.com/bounswe/bounswe2022group6/issues/99) and [#98](https://github.com/bounswe/bounswe2022group6/pull/98) | Development | 35 minutes |
 
+# WEEK #11
+|Task|Type of Work|Duration|
+|---|---|---|
+| Creating a Django app called advice that supports GET and POST requests and offers medical advice according to the given user information. See [#101](https://github.com/bounswe/bounswe2022group6/issues/101), [#118](https://github.com/bounswe/bounswe2022group6/issues/118) and [#104](https://github.com/bounswe/bounswe2022group6/pull/104) | Development | 5 hours 20 minutes |
+| Learning about Django Templates | Research | 25 minutes |
+| Learning about Bootstrap 5 | Research | 45 minutes |
+| Adding a user interface to the advice app using Django Templates. See [#102](https://github.com/bounswe/bounswe2022group6/issues/102). | Development | 2 hours 15 minutes |
+| Learning about Django Models | Research | 20 minutes |
+| Adding database support to the advice app to after user statistics. See [#110](https://github.com/bounswe/bounswe2022group6/issues/110) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 1 hour 5 minutes |
+| Learning about Django Tests | Research | 25 minutes |
+| Writing unit tests for the advice app. See [#120](https://github.com/bounswe/bounswe2022group6/issues/120) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 35 minutes |

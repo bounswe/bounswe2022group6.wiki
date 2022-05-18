@@ -20,6 +20,8 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #6](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-6-1)
 * ### [WEEK #7](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-7-1)
 * ### [WEEK #8](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-8-1)
+* ### [WEEK #9](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-9-1)
+* ### [WEEK #9](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-10-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|
@@ -120,3 +122,20 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Researching for APIs that we can use for developing the practice application | Research | 15 minutes |
 | Researching dockerization | Research | 15 minutes |
 | Uploaded questions and answers for [customer meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-5). See [#97](https://github.com/bounswe/bounswe2022group6/issues/97) | Documentation | 15 minutes |
+
+# WEEK #9
+|Task|Type of Work|Duration|
+|---|---|---|
+| Searching for APIs to be used in the practice-app | Research | 50 minutes |
+| Trying and testing some candidate APIs | Research | 40 minutes |
+| Learning about Django REST Framework | Research | 1 hour 40 minutes |
+| Trying to replicate the example code snippets handed in the lecture in Django REST FRamework | Research | 30 minutes |
+
+# WEEK #10
+|Task|Type of Work|Duration|
+|---|---|---|
+| Learning about GET and POST requests in more detail | Research | 45 minutes |
+| Attending [meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) | Communication | 45 minutes |
+| Deciding on and planning what my API should be/should do and what resources should it use | Research | 35 minutes |
+| Initializing the project files on the repository. See [#99](https://github.com/bounswe/bounswe2022group6/issues/99) and [#98](https://github.com/bounswe/bounswe2022group6/pull/98) | Coding | 35 minutes |
+

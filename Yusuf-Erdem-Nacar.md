@@ -21,7 +21,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 * ### [WEEK #7](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-7-1)
 * ### [WEEK #8](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-8-1)
 * ### [WEEK #9](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-9-1)
-* ### [WEEK #9](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-10-1)
+* ### [WEEK #10](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar#week-10-1)
 
 # WEEK #1
 |Task|Type of Work|Duration|

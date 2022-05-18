@@ -122,3 +122,47 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |3|Updated my personal wiki page adding effort of Week 8. | 10 minutes | Documentation |
 
 </details>
+
+<details>
+<summary>Week 9 / 26.4.22 - 2.5.22</summary>
+
+**Spring Break: 30.4-8.5**
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended the PS session. |2 hours  | Meeting|
+|2|Researched about Django and html. |1 hour  | Research|
+|3|Updated my personal wiki page adding effort of Week 9. | 5 minutes | Documentation |
+
+</details>
+
+<details>
+<summary>Week 10 / 3.5.22 - 9.5.22</summary>
+
+**Spring Break: 30.4-8.5**
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended the [meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) to review the progress of practice-app related reseacrh. | 45 minutes| Meeting|
+|2|Decided to write an user data related endpoint. |30 minutes| Practice-App |
+|3|Reviewed the [Generated Initial Files for the Practice Application](https://github.com/bounswe/bounswe2022group6/pull/98) pull request as a base of the project.| 30 minutes| Practice-App|
+|4|Updated my personal wiki page adding effort of Week 10. | 5 minutes | Documentation |
+
+</details>
+
+<details>
+<summary>Week 11 / 10.5.22 - 16.5.22</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Implemented user-app api which has functionailites as listing all users, viewing a user's detail and creating a new user. [#109](https://github.com/bounswe/bounswe2022group6/issues/109)| 5 hours | Implementation & Practice App |
+|2|Created a pull request to merge user_app to master branch. [#108](https://github.com/bounswe/bounswe2022group6/pull/108)| 30 minutes|Pull Request & Practice App|
+|3|After feedback I received from Berfin and Hakan, made some minor updates.| 1 hour | Implementation & Practice App |
+|4|Reviewed Ali Kaan's pull request to merge article_app to master. [#107](https://github.com/bounswe/bounswe2022group6/pull/107)| 30 minutes| Practice App|
+|5|Reviewed Berfin's pull request to merge post_app to master. [#112](https://github.com/bounswe/bounswe2022group6/pull/112)| 30 minutes| Practice App|
+|6|Attended the [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) to review the progress of practice-app.|1 hour| Meeting|
+|7|Reviewed Aral's pull request to merge comment to master. [#116](https://github.com/bounswe/bounswe2022group6/pull/116)| 30 minutes| Practice App|
+|8|Implemented the new functionality of user-app that returns the daily horoscope of user in user-detail part. [#115](https://github.com/bounswe/bounswe2022group6/issues/115)|2 hours|  Implementation & Practice App|
+|9|Updated my personal wiki page adding effort of Week 11. | 30 minutes | Documentation |
+
+</details>

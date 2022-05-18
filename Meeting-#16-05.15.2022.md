@@ -30,7 +30,7 @@
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
 |1|Implementation of COVID application.|[İrem](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)|05.18.2022 23.59|
-|2|Implementation of cryptocurrency application.|[Yasir](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikba%C5%9F)|05.18.2022 23.59|
+|2|Implementation of Hospital List application.|[Yasir](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikba%C5%9F)|05.18.2022 23.59|
 |3|Implementation of sentiment analysis application.|[Berk](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)|05.18.2022 23.59|
 |4|Implementation of medicine side effect application.|[Bedirhan](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu)|05.18.2022 23.59|
 |5|Implementation of comment application.|[Aral](https://github.com/bounswe/bounswe2022group6/wiki/Aral-D%C3%B6rto%C4%9Ful)|05.18.2022 23.59|

@@ -144,7 +144,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 # WEEK #11
 |Task|Type of Work|Duration|
 |---|---|---|
-| Creating a Django app called advice that supports GET and POST requests and offers medical advice according to the given user information. See [#101](https://github.com/bounswe/bounswe2022group6/issues/101), [#118](https://github.com/bounswe/bounswe2022group6/issues/118) and [#104](https://github.com/bounswe/bounswe2022group6/pull/104) | Development | 5 hours 20 minutes |
+| Creating a Django app called advice that supports GET and POST requests and offers medical advice according to the given user information. See [#118](https://github.com/bounswe/bounswe2022group6/issues/118), [#101](https://github.com/bounswe/bounswe2022group6/issues/101), and [#104](https://github.com/bounswe/bounswe2022group6/pull/104) | Development | 5 hours 20 minutes |
 | Learning about Django Templates | Research | 25 minutes |
 | Learning about Bootstrap 5 | Research | 45 minutes |
 | Adding a user interface to the advice app using Django Templates. See [#102](https://github.com/bounswe/bounswe2022group6/issues/102). | Development | 2 hours 15 minutes |
@@ -152,3 +152,6 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Adding database support to the advice app to after user statistics. See [#110](https://github.com/bounswe/bounswe2022group6/issues/110) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 1 hour 5 minutes |
 | Learning about Django Tests | Research | 25 minutes |
 | Writing unit tests for the advice app. See [#120](https://github.com/bounswe/bounswe2022group6/issues/120) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 35 minutes |
+| Reviewing Berfin's pull request. See [#127](https://github.com/bounswe/bounswe2022group6/pull/127) | Development | 35 minutes |
+| Reviewing Hatice's pull request. See [#125](https://github.com/bounswe/bounswe2022group6/pull/125) | Development | 40 minutes |
+| Researched about status codes | Research | 10 minutes |

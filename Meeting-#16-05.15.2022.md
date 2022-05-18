@@ -25,7 +25,7 @@
 ## Discussion
 - We went over the finished applications and made sure everybody was working on a unique one.
 - We discussed the necessities in the Milestone 2 report both for individual and group assignments.
-- The deadline for application generation is 05.18.2022 (05.19.2022 if busy) and we will have another session to dockerize and deploy the application. Also we will splitthe Milestone 2 Report work.
+- The deadline for application generation is 05.18.2022 (05.19.2022 if busy) and we will have another session to dockerize and deploy the application. Also we will split the Milestone 2 Report work.
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

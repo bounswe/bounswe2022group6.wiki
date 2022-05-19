@@ -40,6 +40,7 @@
 - [Meeting #14 - 04.14.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)
 - [Meeting #15 - 05.06.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022)
 - [Meeting #16 - 05.15.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)
+- [Meeting #17 - 05.18.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022)
 
 # 🔬 Research
 - [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)

@@ -152,6 +152,14 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Adding database support to the advice app to after user statistics. See [#110](https://github.com/bounswe/bounswe2022group6/issues/110) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 1 hour 5 minutes |
 | Learning about Django Tests | Research | 25 minutes |
 | Writing unit tests for the advice app. See [#120](https://github.com/bounswe/bounswe2022group6/issues/120) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 35 minutes |
-| Reviewing Berfin's pull request. See [#127](https://github.com/bounswe/bounswe2022group6/pull/127) | Development | 35 minutes |
-| Reviewing Hatice's pull request. See [#125](https://github.com/bounswe/bounswe2022group6/pull/125) | Development | 40 minutes |
+| Reviewing Berfin's pull request. Found a bug and reported it. See [#127](https://github.com/bounswe/bounswe2022group6/pull/127) | Development | 35 minutes |
+| Reviewing Hatice's pull request. Suggested changing the status code for some cases. See [#125](https://github.com/bounswe/bounswe2022group6/pull/125) | Development | 40 minutes |
 | Researched about status codes | Research | 10 minutes |
+| Reviewed and tested Ali's bugfix for the article app tests. See [#129](https://github.com/bounswe/bounswe2022group6/pull/129) | Development | 15 minutes |
+| Attended meeting #17 for dockerizing and deploying the application on an AWS EC2 instance and distributing the work for the milestone 2 group report | Communication | 4 hours |
+| Reviewed and tested Artun's back button addition to the location manager app. See [#137](https://github.com/bounswe/bounswe2022group6/pull/137) | Development |10 minutes|
+| Reviewed and tested Hatice's status code update suggested in [#125](https://github.com/bounswe/bounswe2022group6/pull/125). See [#139](https://github.com/bounswe/bounswe2022group6/pull/139) | Development |10 minutes|
+| Revived the Dockerfile and init-docker.sh additions. See [140](https://github.com/bounswe/bounswe2022group6/pull/140)| Development | 20 minutes |
+| Wrote the execute summary part for the milestone 2 report. | Documentation | 2 hours 5 minutes |
+| Added UML diagrams for the advice app to the shared Lucidchart project | Documentation | 45 minutes |
+| Reviewed and tested Hakan's test and back button additions. See [#147](https://github.com/bounswe/bounswe2022group6/pull/147) | Development | 10 minutes |

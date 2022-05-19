@@ -168,6 +168,6 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |1| Attended [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) | Communication | 60 minutes |
 |2| Wrote Dockerfile for Practice App [here](https://github.com/bounswe/bounswe2022group6/pull/140) | Development| 120 minutes
 |3| Wrote Home page for Practice App [here](https://github.com/bounswe/bounswe2022group6/commit/3f019dcff60e6db89e2dc9fa41a5880546204a11) | Development| 60 minutes
-|4| Deployed Practice App on | Research | 80 minutes |
+|4| Deployed Practice App on Amazon AWS | Development | 90 minutes |
 
 </details>

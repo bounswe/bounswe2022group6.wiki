@@ -17,7 +17,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 
 # Time Tracking
 <details>
-<summary>Week 1: 01.03.2022 - 08.03.2022</summary>
+<summary><strong>Week 1: 01.03.2022 - 08.03.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -27,7 +27,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 2: 09.03.2022 - 15.03.2022</summary>
+<summary><strong>Week 2: 09.03.2022 - 15.03.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -38,7 +38,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 3: 16.03.2022 - 22.03.2022</summary>
+<summary><strong>Week 3: 16.03.2022 - 22.03.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -48,7 +48,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 4: 23.03.2022 - 28.03.2022</summary>
+<summary><strong>Week 4: 23.03.2022 - 28.03.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -57,7 +57,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 5: 29.03.2022 - 04.04.2022</summary>
+<summary><strong>Week 5: 29.03.2022 - 04.04.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -75,7 +75,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 6: 05.03.2022 - 11.04.2022</summary>
+<summary><strong>Week 6: 05.04.2022 - 11.04.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -92,7 +92,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 7: 12.03.2022 - 18.04.2022</summary>
+<summary><strong>Week 7: 12.04.2022 - 18.04.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
@@ -104,9 +104,60 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 </details>
 
 <details>
-<summary>Week 8: 19.03.2022 - 25.04.2022</summary>
+<summary><strong>Week 8: 19.04.2022 - 25.04.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
+|1| Attended the weekly customer meeting | 2 hours  | Meeting |
+
+</details>
+
+<details>
+<summary><strong>Week 9: 26.04.2022 - 02.05.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Went through the practice application description document|30 minutes|Research|
+|2| Did research about APIs | 1 hour | Research |
+|3| Did research about git | 1 hour | Research |
+
+</details>
+
+<details>
+<summary><strong>Week 10: 03.05.2022 - 09.05.2022 - Spring break!</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Attended [Meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) | 45 minutes  | Meeting |
+|2| Did research about Django REST framework | 2 hours  | Research |
+</details>
+
+<details>
+<summary><strong>Week 11: 10.05.2022 - 16.05.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Attended the weekly customer meeting | 2 hours  | Meeting |
+|2| Attended [Meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) | 1 hour  | Meeting |
+|3| Started implementing Comment API for the practice application [#117](https://github.com/bounswe/bounswe2022group6/issues/117) | 4 hours  | Development |
+|4| Did research about Django REST framework & GET/POST methods | 2 hours  | Research |
+</details>
+
+<details>
+<summary><strong>Week 12: 17.05.2022 - 23.05.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Attended the weekly customer meeting | 2 hours  | Meeting |
+|2| Attended Meeting #17 | 4 hours  | Meeting |
+|3| Did research about dockerization and deployment | 2 hours  | Research |
+|4| Implemented Comment API for the practice application and opened pull requests [#116](https://github.com/bounswe/bounswe2022group6/pull/116) and [#133](https://github.com/bounswe/bounswe2022group6/pull/133) | 8 hours  | Development |
+|5| Reviewed pull requests [#121](https://github.com/bounswe/bounswe2022group6/pull/121) and [#129](https://github.com/bounswe/bounswe2022group6/pull/129) | 2 hours  | Development |
+|6| Dockerized the completed practice app with the team | 1 hour  | Development |
+|7| Created an Amazon AWS EC2 instance and deployed the application to the server with the team using the docker image | 1 hour  | Development |
+|8| Created use case, class, and sequence diagrams for Comment API [#141](https://github.com/bounswe/bounswe2022group6/issues/141) | 1 hour | Documentation |
+|9| Documented  the functionalities and requirements of Comment API to the Milestone 2 Report [#144](https://github.com/bounswe/bounswe2022group6/issues/144) | 1 hour  | Documentation |
+|10| Documented the individual work carried out by me in the Milestone 2 Group Report [#145](https://github.com/bounswe/bounswe2022group6/issues/145) | 3 hours  | Documentation |
+|11| Prepared Individual Milestone 2 Report | 3 hours  | Documentation |
 
 </details>

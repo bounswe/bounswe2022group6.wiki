@@ -144,7 +144,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 # WEEK #11
 |Task|Type of Work|Duration|
 |---|---|---|
-| Creating a Django app called advice that supports GET and POST requests and offers medical advice according to the given user information. See [#118](https://github.com/bounswe/bounswe2022group6/issues/118), [#101](https://github.com/bounswe/bounswe2022group6/issues/101), and [#104](https://github.com/bounswe/bounswe2022group6/pull/104) | Development | 5 hours 20 minutes |
+| Creating a Django app called advice that supports GET and POST requests and offers medical advice according to the given user information. See [#101](https://github.com/bounswe/bounswe2022group6/issues/101), [#104](https://github.com/bounswe/bounswe2022group6/pull/104), and [#118](https://github.com/bounswe/bounswe2022group6/issues/118) | Development | 5 hours 20 minutes |
 | Learning about Django Templates | Research | 25 minutes |
 | Learning about Bootstrap 5 | Research | 45 minutes |
 | Adding a user interface to the advice app using Django Templates. See [#102](https://github.com/bounswe/bounswe2022group6/issues/102). | Development | 2 hours 15 minutes |

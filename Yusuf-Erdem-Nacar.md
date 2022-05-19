@@ -164,3 +164,4 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Wrote the execute summary part for the milestone 2 report. | Documentation | 2 hours 5 minutes |
 | Added UML diagrams for the advice app to the shared Lucidchart project. See [#141](https://github.com/bounswe/bounswe2022group6/issues/141) | Documentation | 45 minutes |
 | Reviewed and tested Hakan's test and back button additions. See [#147](https://github.com/bounswe/bounswe2022group6/pull/147) | Development | 10 minutes |
+| Added a detailed list of my work to the Milestone 2 Group Report under the Summary of Work Done by Each Member title | Documentation | 1 hour 40 minutes|

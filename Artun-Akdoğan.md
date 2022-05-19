@@ -111,5 +111,63 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |1|Reviewed and fixed minor errors on the Chatbot Research page [(#17)](https://github.com/bounswe/bounswe2022group6/issues/17) |Documentation |20 minutes |
 |2|Reviewed sequence diagram for Message [(#88)](https://github.com/bounswe/bounswe2022group6/issues/88) |Documentation |20 minutes |
 |3|Filled my work on RAM |Documentation |40 minutes |
+|4|Researched about Restful APIs |Research |40 minutes |
+
+</details>
+
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1|Attended [meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)|Communication|2 hours| |20 minutes |
+|2|Practiced with the code snippets handed over after the lecture | Research | 35 minutes |
+|3|Practiced git by pushing a file to the repository, creating a pull request, and reviewing another pull request | Research | 20 minutes |
+|4|Read the practice application description document | Research | 25 minutes |
+
+
+</details>
+
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1|Refreshed my docker knowledge | Research | 25 minutes |
+|2| Researched for APIs that I can use for developing the practice application | Research | 40 minutes |
+|3|Learned about Django REST Framework | Research | 80 minutes |
+|4| Attended [meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) | Communication | 45 minutes |
+|5| Uploaded [meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) notes. See [#100](https://github.com/bounswe/bounswe2022group6/issues/100)| Documentation | 30 minutes |
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Developed [Location Manager App](https://github.com/bounswe/bounswe2022group6/issues/105) | Development| 1080 minutes
+|2| Wrote [tests](https://github.com/bounswe/bounswe2022group6/issues/105) for Location Manager App | Development | 60 minutes |
+|3|Learned about Django REST Framework | Research | 80 minutes |
+|4| Reviewed [Ali Kaan Biber](https://github.com/Aliqaan)'s code [here](https://github.com/bounswe/bounswe2022group6/pull/107) | Development | 40 minutes |
+|5| Reviewed [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)'s code [here](https://github.com/bounswe/bounswe2022group6/pull/104)  | Development | 30 minutes |
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) | Communication | 60 minutes |
+|2| Wrote Dockerfile for Practice App [here](https://github.com/bounswe/bounswe2022group6/pull/140) | Development| 120 minutes
+|3| Wrote Home page for Practice App [here](https://github.com/bounswe/bounswe2022group6/commit/3f019dcff60e6db89e2dc9fa41a5880546204a11) | Development| 60 minutes
+|4| Deployed Practice App on | Research | 80 minutes |
 
 </details>

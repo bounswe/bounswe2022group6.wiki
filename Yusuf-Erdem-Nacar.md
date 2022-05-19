@@ -160,7 +160,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Attended [meeting #17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022) for dockerizing and deploying the application on an AWS EC2 instance and distributing the work for the milestone 2 group report | Communication | 4 hours |
 | Reviewed and tested Artun's back button addition to the location manager app. See [#137](https://github.com/bounswe/bounswe2022group6/pull/137) | Development |10 minutes|
 | Reviewed and tested Hatice's status code update suggested in [#125](https://github.com/bounswe/bounswe2022group6/pull/125). See [#139](https://github.com/bounswe/bounswe2022group6/pull/139) | Development |10 minutes|
-| Revived the Dockerfile and init-docker.sh additions. See [140](https://github.com/bounswe/bounswe2022group6/pull/140)| Development | 20 minutes |
+| Revived the Dockerfile and init-docker.sh additions. See [#140](https://github.com/bounswe/bounswe2022group6/pull/140)| Development | 20 minutes |
 | Wrote the execute summary part for the milestone 2 report. | Documentation | 2 hours 5 minutes |
-| Added UML diagrams for the advice app to the shared Lucidchart project | Documentation | 45 minutes |
+| Added UML diagrams for the advice app to the shared Lucidchart project. See [#141](https://github.com/bounswe/bounswe2022group6/issues/141) | Documentation | 45 minutes |
 | Reviewed and tested Hakan's test and back button additions. See [#147](https://github.com/bounswe/bounswe2022group6/pull/147) | Development | 10 minutes |

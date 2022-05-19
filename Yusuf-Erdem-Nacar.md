@@ -157,7 +157,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Reviewing Hatice's pull request. Suggested changing the status code for some cases. See [#125](https://github.com/bounswe/bounswe2022group6/pull/125) | Development | 40 minutes |
 | Researched about status codes | Research | 10 minutes |
 | Reviewed and tested Ali's bugfix for the article app tests. See [#129](https://github.com/bounswe/bounswe2022group6/pull/129) | Development | 15 minutes |
-| Attended meeting #17 for dockerizing and deploying the application on an AWS EC2 instance and distributing the work for the milestone 2 group report | Communication | 4 hours |
+| Attended [meeting #17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022) for dockerizing and deploying the application on an AWS EC2 instance and distributing the work for the milestone 2 group report | Communication | 4 hours |
 | Reviewed and tested Artun's back button addition to the location manager app. See [#137](https://github.com/bounswe/bounswe2022group6/pull/137) | Development |10 minutes|
 | Reviewed and tested Hatice's status code update suggested in [#125](https://github.com/bounswe/bounswe2022group6/pull/125). See [#139](https://github.com/bounswe/bounswe2022group6/pull/139) | Development |10 minutes|
 | Revived the Dockerfile and init-docker.sh additions. See [140](https://github.com/bounswe/bounswe2022group6/pull/140)| Development | 20 minutes |

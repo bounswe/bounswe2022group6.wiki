@@ -122,11 +122,79 @@ You can reach me via any of the following channels:
 |1|Attended [Meeting 14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022), where we finalized milestone and other deliverables.|Meeting|1 hour 50 minutes|-|
 |2|Added [Customer Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback#week-4) for Week 4.|Documentation|30 minutes|[#78](https://github.com/bounswe/bounswe2022group6/issues/78)|
 |3|Reviewed Account edit on [Sequence Diagram](https://github.com/bounswe/bounswe2022group6/wiki/Sequence-Diagrams#editing-an-account).|UML Diagram|30 minutes|[#81](https://github.com/bounswe/bounswe2022group6/issues/81)|
-|4|Created Table of Contents for both [Milestone Report 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/Milestone%20Report%201.pdf) and [M1 Deliverables](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M1-Group-6-Deliverables.pdf)|Milestone Report|2 hours|[#87](https://github.com/bounswe/bounswe2022group6/issues/87), [#93](https://github.com/bounswe/bounswe2022group6/issues/93)
-|5|Reviewed, updated and uploaded use case, class and especially sequence diagrams|UML Diagram|4 hours|[#92](https://github.com/bounswe/bounswe2022group6/issues/92)|
+|4|Created Table of Contents for both [Milestone Report 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/Milestone%20Report%201.pdf) and [M1 Deliverables](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M1-Group-6-Deliverables.pdf).|Milestone Report|2 hours|[#87](https://github.com/bounswe/bounswe2022group6/issues/87), [#93](https://github.com/bounswe/bounswe2022group6/issues/93)
+|5|Reviewed, updated and uploaded use case, class and especially sequence diagrams.|UML Diagram|4 hours|[#92](https://github.com/bounswe/bounswe2022group6/issues/92)|
 |6|Created the [M1-Group Deliverables](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M1-Group-6-Deliverables.pdf) document.|Milestone Report|3 hours|[#94](https://github.com/bounswe/bounswe2022group6/issues/94)|
-|7|Filled my work done for Milestone Report 1|Milestone Report.|1 hour 30 minutes|[#86](https://github.com/bounswe/bounswe2022group6/issues/86)|
+|7|Filled my work done for Milestone Report 1.|Milestone Report.|1 hour 30 minutes|[#86](https://github.com/bounswe/bounswe2022group6/issues/86)|
 |8|Created issues: [#78](https://github.com/bounswe/bounswe2022group6/issues/78), [#93](https://github.com/bounswe/bounswe2022group6/issues/93), [#94](https://github.com/bounswe/bounswe2022group6/issues/94); contributed issues: [#81](https://github.com/bounswe/bounswe2022group6/issues/81), [#86](https://github.com/bounswe/bounswe2022group6/issues/86), [#87](https://github.com/bounswe/bounswe2022group6/issues/87), [#89](https://github.com/bounswe/bounswe2022group6/issues/89), [#91](https://github.com/bounswe/bounswe2022group6/issues/91), [#92](https://github.com/bounswe/bounswe2022group6/issues/92)|Documentation|-|-|
+
+</details>
+
+<details>
+<summary><b>Week 8 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Researched about dockerization.|Research|30 minutes|-|
+|2|Reviewed first [test pull request](https://github.com/bounswe/bounswe2022group6/pull/96).|Review|5 minutes|-|
+|3|Studied course material.|Research|2 hours|-|
+
+</details>
+
+<details>
+<summary><b>Week 9 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Learned Django framework.|Research|3 hours|-|
+|2|Studied and refreshed my knowledge about API generation and external API usage.|Research|2 hours|-|
+|3|Researched existing external APIs which I can add to my project.|Research|1 hour|-|
+|4|Revised Postman for API tests.|Demo Application|1 hour|-|
+
+</details>
+
+<details>
+<summary><b>Week 10 </b></summary>
+
+It was spring break so I did not do much during this week.
+
+</details>
+
+<details>
+<summary><b>Week 11 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended [Meeting 16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022) and took notes, where we worked on demo application and decided sub-projects.|Meeting|1 hour|[#132](https://github.com/bounswe/bounswe2022group6/issues/132)|
+|2|Reviewed [Meeting 15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022).|Review|5 minutes|-|
+|3|Implemented my sub-project which is [News Application](https://github.com/bounswe/bounswe2022group6/tree/master/practice_app/apps/news).|Demo Applicaton|10 hours|[#131](https://github.com/bounswe/bounswe2022group6/issues/131)|
+|4|Reviewed [Advice Application](https://github.com/bounswe/bounswe2022group6/pull/104) and helped Yusuf with some minor bug.|Review|1 hour|[#101](https://github.com/bounswe/bounswe2022group6/issues/101)|
+|5|Reviewed [User Application](https://github.com/bounswe/bounswe2022group6/pull/108) and gave minor enhancement advice.|Review|30 minutes|[#109](https://github.com/bounswe/bounswe2022group6/issues/109)
+|6|Reviewed [Post Application](https://github.com/bounswe/bounswe2022group6/pull/112) and gave some advice.|Review|30 minutes|[#111](https://github.com/bounswe/bounswe2022group6/issues/111)|
+|7|Opened [News App](https://github.com/bounswe/bounswe2022group6/pull/130) pull request.|Demo Application|5 minutes|-|
+|8|Used Postman to test the functionalitines and properness of my end-point.|Demo Application|30 minutes|-|
+|9|Created issues: [#131](https://github.com/bounswe/bounswe2022group6/issues/131), [#132](https://github.com/bounswe/bounswe2022group6/issues/132); contributed issues: [#101](https://github.com/bounswe/bounswe2022group6/issues/101), [#109](https://github.com/bounswe/bounswe2022group6/issues/109), [#111](https://github.com/bounswe/bounswe2022group6/issues/111)|Documentation|-|-|
+
+</details>
+
+<details>
+<summary><b>Week 12 </b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended Meeting 17 where we tested each sub-project and dockerized & deployed the demo application.|Meeting|5 hours|[#149](https://github.com/bounswe/bounswe2022group6/issues/149)|
+|2|Opened [News App Test](https://github.com/bounswe/bounswe2022group6/pull/147) pull request.|Demo Application|5 minutes|-|
+|3|Opened [Dockerization](https://github.com/bounswe/bounswe2022group6/pull/140) pull request during Meeting 17.|Demo Application|20 minutes|-|
+|4|Went over issues and pull requests page to correct Status label of each.|Enhancement|1 hour|-|
+|5|Reviewed [Side Effect Button](https://github.com/bounswe/bounswe2022group6/pull/146) pull request.|Review|5 minutes|-|
+|6|Filled Evaluation of Tools section of the Milestone Report 2.|Milestone Report|1 hour 30 minutes|[#143](https://github.com/bounswe/bounswe2022group6/issues/143)|
+|7|Generated the 3 UML diagrams for the News Application.|Milestone Report|1 hour|[#141](https://github.com/bounswe/bounswe2022group6/issues/141)|
+|8|Filled requirements of the News Application.|Milestone Report|10 minutes|-|
+|9|Filled functionalities of News Application in the Executive Summary part of Milestone Report 2.|Milestone Report|15 minutes|[#144](https://github.com/bounswe/bounswe2022group6/issues/144)|
+|10|Reviewed Executive Summart of Milestone Report 2.|Review|30 minutes|[#144](https://github.com/bounswe/bounswe2022group6/issues/144)|
+|11|Filled Summary of the Work I did to Milestone Report 2.|Milestone Report|45 minutes|[#145](https://github.com/bounswe/bounswe2022group6/issues/145)|
+|12|Updating my wiki page for the missing weeks.|Documentation|1 hour 45 minutes|-|
+|13|Created issue: [#143](https://github.com/bounswe/bounswe2022group6/issues/143); contributed issues: [#141](https://github.com/bounswe/bounswe2022group6/issues/141), [#144](https://github.com/bounswe/bounswe2022group6/issues/144), [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation|-|-|
 
 </details>
 

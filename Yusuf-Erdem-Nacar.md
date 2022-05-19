@@ -150,6 +150,7 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Adding a user interface to the advice app using Django Templates. See [#102](https://github.com/bounswe/bounswe2022group6/issues/102). | Development | 2 hours 15 minutes |
 | Learning about Django Models | Research | 20 minutes |
 | Adding database support to the advice app to after user statistics. See [#110](https://github.com/bounswe/bounswe2022group6/issues/110) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 1 hour 5 minutes |
+| Attending [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)| Communication | 1 hour |
 | Learning about Django Tests | Research | 25 minutes |
 | Writing unit tests for the advice app. See [#120](https://github.com/bounswe/bounswe2022group6/issues/120) and [#128](https://github.com/bounswe/bounswe2022group6/pull/128) | Development | 35 minutes |
 | Reviewing Berfin's pull request. Found a bug and reported it. See [#127](https://github.com/bounswe/bounswe2022group6/pull/127) | Development | 35 minutes |

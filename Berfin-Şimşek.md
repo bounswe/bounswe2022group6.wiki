@@ -130,6 +130,49 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 
 </details>
 
+<details>
+<summary>Week 9</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched Django Rest framework.| 2 hours |Research|
+|2|Researched HTML and CSS for better practice app UI.| 2 hours |Research|
+|3|Attended the PS session.| 2 hours  |Meeting|
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched pull requests, merging and branches.| 2 hours |Research|
+|2|Researched external API's and how to use them.| 1 hour |Research|
+|3|Decided to write an post data related endpoint as practice app.| 30 minutes  |Practice-app|
+|4|Researched about GET and POST requests.| 1 hour| Research|
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Implemented a post-app API which has functionailites as viewing a post's detail and creating a new post.[#111](https://github.com/bounswe/bounswe2022group6/issues/111)| 6 hours |Practice-app|
+|2|Learned how to use VScode for cloning and running the repository.| 1 hour |Research|
+|3|Created a pull request to merge user_app to master branch. [#112](https://github.com/bounswe/bounswe2022group6/pull/112)| 30 minutes  |Practice-app|
+|4|Reviewed Hatice's pull request for user app. [#108](https://github.com/bounswe/bounswe2022group6/pull/108)|30 minutes|Practice-app|
+|5|Learned how to create better looking tables in HTML.|30 minutes|Practice-app|
+|6|Reviewed Yusuf's pull request for advice app. [#128](https://github.com/bounswe/bounswe2022group6/pull/128)|30 minutes|Practice-app|
+|7|Researched unit tests for my app.|1 hour|Practice-app|
+|8|Implemented unit tests for post-app API. [#123](https://github.com/bounswe/bounswe2022group6/issues/123)|2 hours|Practice-app|
+|9|Added a new functionality with external API to view weather forecast in Istanbul on homepage. [#114]
+(https://github.com/bounswe/bounswe2022group6/issues/114)|1 hour|Practice-App|
+|10|Attended the [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022).|1 hour| Meeting|
+
+</details>
+
+
 ***
 
 

@@ -153,8 +153,9 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1| Developed [Location Manager App](https://github.com/bounswe/bounswe2022group6/issues/105) | Development| 1080 minutes
 |2| Wrote [tests](https://github.com/bounswe/bounswe2022group6/issues/105) for Location Manager App | Development | 60 minutes |
-|4| Reviewed [Ali Kaan Biber](https://github.com/Aliqaan)'s code [here](https://github.com/bounswe/bounswe2022group6/pull/107) | Development | 40 minutes |
-|5| Reviewed [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)'s code [here](https://github.com/bounswe/bounswe2022group6/pull/104)  | Development | 30 minutes |
+|4| Article App pull request [#107](https://github.com/bounswe/bounswe2022group6/pull/107) | Development | 40 minutes |
+|5| Reviewed Advice App pull request [#104](https://github.com/bounswe/bounswe2022group6/pull/104)  | Development | 30 minutes |
+|6| Attended [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) | Communication | 60 minutes |
 
 </details>
 
@@ -164,12 +165,14 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1| Attended [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022) | Communication | 60 minutes |
-|2| Wrote Dockerfile for Practice App [here](https://github.com/bounswe/bounswe2022group6/pull/140) | Development| 120 minutes
-|3| Wrote Home page for Practice App [here](https://github.com/bounswe/bounswe2022group6/commit/3f019dcff60e6db89e2dc9fa41a5880546204a11) | Development| 60 minutes
-|4| Deployed Practice App on Amazon AWS | Development | 90 minutes |
-|5| Generated Use Case Diagram for the Location Manager App [#141](https://github.com/bounswe/bounswe2022group6/issues/141)|Documentation| 30 minutes|
-|6| Generated Class Diagram for the Location Manager App [#141](https://github.com/bounswe/bounswe2022group6/issues/141)|Documentation| 20 minutes|
-|7| Generated Sequence Diagram for the Location Manager App [#141](https://github.com/bounswe/bounswe2022group6/issues/141)|Documentation| 40 minutes|
+|1| Wrote Dockerfile for Practice App [here](https://github.com/bounswe/bounswe2022group6/pull/140) | Development| 120 minutes
+|2| Wrote Home page for Practice App [here](https://github.com/bounswe/bounswe2022group6/commit/3f019dcff60e6db89e2dc9fa41a5880546204a11) | Development| 60 minutes
+|3| Deployed Practice App on Amazon AWS | Development | 90 minutes |
+|4| Generated Use Case Diagram for the Location Manager App [#141](https://github.com/bounswe/bounswe2022group6/issues/141)|Documentation| 30 minutes|
+|5| Generated Class Diagram for the Location Manager App [#141](https://github.com/bounswe/bounswe2022group6/issues/141)|Documentation| 20 minutes|
+|6| Generated Sequence Diagram for the Location Manager App [#141](https://github.com/bounswe/bounswe2022group6/issues/141)|Documentation| 40 minutes|
+|7| Wrote Running Practice App section of Milestone 2 Group Report | Documentation | 10 minutes|
+|8| Documented the functionalities and requirements of the Location Manager API to the Milestone 2 Report [#144](https://github.com/bounswe/bounswe2022group6/issues/144) | Documentation | 15 minutes|
+|9| Documented the individual work carried out by me in the Milestone 2 Group Report [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation| 25 minutes|
 
 </details>

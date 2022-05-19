@@ -166,8 +166,7 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 |6|Reviewed Yusuf's pull request for advice app. [#128](https://github.com/bounswe/bounswe2022group6/pull/128)|30 minutes|Practice-app|
 |7|Researched unit tests for my app.|1 hour|Practice-app|
 |8|Implemented unit tests for post-app API. [#123](https://github.com/bounswe/bounswe2022group6/issues/123)|2 hours|Practice-app|
-|9|Added a new functionality with external API to view weather forecast in Istanbul on homepage. [#114]
-(https://github.com/bounswe/bounswe2022group6/issues/114)|1 hour|Practice-App|
+|9|Added a new functionality with external API to view weather forecast in Istanbul on homepage. [#114](https://github.com/bounswe/bounswe2022group6/issues/114)|1 hour|Practice-App|
 |10|Attended the [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022).|1 hour| Meeting|
 
 </details>

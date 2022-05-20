@@ -197,7 +197,8 @@ It was spring break so I did not do much during this week.
 |13|Reviewed, exported and uploaded all of the UML Diagrams|Milestone Report.|1 hour|[#153](https://github.com/bounswe/bounswe2022group6/issues/153)|
 |14|Created Individual and Group Milestone Report 2.|Milestone Report|6 hours|-|
 |15|Learned about tags and created the [Practice App](https://github.com/bounswe/bounswe2022group6/releases/tag/Group-6-Practice-App-Deliverable) tag.|Demo Application|15 minutes|[#156](https://github.com/bounswe/bounswe2022group6/issues/156)|
-|16|Created issue: [#143](https://github.com/bounswe/bounswe2022group6/issues/143), [#153](https://github.com/bounswe/bounswe2022group6/issues/153), [#156](https://github.com/bounswe/bounswe2022group6/issues/156); contributed issues: [#141](https://github.com/bounswe/bounswe2022group6/issues/141), [#144](https://github.com/bounswe/bounswe2022group6/issues/144), [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation|-|-|
+|16|Added the [M2 Group 6 Deliverables](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M2-Group-6-Deliverables.pdf) document.|Documentation|5 minutes|[#157](https://github.com/bounswe/bounswe2022group6/issues/157)|
+|17|Created issue: [#143](https://github.com/bounswe/bounswe2022group6/issues/143), [#153](https://github.com/bounswe/bounswe2022group6/issues/153), [#156](https://github.com/bounswe/bounswe2022group6/issues/156), [#157](https://github.com/bounswe/bounswe2022group6/issues/157); contributed issues: [#141](https://github.com/bounswe/bounswe2022group6/issues/141), [#144](https://github.com/bounswe/bounswe2022group6/issues/144), [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation|-|-|
 
 </details>
 

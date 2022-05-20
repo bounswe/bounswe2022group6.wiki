@@ -94,3 +94,61 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 
 
 </details>
+
+
+
+<details>
+<summary>Week 7</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Conducted Research About API's and their usecases.| 1.5 hour |Research|
+|2|Attended the PS session.| 2 hours  |Meeting|
+
+
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|API research conducted.| 1 hour |Research|
+|2|Attended the PS session.| 2 hours  |Meeting|
+
+
+
+</details>
+
+<details>
+<summary>Week 9</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Watched videos about  pull requests, git commands and branches.| 2 hours |Research|
+|2|Decided to write an Hospital List related API.| 1 hour |Milestone-2|
+|3|Researched about GET,POST and DELETE requests.| 1.5 hour| Research|
+|4|Researched external API's and how to use them.| 1 hour |Research|
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Implemented a Hospital API that has functionalities of viewing hospitals according to location and creating.[#111](https://github.com/bounswe/bounswe2022group6/issues/111)| 6 hours |Milestone2|
+|2|Learned how to use git commands properly by using terminal.| 1 hour |Research|
+|3|Created a pull request to merge hospitals_app to master branch. [#142](https://github.com/bounswe/bounswe2022group6/pull/142)| 1 hour |Milestone2|
+|4|Reviewed Bedirhan's pull request for Drugs and Side Effects app. [#121](https://github.com/bounswe/bounswe2022group6/pull/121)|30 minutes|Milestone 2|
+|5|Reviewed Django restful api creation.|2 hours |Mile Stone2|
+|6|Reviewed Yusuf' pull request for home page. [#150](https://github.com/bounswe/bounswe2022group6/pull/150)|15 minutes|Milestone2|
+|7|Researched unit tests for my app.|1 hour|Practice-app|
+|8|Implemented unit tests for hospital-app API.|3 hours|Milestone2|
+|9|Bug fixing for hospital-app API.|6 hours|Milestone2|
+|10|Attended the [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022).|1 hour| Meeting|
+|11|Preparing all the necessary things for the milestone2 and rechecking.|4 hours| Documentation|
+
+</details>
+

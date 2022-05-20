@@ -182,9 +182,9 @@ It was spring break so I did not do much during this week.
 
 ||Task|Type of Work|Duration|ID|
 |---|---|---|---|---|
-|1|Attended Meeting 17 where we tested each sub-project and dockerized & deployed the demo application.|Meeting|5 hours|[#149](https://github.com/bounswe/bounswe2022group6/issues/149)|
+|1|Attended [Meeting 17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022) where we tested each sub-project and dockerized & deployed the demo application.|Meeting|5 hours|[#149](https://github.com/bounswe/bounswe2022group6/issues/149)|
 |2|Opened [News App Test](https://github.com/bounswe/bounswe2022group6/pull/147) pull request.|Demo Application|5 minutes|-|
-|3|Opened [Dockerization](https://github.com/bounswe/bounswe2022group6/pull/140) pull request during Meeting 17.|Demo Application|20 minutes|-|
+|3|Opened [Dockerization](https://github.com/bounswe/bounswe2022group6/pull/140) pull request during [Meeting 17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022).|Demo Application|20 minutes|-|
 |4|Went over issues and pull requests page to correct Status label of each.|Enhancement|1 hour|-|
 |5|Reviewed [Side Effect Button](https://github.com/bounswe/bounswe2022group6/pull/146) pull request.|Review|5 minutes|-|
 |6|Filled Evaluation of Tools section of the Milestone Report 2.|Milestone Report|1 hour 30 minutes|[#143](https://github.com/bounswe/bounswe2022group6/issues/143)|

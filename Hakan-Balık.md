@@ -195,7 +195,8 @@ It was spring break so I did not do much during this week.
 |11|Filled Summary of the Work I did to Milestone Report 2.|Milestone Report|45 minutes|[#145](https://github.com/bounswe/bounswe2022group6/issues/145)|
 |12|Updating my wiki page for the missing weeks.|Documentation|1 hour 45 minutes|-|
 |13|Reviewed, exported and uploaded all of the UML Diagrams|Milestone Report.|1 hour|[#153](https://github.com/bounswe/bounswe2022group6/issues/153)|
-|14|Created issue: [#143](https://github.com/bounswe/bounswe2022group6/issues/143), [#153](https://github.com/bounswe/bounswe2022group6/issues/153); contributed issues: [#141](https://github.com/bounswe/bounswe2022group6/issues/141), [#144](https://github.com/bounswe/bounswe2022group6/issues/144), [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation|-|-|
+|14|Creating Individual and Group Milestone Report 2.|Milestone Report|6 hours|-|
+|15|Created issue: [#143](https://github.com/bounswe/bounswe2022group6/issues/143), [#153](https://github.com/bounswe/bounswe2022group6/issues/153); contributed issues: [#141](https://github.com/bounswe/bounswe2022group6/issues/141), [#144](https://github.com/bounswe/bounswe2022group6/issues/144), [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation|-|-|
 
 </details>
 

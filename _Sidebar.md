@@ -1,6 +1,7 @@
 # 🏠 [Home](https://github.com/bounswe/bounswe2022group6/wiki)
 - [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan)
 - [Issue Creation Guide](https://github.com/bounswe/bounswe2022group6/wiki/Issue-Creation-Guide)
+- [Practice App](http://ec2-3-95-153-239.compute-1.amazonaws.com/)
 
 # 👥 Team Members
 - [Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)

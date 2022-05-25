@@ -166,3 +166,23 @@ Hi! I'm a Computer Engineering student at Bogazici University. I am interested i
 |9|Updated my personal wiki page adding effort of Week 11. | 30 minutes | Documentation |
 
 </details>
+
+<details>
+<summary>Week 12 / 17.5.22 - 24.5.22</summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Created a pull request to merge the new functionality of user-app to master branch. [#125](https://github.com/bounswe/bounswe2022group6/pull/125)| 30 minutes|Pull Request & Practice App|
+|2|Reviewed Berfin's pull request to merge post_app to master. [#127](https://github.com/bounswe/bounswe2022group6/pull/127)| 30 minutes| Practice App|
+|3|Reviewed Yusuf's pull request to merge advice_app to master. [#128](https://github.com/bounswe/bounswe2022group6/pull/128)| 30 minutes| Practice App|
+|4|Reviewed Hakn's pull request to merge news_app to master. [#130](https://github.com/bounswe/bounswe2022group6/pull/130)| 30 minutes| Practice App|
+|5|Reviewed Aral's pull request to merge comment_app to master. [#133](https://github.com/bounswe/bounswe2022group6/pull/133)| 30 minutes| Practice App|
+|6|Attended the [meeting #17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022) to finalize the practice-app & milestone 2 report. | 4 hours| Meeting|
+|7|Generated Use-Case Diagram for practice-app. |30 minutes | Desing & Practice App|
+|8|Generated Class Diagram for practice-app. |30 minutes | Desing & Practice App|
+|9|Generated Sequence Diagram for practice-app. |30 minutes | Desing & Practice App|
+|10|Created a pull request to merge final updates on user-app-api to master branch. [#139](https://github.com/bounswe/bounswe2022group6/pull/139)| 30 minutes|Pull Request & Practice App|
+|11|Updated the project plan with the Practice-App project. |1 hour |Milestone 2|
+|12|Updated my personal wiki page adding effort of Week 10. | 30 minutes | Documentation |
+
+</details>

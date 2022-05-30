@@ -74,3 +74,78 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 |8|Creating Meeting #8 Notes page. |30 minutes|Documentation|
 |9|Creating Meeting #10 Notes page. |30 minutes|Documentation|
 </details>
+
+<details>
+<summary>Week 6</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attending [meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)|2 hours 15 minutes|Communication|
+|2|Research about sequence diagrams| 1 hour 25 minutes |Research|
+|3|Working on sequence diagram|2 hours|Documentation|
+|4|Reviewing Artun's work on creating sequence diagram|30 minutes|Documentation|
+|5|Attending [meeting #13](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)|2 hours|Communication|
+</details>
+
+<details>
+<summary>Week 7</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attending [meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)|2 hours|Communication|
+|2|Filling in my part for the summary of work done part in the milestone report |1 hour 10 minutes|Documentation| 
+|3|Reviewing all sequence diagrams to prepare them for submission with the team |50 minutes|Documentation|
+|4|Reviewing the milestone report as a whole with the team |20 minutes|Documentation| 
+|5| Research about RESTful APIs|45 minutes|Research| 
+</details>
+
+<details>
+<summary>Week 8</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Practicing with the code snippets handed over after the lecture |35 minutes|Research|
+|2|Going through the practice application description document |20 minutes|Research|
+|3|Examining the links provided in the description file|1 hour 10 minutes|Research| 
+|4|Researching rapid.api for APIs that we can use|35 minutes|Research| 
+|5|Researching dockerization|15 minutes|Research|
+</details>
+
+<details>
+<summary>Week 9</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Searching for APIs to be used in the practice-app |50 minutes|Research| 
+|2|Trying and testing some candidate APIs |40 minutes|Research| 
+|3|Learning about Django|2 hours|Research|
+|4|Hands on practicing Django|1 hour|Code|
+</details>
+
+<details>
+<summary>Week 10</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Learning about GET and POST requests in more detail |45 minutes|Research| 
+|2|Attending [meeting #15](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022) |45 minutes|Communication|
+|3|Finding a practice application|35 minutes|Research|
+|4|Searching bootstrap|45 minutes|Research|
+|5|Creating UI for the practice application|2 hours|Code|
+</details>
+
+<details>
+<summary>Week 11</summary>
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Creating a Django app called advice that supports GET and POST requests|6 hours|Code| 
+|2|Learning about Django Database Models |30 minutes|Research| 
+|3|Attending [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)|1 hour|Communication|
+|4|Learning about Django Tests|25 minutes|Research| 
+|5|Writing unit tests for the applciation |1 hour|Code| 
+|6|Reviewing Location Manager Application pull request|40 minutes|Development|
+|7|Reviewing Coronavirus Application pull request|40 minutes|Development| 
+|8|Reviewing Hospital Application pull request|40 minutes|Development| 
+|9|Updated init.sh to remove if exists database folder|30 minutes|Code|
+|10|Searched and created an AWS account and instance|1 hour|Development|
+|11|Attended [meeting #17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022) for dockerizing and deploying the application on an AWS EC2 instance |Communication|4 hours|
+|12|Added use case diagrams and class diagrams for the drug side effects application|1 hour 30 minutes|Documentation| 
+|13|Wrote about individual work done in Milestone 2 Report|2 hours|Documentation| 
+|14|Created API documentation|5 hours 35 minutes|Development| 
+|15|Prepared Indiviudal Milestone Report |2 hours|Documentation| 
+</details>

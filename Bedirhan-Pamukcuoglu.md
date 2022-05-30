@@ -77,6 +77,8 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 6</summary>
+
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attending [meeting #12](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)|2 hours 15 minutes|Communication|
@@ -88,6 +90,7 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 7</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attending [meeting #14](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)|2 hours|Communication|
@@ -99,6 +102,7 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 8</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Practicing with the code snippets handed over after the lecture |35 minutes|Research|
@@ -110,6 +114,7 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 9</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Searching for APIs to be used in the practice-app |50 minutes|Research| 
@@ -120,6 +125,7 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 10</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Learning about GET and POST requests in more detail |45 minutes|Research| 
@@ -131,6 +137,7 @@ Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici Un
 
 <details>
 <summary>Week 11</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Creating a Django app called advice that supports GET and POST requests|6 hours|Code| 

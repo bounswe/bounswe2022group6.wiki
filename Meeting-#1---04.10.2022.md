@@ -41,7 +41,7 @@
 
 - We discussed which frameworks to use in which area of development:
 |Area|Framework|Reason|
-|---|---|---|---|
+|---|---|---|
 |Front-end|||
 |Back-end|Node.js|Easy to run, integrated well with the other areas of development|
 |Mobile|||

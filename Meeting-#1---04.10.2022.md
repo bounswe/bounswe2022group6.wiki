@@ -24,20 +24,20 @@
 ## Discussion
 We decided on the following sub-teams should consist of:
 
-# Back-End:
+### Back-End:
 - Artun Akdoğan
 - Yusuf Erdem Nacar
 - Mustafa Berk Turgut
 - Beyza İrem Urhan
 
-# Front-End:
+### Front-End:
 - Hakan Balık
 - Ali Kaan Biber
 - İhsan Mert Atalay
 - Ramazan Bedirhan Pamukçuoğlu
 - Berfin Şimşek
 
-# Mobile:
+### Mobile:
 - Alp Eren İnceoğlu
 - Yasir Dikbaş
 - Aral Dörtoğul

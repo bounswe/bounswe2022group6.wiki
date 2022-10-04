@@ -23,21 +23,24 @@
 
 ## Discussion
 - We decided on the members of the following sub-teams:
-> ### Back-End:
-- Artun Akdoğan
-- Yusuf Erdem Nacar
-- Mustafa Berk Turgut
-- Beyza İrem Urhan
-### Front-End:
-- Hakan Balık
-- Ali Kaan Biber
-- İhsan Mert Atalay
-- Ramazan Bedirhan Pamukçuoğlu
-- Berfin Şimşek
-### Mobile:
-- Alp Eren İnceoğlu
-- Yasir Dikbaş
-- Aral Dörtoğul
+
+> **Back-End:**
+> - Artun Akdoğan
+> - Yusuf Erdem Nacar
+> - Mustafa Berk Turgut
+> - Beyza İrem Urhan
+
+> **Front-End:**
+> - Hakan Balık
+> - Ali Kaan Biber
+> - İhsan Mert Atalay
+> - Ramazan Bedirhan Pamukçuoğlu
+> - Berfin Şimşek
+
+> **Mobile:**
+> - Alp Eren İnceoğlu
+> - Yasir Dikbaş
+> - Aral Dörtoğul
 
 - We discussed which frameworks to use in which area of development:
 

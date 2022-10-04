@@ -9,7 +9,7 @@
 - [X] [Artun Akdoğan](https://github.com/artun-akdogan)
 - [X] [Hakan Balık](https://github.com/LehabuL)
 - [X] [Ali Kaan Biber](https://github.com/Aliqaan)
-- [] [Yasir Dikbaş](https://github.com/yasirdikbas)
+- [ ] [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [X] [Aral Dörtoğul](https://github.com/araldortogul)
 - [X] [İhsan Mert Atalay](https://github.com/ihsanmertatalay)
 - [X] [Alp Eren İnceoğlu](https://github.com/aeren)
@@ -24,20 +24,20 @@
 ## Discussion
 We decided on the following sub-teams should consist of:
 
-Back-End:
+# Back-End:
 - Artun Akdoğan
 - Yusuf Erdem Nacar
 - Mustafa Berk Turgut
 - Beyza İrem Urhan
 
-Front-End:
+# Front-End:
 - Hakan Balık
 - Ali Kaan Biber
 - İhsan Mert Atalay
 - Ramazan Bedirhan Pamukçuoğlu
 - Berfin Şimşek
 
-Mobile:
+# Mobile:
 - Alp Eren İnceoğlu
 - Yasir Dikbaş
 - Aral Dörtoğul

@@ -40,11 +40,11 @@
 - Aral Dörtoğul
 
 - We discussed which frameworks to use in which area of development:
-|#|Area|Framework|Reason|
+|Area|Framework|Reason|
 |---|---|---|---|
-|1|Front-end|||
-|2|Back-end|Node.js|Easy to run, integrated well with the other areas of development|
-|3|Mobile|||
+|Front-end|||
+|Back-end|Node.js|Easy to run, integrated well with the other areas of development|
+|Mobile|||
 
 ## Action Items
 |#|Details|Responsible|Due Date|

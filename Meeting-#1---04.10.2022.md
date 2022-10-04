@@ -23,7 +23,7 @@
 
 ## Discussion
 - We decided on the members of the following sub-teams:
-### Back-End:
+> ### Back-End:
 - Artun Akdoğan
 - Yusuf Erdem Nacar
 - Mustafa Berk Turgut

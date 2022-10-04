@@ -1,7 +1,7 @@
 ## Meeting Details
-📆  Date: mm.dd.yyyy
+📆  Date: 04.10.2022
 
-⌛   Duration: hh.mm -hh.mm
+⌛   Duration: 15.30 -16.26
 
 📍  Location/Platform: Google Meet/CmpE Lounge
 

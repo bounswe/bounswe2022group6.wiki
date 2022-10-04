@@ -3,7 +3,7 @@
 
 ⌛   Duration: 15.30 -16.26
 
-📍  Location/Platform: Google Meet/CmpE Lounge
+📍  Location/Platform: CmpE 451 Lab @BM A4
 
 ## Participants
 - [X] [Artun Akdoğan](https://github.com/artun-akdogan)
@@ -22,26 +22,29 @@
 ## Agenda
 
 ## Discussion
-We decided on the following sub-teams should consist of:
-
+- We decided on the members of the following sub-teams:
 ### Back-End:
 - Artun Akdoğan
 - Yusuf Erdem Nacar
 - Mustafa Berk Turgut
 - Beyza İrem Urhan
-
 ### Front-End:
 - Hakan Balık
 - Ali Kaan Biber
 - İhsan Mert Atalay
 - Ramazan Bedirhan Pamukçuoğlu
 - Berfin Şimşek
-
 ### Mobile:
 - Alp Eren İnceoğlu
 - Yasir Dikbaş
 - Aral Dörtoğul
 
+- We discussed which frameworks to use in which area of development:
+|#|Area|Framework|Reason|
+|---|---|---|---|
+|1|Front-end|||
+|2|Back-end|Node.js|Easy to run, integrated well with the other areas of development|
+|3|Mobile|||
 
 ## Action Items
 |#|Details|Responsible|Due Date|

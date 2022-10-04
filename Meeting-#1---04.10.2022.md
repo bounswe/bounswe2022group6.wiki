@@ -40,6 +40,7 @@
 - Aral Dörtoğul
 
 - We discussed which frameworks to use in which area of development:
+
 |Area|Framework|Reason|
 |---|---|---|
 |Front-end|-|-|

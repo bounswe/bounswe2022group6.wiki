@@ -25,8 +25,10 @@
    - [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot)
    - [Scenario #3: Reviewing a Post on the Forum](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)
 - [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
-# 📋 Meeting Notes
+# 📋 Meeting Notes 451
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**
+- [Meeting #1 - 04.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
+# 📋 Meeting Notes 352
 - [Meeting #1 - 03.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---03.03.2022)
 - [Meeting #2 - 03.07.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)
 - [Meeting #3 - 03.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)

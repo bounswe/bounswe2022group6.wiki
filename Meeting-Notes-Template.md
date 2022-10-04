@@ -1,5 +1,5 @@
 ## Meeting Details
-📆  Date: mm.dd.yyyy
+📆  Date: dd.mm.yyyy
 
 ⌛   Duration: hh.mm -hh.mm
 

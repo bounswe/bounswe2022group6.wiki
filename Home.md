@@ -3,7 +3,10 @@
 ## Communication Plan
 We plan to communicate over online or face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
 
-## Meeting Notes
+## CmpE 451 Meeting Notes 
+* [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
+
+## CmpE 352 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---03.03.2022)
 * [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)
 * [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)
@@ -28,7 +31,6 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 * [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot)
 
 ## Team Members
-
 * [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber)
 * [Alp Eren İnceoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Alp-Eren-%C4%B0nceo%C4%9Flu)
 * [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-D%C3%B6rto%C4%9Ful)
@@ -37,9 +39,10 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 * [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-%C5%9Eim%C5%9Fek)
 * [Beyza İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-%C4%B0rem-Urhan)
 * [Hakan Balık](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k)
-* [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
+* [İhsan Mert Atalay](https://github.com/ihsanmertatalay)
 * [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)
 * [Yasir Dikbaş](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikba%C5%9F)
 * [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 
-
+## Former Team Members
+* [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)

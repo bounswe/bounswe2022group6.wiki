@@ -35,7 +35,7 @@ Please open the table below before clicking on the week that you want to look at
 ### 3 Oct - 9 Oct
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
-|1|10.10|Wiki|Multiple revision & updates on the Wiki pages like home, sidebar, communication plan etc. for transition to CmpE 451|0h30|
+|1|10.10|Wiki|Multiple revision & updates on the Wiki pages like home, sidebar, meeting template, communication plan etc. for transition to CmpE 451|0h30|
 
 ### 3 Oct - 9 Oct
 ||Date|Action Type|Task|Duration|

@@ -1,12 +1,12 @@
-|Communication Method |Frequency |Participants |Purpose |
-
 ## Currently (451)
+|Communication Method |Frequency |Participants |Purpose |
 |---|---|---|---|
 |Meeting face-to-face during PS hours |Weekly |All team members |General warm-ups, tracking weekly progress, holding meetings & assigning action items.|
 |WhatsApp |Always |All team members |Casual conversation, urgent communication, additional information about meetings.|
 |GitHub |Always |All team members |Documentation of the progress, controlling all issues, creation of projects. |
 
 ## Previously (352)
+|Communication Method |Frequency |Participants |Purpose |
 |---|---|---|---|
 |Google Meet |Every Wednesday during the PS (between 17.00-19.00) |All team members |Weekly discussions about new or existing issues, work distribution, analysis of previous progress and questions about various tasks.|
 |Face-to-face |When all team members are available |All team members |General warm-ups, tracking weekly progress.|

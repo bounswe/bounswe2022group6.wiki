@@ -35,6 +35,11 @@ Please open the table below before clicking on the week that you want to look at
 ### 3 Oct - 9 Oct
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
+|1|10.10|Wiki|Multiple revision & updates on the Wiki pages like home, sidebar, communication plan etc. for transition to CmpE 451|0h30|
+
+### 3 Oct - 9 Oct
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
 |1|4.10|Organisational|Participated in and took the meeting notes of [Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) the first meeting in 451 where we discussed the subdivision of teams & which frameworks to use for the app development |1h|
 |2|4.10|Organisational|Assigned and overviewed the [about me page creation issue](https://github.com/bounswe/bounswe2022group6/issues/159) for our team's new member İhsan Mert Atalay. | 0h15|
 

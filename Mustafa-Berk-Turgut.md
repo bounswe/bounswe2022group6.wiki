@@ -8,6 +8,7 @@ In my free time I like to attend intercultural events, travel, go hiking and lis
 # Programming Languages I Work With
 - Python
 - Java
+- Scala
 - C/C++
 
 # Contact Info

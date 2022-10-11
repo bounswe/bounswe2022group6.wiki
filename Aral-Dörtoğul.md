@@ -16,6 +16,8 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 * [GitHub](https://github.com/araldortogul)
 
 # Time Tracking
+## CMPE 352 - 2021-2022 Spring Semester
+
 <details>
 <summary><strong>Week 1: 01.03.2022 - 08.03.2022</strong></summary>
 
@@ -160,4 +162,15 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 |10| Documented the individual work carried out by me in the Milestone 2 Group Report [#145](https://github.com/bounswe/bounswe2022group6/issues/145) | 3 hours  | Documentation |
 |11| Prepared Individual Milestone 2 Report | 3 hours  | Documentation |
 
+</details>
+
+## CMPE 352 - 2022-2023 Fall Semester
+
+<details>
+<summary><strong>Week 1: 04.10.2022 - 10.10.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | 1 hour | Meeting |
+|2| Revised the requirements and the mockups of the project | 40 minutes | Research |
 </details>

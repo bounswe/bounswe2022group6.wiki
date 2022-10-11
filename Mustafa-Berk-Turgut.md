@@ -1,6 +1,6 @@
 # About
 
-Hello! I am Berk. I study Computer Engineering in Bogazici University, expecting to graduate in June 2023.
+Hello! I am Berk. I am a senior Computer Engineering student in Bogazici University.
 
 In my free time I like to attend intercultural events, travel, go hiking and listen to enlightening podcasts.
 

@@ -43,6 +43,7 @@ We plan to communicate over online or face-to-face meetings on specified dates. 
 * [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)
 * [Yasir Dikbaş](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikba%C5%9F)
 * [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
+* [İhsan Mert Atalay](https://github.com/bounswe/bounswe2022group6/wiki/%C4%B0hsan-Mert-Atalay)
 
 ## Former Team Members
 * [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)

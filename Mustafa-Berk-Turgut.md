@@ -21,18 +21,13 @@ Here you can find some of my accounts:
 
 # Weekly Efforts
 Please open the table below before clicking on the week that you want to look at.
-- [Week 1](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#28-feb---6-mar)
-- [Week 2](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#7-mar---13-mar)
-- [Week 3](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#14-mar---20-mar)
-- [Week 4](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#21-mar---27-mar)
-- [Week 5](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#28-mar---3-apr)
-- [Week 6](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#4-apr---10-apr)
-- [Week 7](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#11-apr---17-apr)
+- [Week 1](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#3-oct---9-oct)
+- [Week 2](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#10-oct---16-oct)
+
 <details open>
-<summary><b>Table </b></summary>
+<summary><b>Weekly Effort Table </b></summary>
 
-
-### 3 Oct - 9 Oct
+### 10 Oct - 16 Oct
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|10.10|Wiki|Multiple revision & updates on the Wiki pages like home, sidebar, meeting template, communication plan etc. for transition to CmpE 451|0h30|
@@ -42,7 +37,10 @@ Please open the table below before clicking on the week that you want to look at
 |---|---|---|---|---|
 |1|4.10|Organisational|Participated in and took the meeting notes of [Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) the first meeting in 451 where we discussed the subdivision of teams & which frameworks to use for the app development |1h|
 |2|4.10|Organisational|Assigned and overviewed the [about me page creation issue](https://github.com/bounswe/bounswe2022group6/issues/159) for our team's new member İhsan Mert Atalay. | 0h15|
+</details>
 
+<details>
+<summary>Weekly Effort for CmpE 352</summary>
 ### 28 Feb - 6 Mar
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
@@ -92,5 +90,4 @@ Please open the table below before clicking on the week that you want to look at
 |---|---|---|---|---|
 |1|13.04|Documentation |Prepared the Notification part of the Sequence Diagram as decided in [issue #77](https://github.com/bounswe/bounswe2022group6/issues/77). |1h0|
 |2|13.04|Documentation |I reviewed all three diagrams for the sake of integrity and did the mentioned edits in [issue #85](https://github.com/bounswe/bounswe2022group6/issues/85). |0h30|
-
 </details>

@@ -66,4 +66,4 @@
    - [RAM](https://github.com/bounswe/bounswe2022group6/wiki/RAM)
    - [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan-(For-D4))
 - [D5 - Milestone Report 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/Milestone%20Report%201.pdf)
-- [Milestone Report 2]
+- [Milestone Report 2](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/M2-Group-6-Deliverables.pdf)

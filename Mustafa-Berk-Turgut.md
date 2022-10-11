@@ -40,7 +40,8 @@ Please open the table below before clicking on the week that you want to look at
 </details>
 
 <details>
-<summary>Weekly Effort for CmpE 352</summary>
+<summary><b>Weekly Effort for CmpE 352</summary>
+
 ### 28 Feb - 6 Mar
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|

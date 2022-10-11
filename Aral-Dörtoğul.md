@@ -164,7 +164,7 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 
 </details>
 
-## CMPE 352 - 2022-2023 Fall Semester
+## CMPE 451 - 2022-2023 Fall Semester
 
 <details>
 <summary><strong>Week 1: 04.10.2022 - 10.10.2022</strong></summary>

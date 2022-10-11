@@ -29,23 +29,28 @@
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**
 - [Meeting #1 - 04.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
 # 📋 Meeting Notes 352
+<details>
+<summary>Meeting Notes</summary>
+
 - [Meeting #1 - 03.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---03.03.2022)
-- [Meeting #2 - 03.07.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)
-- [Meeting #3 - 03.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)
-- [Meeting #4 - 03.13.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022)
-- [Meeting #5 - 03.20.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)
-- [Meeting #6 - 03.24.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)
-- [Meeting #7 - 03.30.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)
-- [Meeting #8 - 04.02.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022)
-- [Meeting #9 - 04.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022)
+- [Meeting #2 - 07.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)
+- [Meeting #3 - 10.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)
+- [Meeting #4 - 13.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022)
+- [Meeting #5 - 20.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-03.20.2022)
+- [Meeting #6 - 24.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-03.24.2022)
+- [Meeting #7 - 30.03.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---03.30.2022)
+- [Meeting #8 - 02.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238---04.02.2022)
+- [Meeting #9 - 03.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.03.2022)
 - [Meeting #10 - 04.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022)
-- [Meeting #11 - 04.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022)
-- [Meeting #12 - 04.06.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)
-- [Meeting #13 - 04.09.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)
-- [Meeting #14 - 04.14.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)
-- [Meeting #15 - 05.06.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022)
-- [Meeting #16 - 05.15.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)
-- [Meeting #17 - 05.18.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022)
+- [Meeting #11 - 05.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-04.05.2022)
+- [Meeting #12 - 06.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2312---04.06.2022)
+- [Meeting #13 - 09.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2313---04.09.2022)
+- [Meeting #14 - 14.04.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2314---04.14.2022)
+- [Meeting #15 - 06.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2315-05.06.2022)
+- [Meeting #16 - 15.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)
+- [Meeting #17 - 18.05.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022)
+
+</details>
 
 # 🔬 Research
 - [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)

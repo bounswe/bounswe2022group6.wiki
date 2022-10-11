@@ -123,6 +123,8 @@
 
   * 1.1.1.4.7 Registered users shall be able to remove the location from their account.
 
+  * 1.1.1.4.8 Users shall confirm their request when removing any information from an account.
+
 * #### 1.1.1.5 Deleting an Account
 
   * 1.1.1.5.1 Registered users shall be able to delete their accounts.

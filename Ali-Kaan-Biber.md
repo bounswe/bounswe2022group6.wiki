@@ -1,9 +1,9 @@
 # About Me
-Hi! I am a junior Computer Engineering student at Bogaziçi University. I am interested in software development. This page will contain my personal info and also my weekly efforts. I am also a cinema enthusiast.
+Hi! I am a senior Computer Engineering student at Bogaziçi University. I am interested in software development. This page will contain my personal info and also my weekly efforts. I am also a cinema enthusiast.
 
 # Programming Languages
 * C/C++
-* Java
+* Java/Kotlin
 * Python
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/alikaanbiber/)

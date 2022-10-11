@@ -1,4 +1,4 @@
-Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici University. This is my personal Wiki page for CmpE352.
+Hey, I am Bedirhan and I am a junior computer engineering student at Bogazici University. This is my personal Wiki page for CmpE352/451.
 
 ## Programming Languages
 * C/C++

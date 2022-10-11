@@ -1,6 +1,6 @@
 # About Me
 
-I'm a junior Computer Engineering student at Bogazici University. Besides my academic profile, I enjoy playing the piano, cross stitching and spending time with my dog.
+I'm a senior Computer Engineering student at Bogazici University. Besides my academic profile, I enjoy playing the piano, cross stitching and spending time with my dog.
 
 # Programming Languages
 * C/C++
@@ -12,16 +12,20 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 * Mail: berfinsimsek@gmail.com
 * [GitHub](https://github.com/berfinsimsekk)
 
-## Time Tracking
+## Time Tracking for CmpE352
+
+<details>
+<summary>Weekly Efforts</summary>
+
 <details>
 <summary>Week 1</summary>
 
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Practiced markdown language  |30 minutes  |Practice|
-|2|Created the personal wiki page and personalized it |1 hour  |Documentation|
-|3|Created a template for Meeting Notes  |1 hour |Documentation|
-|4|Researched some repositories |30 minutes |Research|
+ |#|Task|Duration|Type of Work|
+ |---|---|---|---|
+ |1|Practiced markdown language  |30 minutes  |Practice|
+ |2|Created the personal wiki page and personalized it |1 hour  |Documentation|
+ |3|Created a template for Meeting Notes  |1 hour |Documentation|
+ |4|Researched some repositories |30 minutes |Research|
 
  
 </details>
@@ -169,6 +173,17 @@ I'm a junior Computer Engineering student at Bogazici University. Besides my aca
 |9|Added a new functionality with external API to view weather forecast in Istanbul on homepage. [#114](https://github.com/bounswe/bounswe2022group6/issues/114)|1 hour|Practice-App|
 |10|Attended the [meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022).|1 hour| Meeting|
 
+</details>
+
+</details>
+
+## Time Tracking for CmpE451
+
+<details>
+<summary>Week 1</summary>
+
+
+ 
 </details>
 
 

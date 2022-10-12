@@ -11,7 +11,7 @@
 - [ ] [Ali Kaan Biber](https://github.com/Aliqaan)
 - [ ] [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [ ] [Aral Dörtoğul](https://github.com/araldortogul)
-- [ ] [Hatice Erk](https://github.com/haticerk)
+- [ ] [Ihsan Mert Atalay](https://github.com/ihsanmertatalay)
 - [ ] [Alp Eren İnceoğlu](https://github.com/aeren)
 - [ ] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
 - [ ] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)

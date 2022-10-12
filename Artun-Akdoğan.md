@@ -13,6 +13,8 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 ## Time Tracking
 <details>
+<summary><h3>CmpE 352</h3></summary>
+<details>
 <summary>Week 1</summary>
 <br>
 
@@ -175,4 +177,30 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |8| Documented the functionalities and requirements of the Location Manager API to the Milestone 2 Report [#144](https://github.com/bounswe/bounswe2022group6/issues/144) | Documentation | 15 minutes|
 |9| Documented the individual work carried out by me in the Milestone 2 Group Report [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation| 25 minutes|
 
+</details>
+</details>
+
+<details open>
+<summary><h3>CmpE 451</h3></summary>
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting| 105 minutes |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting 2 | Meeting| 80 minutes |
+|2| Updated personal Wiki page for CmpE451 | Documentation | 35 minutes |
+
+</details>
 </details>

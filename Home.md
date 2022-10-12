@@ -1,11 +1,13 @@
-# Communication Plan
+# CMPE352 451 2022   Group 6 Wiki
+
+## Communication Plan
 We plan to communicate online or in face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
 
-# CmpE 451 Meeting Notes 
+## CmpE 451 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
-* [Meeting #2]()
+* [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)
 
-# CmpE 352 Meeting Notes 
+## CmpE 352 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---03.03.2022)
 * [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)
 * [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)
@@ -24,12 +26,12 @@ We plan to communicate online or in face-to-face meetings on specified dates. Mo
 * [Meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)
 * [Meeting #17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022)
 
-# Researches
+## Researches
 * [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)
 * [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy)
 * [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot)
 
-# Team Members
+## Team Members
 * [Ali Kaan Biber](https://github.com/bounswe/bounswe2022group6/wiki/Ali-Kaan-Biber)
 * [Alp Eren İnceoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Alp-Eren-%C4%B0nceo%C4%9Flu)
 * [Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-D%C3%B6rto%C4%9Ful)
@@ -44,5 +46,5 @@ We plan to communicate online or in face-to-face meetings on specified dates. Mo
 * [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)
 * [İhsan Mert Atalay](https://github.com/bounswe/bounswe2022group6/wiki/%C4%B0hsan-Mert-Atalay)
 
-# Former Team Members
+## Former Team Members
 * [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)

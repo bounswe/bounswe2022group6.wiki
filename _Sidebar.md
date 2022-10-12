@@ -28,6 +28,7 @@
 # 📋 Meeting Notes 451
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**
 - [Meeting #1 - 04.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
+- [Meeting #2 - 11.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)
 # 📋 Meeting Notes 352
 <details>
 <summary>Meeting Notes</summary>

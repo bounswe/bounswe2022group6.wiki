@@ -18,8 +18,12 @@ You can reach me via any of the following channels:
 - [LinkedIn](https://www.linkedin.com/in/hakan-bal%C4%B1k-766441194/)
 
 # Weekly Efforts
+
 <details>
-<summary><b>Week 1 </b></summary>
+<summary><b> CMPE 352 Efforts</b></summary>
+
+<details>
+<summary><b> Week 1 </b></summary>
 
 ||Task|Type of Work|Duration|ID|
 |---|---|---|---|---|
@@ -201,6 +205,24 @@ It was spring break so I did not do much during this week.
 |17|Created issue: [#143](https://github.com/bounswe/bounswe2022group6/issues/143), [#153](https://github.com/bounswe/bounswe2022group6/issues/153), [#156](https://github.com/bounswe/bounswe2022group6/issues/156), [#157](https://github.com/bounswe/bounswe2022group6/issues/157); contributed issues: [#141](https://github.com/bounswe/bounswe2022group6/issues/141), [#144](https://github.com/bounswe/bounswe2022group6/issues/144), [#145](https://github.com/bounswe/bounswe2022group6/issues/145)|Documentation|-|-|
 
 </details>
+
+</details>
+
+<details open>
+<summary><b> CMPE 451 Efforts</b></summary>
+
+<details>
+<summary><b> Week 1</b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|TBA.|TBA|TBA|-|
+|1|TBA.|TBA|TBA|-|
+
+</details>
+
+</details>
+
 
 
 ![](https://media4.giphy.com/media/q217GUnfKAmJlFcjBX/giphy.gif)

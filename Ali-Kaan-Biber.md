@@ -1,5 +1,5 @@
 # About Me
-Hi! I am a senior Computer Engineering student at Bogaziçi University. I am interested in software development. This page will contain my personal info and also my weekly efforts. I am also a cinema enthusiast.
+Hi! I am a senior Computer Engineering student at Bogaziçi University. I am interested in software development. This page will contain my personal info and also my weekly efforts for CmpE 352/451. I am also a cinema enthusiast.
 
 # Programming Languages
 * C/C++
@@ -12,7 +12,9 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 
 # Weekly Efforts
 <details>
-<summary><b>Week 1 </b></summary>
+<summary><h2> Cmpe 352 </h2></summary>
+<details>
+<summary>Week 1 </summary>
 
 ||Task|Type|Duration|
 |---|---|---|---|
@@ -139,4 +141,31 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 |9| Created a pull request to merge article_test_fix branch to main branch. [#129](https://github.com/bounswe/bounswe2022group6/pull/129) | Development| 10 min|
 
 </details>
+</details>
+
+<details open>
+<summary><h2>CmpE 451</h2></summary>
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+||Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting| 105 minutes |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+||Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting| 80 minutes |
+|2| Updated personal Wiki page for CmpE451 | Documentation | 20 minutes |
+
+</details>
+</details>
+
 

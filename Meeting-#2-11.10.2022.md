@@ -29,7 +29,7 @@
 ## Discussion
 
 ### 1. Team Formation
-* There are no changes in the backed team determined in [meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022).
+* There are no changes in the backend team determined in [meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022).
 * [Bedirhan](https://github.com/BPamukcuoglu) switched from frontend to mobile.
 
 * The final formation of the teams is,

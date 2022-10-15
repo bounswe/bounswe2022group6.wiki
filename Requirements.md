@@ -345,11 +345,11 @@
 
 * #### 1.2.2.1 Labels
 
-  * 1.2.2.1.1 Labels shall have a unique name.
+  * 1.2.2.1.1 All labels shall have a unique name.
 
-  * 1.2.2.1.2 Labels shall have a label type of either field label or content label, as explained in [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary-1).
+  * 1.2.2.1.2 There shall be 3 different label types as following: post-type label, field label and content label, as explained in [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary-1).
 
-  * 1.2.2.1.3 Content labels shall have an ontological connection to at least one of the field labels.
+  * 1.2.2.1.3 All content labels shall be connected to at least one of the field labels in an ontological manner.
 
   * 1.2.2.1.4 Label types shall have a unique and easily distinguishable color.
 
@@ -377,7 +377,8 @@
 
 * #### 1.2.2.3 Post Previews
 
-  * 1.2.2.3.1 Post preview shall act as a hyperlink to the post that it belongs to.
+  * 1.2.2.3.1 A post preview shall consist of the title, #upvote, #comments and the first 75 characters of the post as a brief.
+  * 1.2.2.3.2 A post preview shall act as a hyperlink to the post that it belongs to.
 
 ### 1.2.3 Chatbot
 
@@ -405,11 +406,11 @@
 
 ### 1.2.5 Notifications
 
-* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.11) should be notified.
+* 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.11) shall be notified.
 
-* 1.2.5.2 When a notification of a post is clicked by the user, it should take the user to the post.
+* 1.2.5.2 When a notification of a post is clicked by the user, it shaşş take the user to the post.
 
-* 1.2.5.3 When the number of upvotes or downvotes surpasses a certain amount, its author shall be notified.
+* 1.2.5.3 When the number of upvotes or downvotes surpasses any power of 10 (10, 100, 1000 etc.), its author shall be notified.
 
 * 1.2.5.4 When a post gets a comment, its author shall be notified.
 

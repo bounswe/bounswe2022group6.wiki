@@ -182,10 +182,23 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 <details>
 <summary>Week 1</summary>
 
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 1.](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)| 2 hours | Communication |
+|2|Reviewed and updated README.| 15 minutes |Documentation|
+|3|Edited deliverables, meeting notes and my personal wiki page.| 30 minutes |Documentation|
 
- 
 </details>
 
+<details>
+<summary>Week 2</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 2.](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)| 2 hours | Communication |
+|2|Reviewed the requirements.| 15 minutes |Documentation|
+
+</details>
 
 ***
 

@@ -347,7 +347,7 @@
 
   * 1.2.2.1.1 Labels shall have a unique name.
 
-  * 1.2.2.1.2 Labels shall have a label type.
+  * 1.2.2.1.2 Labels shall have a label type of either field label or content label, as explained in [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary-1).
 
   * 1.2.2.1.3 Content labels shall have an ontological connection to at least one of the field labels.
 

@@ -71,7 +71,7 @@
 
   * 1.1.1.2.6 Registered users shall be able to add a location to their account.
 
-  * 1.1.1.2.7 Registered users shall be able to update their account as a doctor account via doctor verification. (see 1.1.1.7)
+  * 1.1.1.2.7 Registered users shall be able to update their account as a doctor account via [doctor verification](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1117-doctor-verification).
 
 * #### 1.1.1.3 Editing the Information in an Account
 

@@ -1,6 +1,6 @@
 # Beyza İrem Urhan
 ## About Me
-I'm a junior computer engineering student at Boğaziçi University. I like to dance, sing, read, and memorize poems. Also, I am interested in data science and quantum programming.
+I'm a senior computer engineering student at Boğaziçi University. I like to dance, sing, read, and memorize poems. Also, I am interested in data science and quantum programming.
 
 
 ## 💻 Programming Languages

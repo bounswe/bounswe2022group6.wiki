@@ -6,6 +6,7 @@ We plan to communicate online or in face-to-face meetings on specified dates. Mo
 ## CmpE 451 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
 * [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)
+* [Backend Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022)
 
 ## CmpE 352 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---03.03.2022)

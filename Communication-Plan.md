@@ -4,6 +4,7 @@
 |Meeting face-to-face during PS hours |Weekly |All team members |General warm-ups, tracking weekly progress, holding meetings & assigning action items.|
 |WhatsApp |Always |All team members |Casual conversation, urgent communication, additional information about meetings.|
 |GitHub |Always |All team members |Documentation of the progress, controlling all issues, creation of projects. |
+|Discord|Weekly|Backend Group| Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.
 
 ## Previously (352)
 |Communication Method |Frequency |Participants |Purpose |

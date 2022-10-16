@@ -81,7 +81,7 @@
 
 * #### 1.1.1.3 Editing the Information in an Account
 
-  * 1.1.1.3.1 Registered users shall be able to change the email address in their account.
+  * 1.1.1.3.1 Registered users shall be able to change the email address in their accounts.
 
   * 1.1.1.3.2 Registered users shall be able to change the phone number in their account.
 
@@ -93,9 +93,9 @@
 
   * 1.1.1.3.6 Registered users shall be able to change the profession in their account.
 
-  * 1.1.1.3.7 Registered users shall be able to change the location of their account.
+  * 1.1.1.3.7 Registered users shall be able to change the location of their accounts.
 
-  * 1.1.1.3.8 Registered users shall be able to change the password of their account.
+  * 1.1.1.3.8 Registered users shall be able to change the password of their accounts.
   
   * 1.1.1.3.9 Registered users shall be able to turn off the messaging feature in order not to receive any messages.
 
@@ -121,7 +121,7 @@
 
   * 1.1.1.4.6 Registered users shall be able to remove the profession from their account.
 
-  * 1.1.1.4.7 Registered users shall be able to remove the location from their account.
+  * 1.1.1.4.7 Registered users shall be able to remove the location from their accounts.
 
   * 1.1.1.4.8 Users shall confirm their request when removing any information from an account.
 
@@ -135,7 +135,7 @@
 
 * #### 1.1.1.6 Logging in/Logging out
 
-  * 1.1.1.6.1 Registered users shall be able to log in by providing their password with either the username, phone number, or the email of their account.
+  * 1.1.1.6.1 Registered users shall be able to log in by providing their password with either the username, phone number, or email of their account.
 
   * 1.1.1.6.2 Registered users shall not be able to log in after 5 failed attempts due to incorrect passwords.
 
@@ -175,7 +175,7 @@
 
     * 1.1.2.2.1.2 Registered users shall provide a description when creating a post.
   
-    * 1.1.2.2.1.3 Registered users shall provide a post type label when creating a post.
+    * 1.1.2.2.1.3 Registered users shall provide a post-type label when creating a post.
 
     * 1.1.2.2.1.4 Registered users shall be able to add any number of labels to their posts.
   
@@ -183,11 +183,11 @@
 	
     * 1.1.2.2.1.6 Registered users shall be able to mark their posts as NSFW and blur the attached media.
 
-    * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their post.
+    * 1.1.2.2.1.7 Registered users shall be able to mention other registered users in the description of their posts.
 
   * ##### 1.1.2.2.2 Editing a Post
   
-    * 1.1.2.2.2.1 Registered users shall be able to change their posts' title.
+    * 1.1.2.2.2.1 Registered users shall be able to change their posts' titles.
 
     * 1.1.2.2.2.2 Registered users shall be able to change their posts' descriptions.
 	
@@ -245,7 +245,7 @@
 	
   * ##### 1.1.2.3.2 Editing a Comment
   
-    * 1.1.2.3.2.1 Registered users shall be able to edit their comments' description.
+    * 1.1.2.3.2.1 Registered users shall be able to edit their comments' descriptions.
 	
     * 1.1.2.3.2.2 Registered users shall be able to add media to their comments.
 	
@@ -305,7 +305,7 @@
   
   * 1.1.3.1.7 Registered users shall not be able to send a message to a user who turned off their messaging feature.
   
-  * 1.1.3.1.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged with before.
+  * 1.1.3.1.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged before.
 
 * #### 1.1.3.2 Reporting
 
@@ -333,7 +333,7 @@
 
 ### 1.2.1 Reputation System
 
-* 1.2.1.1 New accounts shall have 0 reputation.
+* 1.2.1.1 New accounts shall have 0 reputations.
 
 * 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation.
 
@@ -347,7 +347,7 @@
 
   * 1.2.2.1.1 All labels shall have a unique name.
 
-  * 1.2.2.1.2 There shall be 3 different label types as following: post-type label, field label and content label, as explained in [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary-1).
+  * 1.2.2.1.2 There shall be 3 different label types as follows: post-type label, field label, and content label, as explained in [Glossary](https://github.com/bounswe/bounswe2022group6/wiki/Requirements#glossary-1).
 
   * 1.2.2.1.3 All content labels shall be connected to at least one of the field labels in an ontological manner.
 
@@ -377,7 +377,7 @@
 
 * #### 1.2.2.3 Post Previews
 
-  * 1.2.2.3.1 A post preview shall consist of the title, #upvote, #comments and the first 75 characters of the post as a brief.
+  * 1.2.2.3.1 A post preview shall consist of the title, #upvote, #comments, and the first 75 characters of the post as a brief.
   * 1.2.2.3.2 A post preview shall act as a hyperlink to the post that it belongs to.
 
 ### 1.2.3 Chatbot
@@ -402,15 +402,15 @@
 
 * 1.2.4.3 Post previews shall be listed in an account's HomeFeed in the order of the most upvote in the last 30 days.
 
-* 1.2.4.4 HomeFeed shall consist of 50 post previews, grouped 10 by 10 in pages with indexes 1-5.
+* 1.2.4.4 HomeFeed shall consist of 50 post previews, grouped 10 by 10 on pages with indexes 1-5.
 
 ### 1.2.5 Notifications
 
 * 1.2.5.1 When a post is shared, 3 randomly picked doctor-type users from the group of doctors whose expertise matches the content label of the post (see 1.1.1.7.3) and notifications are turned on (see 1.1.1.3.11) shall be notified.
 
-* 1.2.5.2 When a notification of a post is clicked by the user, it shaşş take the user to the post.
+* 1.2.5.2 When a notification of a post is clicked by the user, it shall take the user to the post.
 
-* 1.2.5.3 When the number of upvotes or downvotes surpasses any power of 10 (10, 100, 1000 etc.), its author shall be notified.
+* 1.2.5.3 When the number of upvotes or downvotes surpasses any power of 10 (10, 100, 1000, etc.), its author shall be notified.
 
 * 1.2.5.4 When a post gets a comment, its author shall be notified.
 
@@ -424,7 +424,7 @@
 
 * 2.1.2 The system shall regularly check for malware.
 
-* 2.1.3 Interactions in the website shall use SSL technology.
+* 2.1.3 Interactions on the website shall use SSL technology.
 
 * 2.1.4 The system shall use the HTTPS protocol.
 
@@ -458,4 +458,4 @@
 
 * 2.5.1 The system shall store the data securely.
 
-* 2.5.2 The system shall provide a privacy policy to the users beforehand to inform what kind of data will be requested, how it will be stored, and with whom it will be shared.
+* 2.5.2 The system shall provide a privacy policy to the users beforehand to inform them what kind of data will be requested, how it will be stored, and with whom it will be shared.

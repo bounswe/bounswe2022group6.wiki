@@ -200,7 +200,10 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |#|Task|Type|Duration|
 |-|-----|---|---|
 |1| Attended Meeting 2 | Meeting| 80 minutes |
-|2| Updated personal Wiki page for CmpE451 | Documentation | 35 minutes |
+|2| Updated personal Wiki page for CmpE451 [#160](https://github.com/bounswe/bounswe2022group6/issues/160) | Documentation | 35 minutes |
+|3| Reviewed requirement items under [1.1.1.1](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1111-creating-an-account), [1.1.1.2](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1112-adding-information-to-a-account), [1.1.1.3](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1113-editing-the-information-in-an-account), [1.1.1.4](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1114-removing-information-from-an-account), [1.1.1.5](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1115-deleting-an-account), and [1.1.1.6](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1116-logging-inlogging-out) sections [#167](https://github.com/bounswe/bounswe2022group6/issues/167) | Documentation | 120 minutes |
+|4| Created [Backend Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022) template, updated meeting agenda, updated Home Wiki page and Sidebar to include this meeting [#169](https://github.com/bounswe/bounswe2022group6/issues/169) | Documentation | 40 minutes |
+|5| Updated [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page for Backend Group, created Discord server, appointed the first meeting [#166](https://github.com/bounswe/bounswe2022group6/issues/166)| Documentation / Communication | 60 minutes|
 
 </details>
 </details>

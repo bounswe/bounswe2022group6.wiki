@@ -55,13 +55,7 @@
 
 * #### 1.1.1.1 Creating an Account
 
-  * 1.1.1.1.1 Unregistered users shall provide a unique username when creating an account.
-
-  * 1.1.1.1.2 Unregistered users shall provide a password when creating an account.
-
-  * 1.1.1.1.3 Unregistered users shall provide a unique phone number or a unique email address when creating an account.
-
-  * 1.1.1.1.4 Unregistered users shall provide their date of birth when creating an account.
+  * 1.1.1.1.1 Unregistered users shall be able to create an account by providing a unique username, a password, a unique email address or a unique phone number, and their birth date.
 
 * #### 1.1.1.2 Adding Information to a Account
 

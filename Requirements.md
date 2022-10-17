@@ -191,6 +191,12 @@
 	
     * 1.1.2.2.2.5 Registered users shall be able to add media to their posts.
 
+    * 1.1.2.2.2.6 Registered users shall be able to mark / unmark their posts as NSFW and blur / unblur the attached media.
+
+    * 1.1.2.2.2.7 Registered users shall be able to mention / unmention other registered users in the description of their posts.
+
+
+
   * ##### 1.1.2.2.3 Deleting a Post
   
     * 1.1.2.2.3.1 Registered users shall be able to delete their posts along with their comments.
@@ -214,6 +220,10 @@
     * 1.1.2.2.4.6 Users shall be able to expand the list of comments on a post.
 
     * 1.1.2.2.4.7 Users shall be able to expand the list of labels of a post.
+
+    * 1.1.2.2.4.8 Users shall be able to view the media attached to a post.
+
+    * 1.1.2.2.4.9 Users shall be able to view the post date and time of a post.
 	
   * ##### 1.1.2.2.5 Voting a Post
   

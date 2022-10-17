@@ -19,6 +19,7 @@
 
 ## Discussion
 - We decided to have weekly meetings on every Thursday at 16:30, unless previously decided otherwise.
+- We decided to use Django framework for backend development.
 
 ## Action Items
 |#|Details|Responsible|Due Date|

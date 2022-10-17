@@ -23,6 +23,7 @@ Here you can find some of my accounts:
 Please open the table below before clicking on the week that you want to look at.
 - [Week 1](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#3-oct---9-oct)
 - [Week 2](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#10-oct---16-oct)
+- [Week 3](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut#17-oct---23-oct)
 
 <details open>
 <summary><b>Weekly Effort Table </b></summary>

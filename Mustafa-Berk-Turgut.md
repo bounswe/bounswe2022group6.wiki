@@ -29,7 +29,8 @@ Please open the table below before clicking on the week that you want to look at
 
 ### 17 Oct - 23 Oct
 ||Date|Action Type|Task|Duration|
-|1|17.10|Organisational|Participated in the [back-end meeting #1]()|0h20|
+|---|---|---|---|---|
+|1|17.10|Organisational|Participated in the [back-end meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022)|0h20|
 |2|17.10|Wiki|Added sections for meeting notes of each subteam in both [sidebar](https://github.com/bounswe/bounswe2022group6/wiki/_Sidebar) and [Wiki home page](https://github.com/bounswe/bounswe2022group6/wiki)|0h10|
 
 ### 10 Oct - 16 Oct

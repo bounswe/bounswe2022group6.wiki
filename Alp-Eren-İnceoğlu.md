@@ -5,6 +5,8 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 * C/C++
 * Java
 * Python
+* Java Script
+* NodeJS
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/alp-eren-468300196/)
 * a.eren.inceoglu@gmail.com

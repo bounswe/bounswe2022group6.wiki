@@ -1,15 +1,15 @@
 ## Meeting Details
 📆  Date: 17.10.2022
 
-⌛   Duration: 20.30 -hh.mm
+⌛   Duration: 20.30 - 20.49
 
 📍  Location/Platform: Discord
 
 ## Participants
-- [ ] [Artun Akdoğan](https://github.com/artun-akdogan)
-- [ ] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
-- [ ] [Mustafa Berk Turgut](https://github.com/mberkturgut)
-- [ ] [Beyza İrem Urhan](https://github.com/iremmer)
+- [X] [Artun Akdoğan](https://github.com/artun-akdogan)
+- [X] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
+- [X] [Mustafa Berk Turgut](https://github.com/mberkturgut)
+- [X] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
 1. Discussing communication plan for Backend
@@ -24,7 +24,7 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1||||
+|1|Suggestions / insight & feedback on what database to use for the project will be asked to the TA|Berk|18.10.2022|
 |2||||
 |3||||
 

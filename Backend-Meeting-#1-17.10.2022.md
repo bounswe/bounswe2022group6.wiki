@@ -25,8 +25,8 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Suggestions / insight & feedback from prior years on what database to use for the project will be asked to the TA|Berk|18.10.2022|
-|2|Declaration/Initialization of Django framework|Artun|20.10.2022|
+|1|Suggestions / insight & feedback from prior years on what database to use for the project will be asked to the TA|<ul><li>[Mustafa Berk Turgut](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut)</li></ul>|18.10.2022|
+|2|Declaration/Initialization of Django framework|<ul><li>[Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)</li></ul>|20.10.2022|
 |3|Preparation for Backend development plan|Everyone|18.10.2022|
 
 

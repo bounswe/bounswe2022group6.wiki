@@ -20,13 +20,14 @@
 ## Discussion
 - We decided to have weekly meetings on every Thursday at 16:30, unless previously decided otherwise.
 - We decided to use Django framework for backend development.
+- We postponed development plan to decide with other groups.
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
 |1|Suggestions / insight & feedback from prior years on what database to use for the project will be asked to the TA|Berk|18.10.2022|
-|2||||
-|3||||
+|2|Decleration/Initialization of Django framework|Artun|20.10.2022|
+|3|Preparation for Backend development plan|Everyone|18.10.2022|
 
 
 

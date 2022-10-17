@@ -24,7 +24,7 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1|Suggestions / insight & feedback on what database to use for the project will be asked to the TA|Berk|18.10.2022|
+|1|Suggestions / insight & feedback from prior years on what database to use for the project will be asked to the TA|Berk|18.10.2022|
 |2||||
 |3||||
 

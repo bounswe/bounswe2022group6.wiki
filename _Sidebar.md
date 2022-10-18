@@ -20,7 +20,7 @@
 - [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
 # 💊 Medical Experience Sharing Platform
 - [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements)
-- [**User Scenarios & Mockups**](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups)
+- [User Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups)
    - [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)
    - [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot)
    - [Scenario #3: Reviewing a Post on the Forum](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)
@@ -29,7 +29,6 @@
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**
 - [Meeting #1 - 04.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
 - [Meeting #2 - 11.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)
-- [Meeting #3 - 18.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022)
 ## 📋 Meeting Notes 451 | Front-end Team
 ## 📋 Meeting Notes 451 | Back-end Team
 - [Backend Meeting #1 - 17.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022)

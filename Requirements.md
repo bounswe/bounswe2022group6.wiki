@@ -375,7 +375,7 @@
 
 * #### 1.2.2.3 Post Previews
 
-  * 1.2.2.3.1 A post preview shall consist of the title, #upvote, #comments, and the first 75 characters of the post as a brief.
+  * 1.2.2.3.1 A post preview shall consist of the authors username, age, the post title, post date #upvotes, #comments, and the first 75 characters of the post as a brief.
   * 1.2.2.3.2 A post preview shall act as a hyperlink to the post that it belongs to.
 
 ### 1.2.3 Chatbot

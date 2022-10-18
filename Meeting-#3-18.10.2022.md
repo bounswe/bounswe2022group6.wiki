@@ -24,6 +24,7 @@
 1. Going over the changes made to the requirements
     1. Finalizing hanging discussions
 2. Discussing initializing the project
+3. Discussing customized suggestions depending on the info gathered from the user
 
 ## Discussion
 

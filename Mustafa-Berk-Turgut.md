@@ -38,8 +38,9 @@ Please open the table below before clicking on the week that you want to look at
 ||Date|Action Type|Task|Duration|
 |---|---|---|---|---|
 |1|10.10|Wiki|Multiple revision & updates on the Wiki pages like home, sidebar, meeting template, communication plan etc. for transition to CmpE 451|0h30|
-|2|11.10|Organisational|Participated in the weekly meeting [#2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)|1h20|
-|3|15.10|Review| Studied 2 lecture slides on requirements from 352 and reviewed ~40 requirements specified in [this](https://github.com/bounswe/bounswe2022group6/issues/164) issue. |1h0|
+|2|11.10|Organisational |Participated in the weekly meeting [#2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022)|1h20|
+|3|11.10|Review |Reviewed [issue #159](https://github.com/bounswe/bounswe2022group6/issues/159) where our new team member Mert created his personal Wiki|0h15|
+|4|15.10|Review |Studied 2 lecture slides on requirements from 352 and reviewed ~40 requirements specified in [this](https://github.com/bounswe/bounswe2022group6/issues/164) issue. |1h0|
 
 ### 3 Oct - 9 Oct
 ||Date|Action Type|Task|Duration|

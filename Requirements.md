@@ -299,17 +299,13 @@
   
   * 1.1.3.1.2 Registered users shall be able to send media messages to each other.
 
-  * 1.1.3.1.3 Registered users shall be able to choose if they want to see the message sent to them.
+  * 1.1.3.1.3 Registered users shall be able to turn on/off their messaging feature.
 
-  * 1.1.3.1.4 Registered users shall be able to block another user.
+  * 1.1.3.1.4 Registered users shall be able to block/unblock another user.
   
-  * 1.1.3.1.5 Registered users shall be able to unblock a user that they blocked.
+  * 1.1.3.1.5 Registered users shall not be able to send a message to a user who blocked them.
   
-  * 1.1.3.1.6 Registered users shall not be able to send a message to a user who blocked them.
-  
-  * 1.1.3.1.7 Registered users shall not be able to send a message to a user who turned off their messaging feature.
-  
-  * 1.1.3.1.8 Registered users shall receive a prompt asking them if they want to receive the message sent if the sender is a user whom they have not messaged before.
+  * 1.1.3.1.6 Registered users shall not be able to send a message to a user who turned off their messaging feature.
 
 * #### 1.1.3.2 Reporting
 
@@ -337,13 +333,11 @@
 
 ### 1.2.1 Reputation System
 
-* 1.2.1.1 New accounts shall have 0 reputations.
+* 1.2.1.1 Upvotes a user's posts and comments get shall increase their account's reputation.
 
-* 1.2.1.2 Upvotes a user's posts and comments get shall increase their account's reputation.
+* 1.2.1.2 Downvotes a user's posts and comments get shall decrease their account's reputation.
 
-* 1.2.1.3 Downvotes a user's posts and comments get shall decrease their account's reputation.
-
-* 1.2.1.4 Accounts with a certain amount of negative reputation shall be deleted by the system automatically
+* 1.2.1.3 Accounts with a certain amount of negative reputation shall be deleted by the system automatically
 
 ### 1.2.2 Forum
 

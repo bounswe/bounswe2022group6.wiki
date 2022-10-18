@@ -28,6 +28,7 @@
 4. Asking the TA expectations for Milestone I Report
 
 ## Discussion
+- We expressed to the TA that we would like a document on the minimal functional expectations desired for the Milestone I 
 - For the database side the TA said using MySQL or MongoDB is fine.
 
 ## Action Items

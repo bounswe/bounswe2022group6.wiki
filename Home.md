@@ -1,7 +1,18 @@
 # CMPE352 451 2022   Group 6 Wiki
 
+## Brief
+Hi! Our project is a Medical Experience Exchange Forum. You can find more information under the relevant pages.
+
+💊 **Medical Experience Sharing Platform**
+- [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements)
+- [User Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups)
+   - [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)
+   - [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot)
+   - [Scenario #3: Reviewing a Post on the Forum](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)
+- [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
+
 ## Communication Plan
-We plan to communicate online or in face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
+We plan to communicate inn online & face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
 
 ## CmpE 451 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)
@@ -30,7 +41,7 @@ We plan to communicate online or in face-to-face meetings on specified dates. Mo
 * [Meeting #16](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2316-05.15.2022)
 * [Meeting #17](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2317---05.18.2022)
 
-## Researches
+## Research
 * [Repository Research](https://github.com/bounswe/bounswe2022group6/wiki/Repository-Research)
 * [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy)
 * [Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Chatbot)

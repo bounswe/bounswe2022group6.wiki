@@ -327,8 +327,6 @@
 
 * 1.1.4.2 Users shall be able to choose a predetermined answer to the follow-up questions of the chatbot.
 
-* 1.1.4.3 Users shall be able to acquire information from the chatbot depending on their answers to the questions asked by the chatbot.
-
 ## 1.2 System Requirements
 
 ### 1.2.1 Reputation System

@@ -29,5 +29,7 @@
 |2|Declaration/Initialization of Django framework|<ul><li>[Artun Akdoğan](https://github.com/bounswe/bounswe2022group6/wiki/Artun-Akdo%C4%9Fan)</li></ul>|20.10.2022|
 |3|Preparation for Backend development plan|Everyone|18.10.2022|
 
+## Update
+- 18.08: We discussed about the database with the TA and decided to use MySQL.
 
 

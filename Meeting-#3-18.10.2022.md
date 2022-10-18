@@ -25,8 +25,10 @@
     1. Finalizing hanging discussions
 2. Discussing initializing the project
 3. Discussing customized suggestions depending on the info gathered from the user
+4. Asking the TA expectations for Milestone I Report
 
 ## Discussion
+- For the database side the TA said using MySQL or MongoDB is fine.
 
 ## Action Items
 |#|Details|Responsible|Due Date|

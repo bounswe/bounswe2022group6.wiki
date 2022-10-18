@@ -1,17 +1,17 @@
 ## Currently (CmpE 451)
-|Communication Method |Frequency |Participants |Purpose |
+|Participants |Communication Method |Frequency |Purpose |
 |---|---|---|---|
-|Meeting face-to-face during PS hours |Weekly |All team members |General warm-ups, tracking weekly progress, holding meetings & assigning action items.|
-|WhatsApp |Always |All team members |Casual conversation, urgent communication, additional information about meetings.|
-|GitHub |Always |All team members |Documentation of the progress, controlling all issues, creation of projects. |
-|Discord|Weekly|Backend Group| Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
-|Discord|Weekly|Mobile Group| Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
+|All team members |Face-to-face Meetings during PS hours |Weekly |General warm-ups, tracking weekly progress, holding meetings & assigning action items.|
+|All team members | WhatsApp |Always |Casual conversation, urgent communication, additional information about meetings.|
+|All team members |GitHub |Always |Documentation of the progress, controlling all issues, creation of projects. |
+|Backend Group |Discord |Weekly |Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
+|Mobile Group |Discord |Weekly |Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
 
 ## Previously (CmpE 352)
-|Communication Method |Frequency |Participants |Purpose |
+|Participants |Communication Method |Frequency |Purpose |
 |---|---|---|---|
-|Google Meet |Every Wednesday during the PS (between 17.00-19.00) |All team members |Weekly discussions about new or existing issues, work distribution, analysis of previous progress and questions about various tasks.|
-|Face-to-face |When all team members are available |All team members |General warm-ups, tracking weekly progress.|
-|Slack |Always |All team members |Important spontaneous conversations, additional information about upcoming meetings.|
-|WhatsApp |Always |All team members |Casual conversation, urgent communication, additional information about meetings.|
-|GitHub |Always |All team members |Documentation of the progress, controlling all issues, creation of projects. |
+|All team members |Google Meet |Every Wednesday during the PS (between 17.00-19.00) |Weekly discussions about new or existing issues, work distribution, analysis of previous progress and questions about various tasks.|
+|All team members |Face-to-face |When all team members are available |General warm-ups, tracking weekly progress.|
+|All team members |Slack |Always |Important spontaneous conversations, additional information about upcoming meetings.|
+|All team members |Whatsapp |Always |Casual conversation, urgent communication, additional information about meetings.|
+|All team members |Github |Always |Documentation of the progress, controlling all issues, creation of projects. |

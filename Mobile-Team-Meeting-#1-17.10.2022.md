@@ -22,7 +22,7 @@
 |---|---|---|---|
 |1|Research about communication platforms and bring the results to face to face meeting|Alp Eren Inceoğlu|18.10.2022|
 |2|Reviewing the use cases related to mobile and bring the results to face to face meeting|Aral Dörtoğul|18.10.2022|
-|3|Research about developoment platforms and tools for mobile application and bring the results to face to face meeting|Yasir Dikbas|18.10.2022|
+|3|Research about develpoment platforms and tools for mobile application and bring the results to face to face meeting|Yasir Dikbas|18.10.2022|
 |4|General research about mobile development, brain storming|Everyone|18.10.2022|
 
 

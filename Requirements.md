@@ -191,11 +191,13 @@
 	
     * 1.1.2.2.2.5 Registered users shall be able to add media to their posts.
 
-    * 1.1.2.2.2.6 Registered users shall be able to mark / unmark their posts as NSFW and blur / unblur the attached media.
+    * 1.1.2.2.2.6 Registered users shall be able to mark their SFW posts as NSFW and blur the attached media.
 
-    * 1.1.2.2.2.7 Registered users shall be able to mention / unmention other registered users in the description of their posts.
+    * 1.1.2.2.2.7 Registered users shall be able to unmark their NSFW posts as SFW and unblur the attached media.
 
+    * 1.1.2.2.2.8 Registered users shall be able to mention other registered users in the description of their posts.
 
+    * 1.1.2.2.2.9 Registered users shall be able to unmention other mentioned registered users in the description of their posts.
 
   * ##### 1.1.2.2.3 Deleting a Post
   

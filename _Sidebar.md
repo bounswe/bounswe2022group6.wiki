@@ -38,6 +38,7 @@
 ## 📋 Meeting Notes 451 | Back-end Team
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template-%7C-Backend)
 - [Backend Meeting #1 - 17.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022)
+- [Backend Meeting #2 - 20.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%232---20.10.2022)
 ## 📋 Meeting Notes 451 | Mobile Team
 - [Mobile Meeting #1 - 17.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022)
 # 📋 Meeting Notes 352

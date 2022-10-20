@@ -1,9 +1,9 @@
 ## Meeting Details
 📆  Date: 20.10.2022
 
-⌛   Duration: 17.16 - 18.54
+⌛   Duration: 17.16 - 19.00
 
-📍  Location/Platform: Discord
+📍  Location/Platform: Zoom
 
 ## Participants
 - [x] [Artun Akdoğan](https://github.com/artun-akdogan)

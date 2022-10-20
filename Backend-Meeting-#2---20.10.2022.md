@@ -15,13 +15,21 @@
 Planning the backend team tasks for the Milestone I
 
 ## Discussion
-- We made sure that Docker desktop is installed and works properly for all members 
+- We made sure that each of the following is installed and works properly for all members:
+- Docker desktop
+-- 
+
+- We decided to implement the backend functionalities of the following for the Milestone I:
+- Create account
+- Login
+- Logout
+- Delete account 
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1||||
-|2||||
+|1|Making sure that our environments work properly|Everyone|22.10|
+|2|Finding, reading & sharing resources about how account management is handled in Django|Everyone|22.10|
 |3||||
 
 

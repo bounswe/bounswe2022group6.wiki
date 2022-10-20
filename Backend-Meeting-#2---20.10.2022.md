@@ -24,6 +24,7 @@ Planning the backend team tasks for the Milestone I
   - Logout
   - Edit account (Except 1.1.1.2.7: Doctor verification)
   - Delete account 
+- We decided to continue with a 2nd meeting this week on Sunday, after the following action items are completed.
 
 ## Action Items
 |#|Details|Responsible|Due Date|

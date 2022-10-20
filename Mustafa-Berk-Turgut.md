@@ -33,6 +33,8 @@ Please open the table below before clicking on the week that you want to look at
 |---|---|---|---|---|
 |1|17.10|Organisational|Participated in the [back-end meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022)|0h20|
 |2|17.10|Wiki|Added sections for meeting notes of each subteam in both [sidebar](https://github.com/bounswe/bounswe2022group6/wiki/_Sidebar) and [Wiki home page](https://github.com/bounswe/bounswe2022group6/wiki)|0h10|
+|3|20.10|Installation|Set up my environment for the back-end tasks. That includes dealing with port errors in docker desktop|0h30|
+|4|20.10|Organizational|Participated in and took the meeting notes of [backend meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%232---20.10.2022) |1h45|
 
 ### 10 Oct - 16 Oct
 ||Date|Action Type|Task|Duration|

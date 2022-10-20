@@ -18,10 +18,11 @@ Planning the backend team tasks for the Milestone I
 - We made sure that each of the following is installed and works properly for all members:
   - Docker desktop
   - Github repo
-- We decided to implement the backend functionalities of the following for the Milestone I:
+- We decided to implement the following backend functionalities from the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) for the Milestone I:
   - Create account
   - Login
   - Logout
+  - Edit account (Except 1.1.1.2.7: Doctor verification)
   - Delete account 
 
 ## Action Items

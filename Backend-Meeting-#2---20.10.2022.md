@@ -16,14 +16,13 @@ Planning the backend team tasks for the Milestone I
 
 ## Discussion
 - We made sure that each of the following is installed and works properly for all members:
-- Docker desktop
--- 
-
+  - Docker desktop
+  - Github repo
 - We decided to implement the backend functionalities of the following for the Milestone I:
-- Create account
-- Login
-- Logout
-- Delete account 
+  - Create account
+  - Login
+  - Logout
+  - Delete account 
 
 ## Action Items
 |#|Details|Responsible|Due Date|

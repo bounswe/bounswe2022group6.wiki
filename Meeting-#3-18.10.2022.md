@@ -1,23 +1,23 @@
 ## Meeting Details
 📆  Date: 18.10.2022
 
-⌛   Duration: 15.00 - hh.mm
+⌛   Duration: 15.00 - 16.00
 
 📍  Location/Platform: BM A4
 
 ## Participants
-- [ ] [Artun Akdoğan](https://github.com/artun-akdogan)
-- [ ] [Hakan Balık](https://github.com/LehabuL)
-- [ ] [Ali Kaan Biber](https://github.com/Aliqaan)
-- [ ] [Yasir Dikbaş](https://github.com/yasirdikbas)
-- [ ] [Aral Dörtoğul](https://github.com/araldortogul)
+- [x] [Artun Akdoğan](https://github.com/artun-akdogan)
+- [x] [Hakan Balık](https://github.com/LehabuL)
+- [x] [Ali Kaan Biber](https://github.com/Aliqaan)
+- [x] [Yasir Dikbaş](https://github.com/yasirdikbas)
+- [x] [Aral Dörtoğul](https://github.com/araldortogul)
 - [ ] [Ihsan Mert Atalay](https://github.com/ihsanmertatalay)
-- [ ] [Alp Eren İnceoğlu](https://github.com/aeren)
-- [ ] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
-- [ ] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
-- [ ] [Berfin Şimşek](https://github.com/berfinsimsekk)
-- [ ] [Mustafa Berk Turgut](https://github.com/mberkturgut)
-- [ ] [Beyza İrem Urhan](https://github.com/iremmer)
+- [x] [Alp Eren İnceoğlu](https://github.com/aeren)
+- [x] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
+- [x] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
+- [x] [Berfin Şimşek](https://github.com/berfinsimsekk)
+- [x] [Mustafa Berk Turgut](https://github.com/mberkturgut)
+- [x] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
 

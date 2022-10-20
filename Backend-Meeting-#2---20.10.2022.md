@@ -1,7 +1,7 @@
 ## Meeting Details
 📆  Date: 20.10.2022
 
-⌛   Duration: 15.10 - hh:mm
+⌛   Duration: 17.16 - 18.54
 
 📍  Location/Platform: Discord
 

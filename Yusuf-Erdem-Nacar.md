@@ -11,6 +11,36 @@ A few of my hobbies are origami and drawing and I love cinematography.
 - yusuferdem.n@gmail.com
 # 📆 Weekly Effort Tracking
 
+</details>
+
+<details open>
+<summary><h2>CmpE 451</h2></summary>
+
+* ### [WEEK #1](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar/#week-1-3)
+* ### [WEEK #2](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar/#week-2-3)
+* ### [WEEK #3](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar/#week-3-3)
+
+## WEEK #1
+|Task|Type of Work|Duration|
+|---|---|---|
+|Attending [meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Communication | 1 hour 45 minutes |
+|Creating an issue for the review of the wiki | Issue Related | 5 minutes |
+
+## WEEK #2
+|Task|Type of Work|Duration|
+|---|---|---|
+| Attending [meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Communication | 1 hour 20 minutes |
+| Taking the meeting notes | Documentation | 1 hour 20 minutes |
+| Uploading the meeting notes to the wiki | Documentation | 15 minutes |
+| Attending [backend meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022) to create the [backend communication plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan#currently-cmpe-451) | Communication | 20 minutes |
+
+## WEEK #3
+|Task|Type of Work|Duration|
+|---|---|---|
+| Attending [meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) | Communication | 1 hour |
+| Attending [backend meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%232---20.10.2022) to initialize the backend project | Communication | 1 hour 45 minutes |
+| Setting up the development environment | Development | 1 hour 25 minutes |
+
 <details>
 <summary><h2>CmpE 352</h2></summary>
 
@@ -168,24 +198,3 @@ A few of my hobbies are origami and drawing and I love cinematography.
 | Added a detailed list of my work to the Milestone 2 Group Report under the Summary of Work Done by Each Member title | Documentation | 1 hour 40 minutes|
 | Created API documentation for the advice app | Development | 5 hours 35 minutes |
 | Prepared Indiviudal M1 Report | Documentation | 6 hours 25 minutes |
-
-</details>
-
-<details open>
-<summary><h2>CmpE 451</h2></summary>
-
-* ### [WEEK #1](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar/#week-1-3)
-* ### [WEEK #2](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar/#week-2-3)
-
-## WEEK #1
-|Task|Type of Work|Duration|
-|---|---|---|
-|Attending [meeting 1]() | Communication | 1 hour 45 minutes |
-|Creating an issue for the review of the wiki | Issue Related | 5 minutes |
-
-## WEEK #2
-|Task|Type of Work|Duration|
-|---|---|---|
-| Attending [meeting 2]() | Communication | 1 hour 20 minutes |
-| Taking the meeting notes | Documentation | 1 hour 20 minutes |
-| Uploading the meeting notes to the wiki | Documentation | xx |

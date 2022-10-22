@@ -3,8 +3,8 @@
 |---|---|---|---|
 |All team members |Face-to-face Meetings during PS hours |Weekly |General warm-ups, tracking weekly progress, holding meetings & assigning action items.|
 |All team members | WhatsApp |Always |Casual conversation, urgent communication, additional information about meetings.|
-|All team members |GitHub |Always |Documentation of the progress, controlling all issues, creation of projects. |
-|Frontend Group|? |? |? |
+|All team members |GitHub |Weekly|Documentation of the progress, controlling all issues, creation of projects. |
+|Frontend Group|Google Meet |Weekly |Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
 |Backend Group |Discord |Weekly |Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
 |Mobile Group |Discord |Weekly |Weekly discussions about new or existing issues on backend progress, work distribution, and questions about various tasks.|
 

@@ -28,10 +28,17 @@
 4. Asking the TA expectations for the Milestone I Report
 
 ## Discussion
-- We expressed to the TA that we would like a document on the minimal functional expectations desired for the Milestone I 
+- We expressed to the TA that we would like a document on the minimal functional expectations desired for the Milestone I.
+- We got the information from the TA that javascript was available to use as well. 
 - For the database side the TA said using MySQL or MongoDB is fine.
+- We went over the updated requirements as they were assigned during [Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022).
 - We discussed removing the phone number options from the sign-up and login functionalities.
-  - We decided to remove it.
+  - We decided to remove it. 
+- Towards the end of the meeting we planned on implementing the following functionalities as the first step:
+  - Register
+  - Login
+  - Home Page
+  - Error Pages
 
 ## Action Items
 |#|Details|Responsible|Due Date|

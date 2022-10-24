@@ -34,9 +34,10 @@
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1||||
-|2||||
-|3||||
-
+|1|Initialize Backend workspace|Backend Team|24.10.2022|
+|2|Initialize Frontend workspace|Frontend Team|24.10.2022|
+|3|Initialize Mobile workspace|Mobile Team|24.10.2022|
+|4|Remove phone number registration option|* [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)|24.10.2022|
+|5|Remove phone number login option|* [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)|24.10.2022|
 
 

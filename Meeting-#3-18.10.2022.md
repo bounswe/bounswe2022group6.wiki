@@ -25,11 +25,13 @@
     1. Finalizing hanging discussions
 2. Discussing initializing the project
 3. Discussing customized suggestions depending on the info gathered from the user
-4. Asking the TA expectations for Milestone I Report
+4. Asking the TA expectations for the Milestone I Report
 
 ## Discussion
 - We expressed to the TA that we would like a document on the minimal functional expectations desired for the Milestone I 
 - For the database side the TA said using MySQL or MongoDB is fine.
+- We discussed removing the phone number options from the sign-up and login functionalities.
+  - We decided to remove it.
 
 ## Action Items
 |#|Details|Responsible|Due Date|
@@ -37,7 +39,7 @@
 |1|Initialize Backend workspace|Backend Team|24.10.2022|
 |2|Initialize Frontend workspace|Frontend Team|24.10.2022|
 |3|Initialize Mobile workspace|Mobile Team|24.10.2022|
-|4|Remove phone number registration option|* [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)|24.10.2022|
-|5|Remove phone number login option|* [Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)|24.10.2022|
+|4|Remove phone number registration option from the requirements|[Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)|24.10.2022|
+|5|Remove phone number login option from the requirements|[Yusuf Erdem Nacar](https://github.com/bounswe/bounswe2022group6/wiki/Yusuf-Erdem-Nacar)|24.10.2022|
 
 

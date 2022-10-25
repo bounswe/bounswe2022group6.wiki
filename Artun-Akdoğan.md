@@ -199,12 +199,36 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1| Attended Meeting 2 | Meeting| 80 minutes |
+|1| Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting| 80 minutes |
 |2| Updated personal Wiki page for CmpE451 [#160](https://github.com/bounswe/bounswe2022group6/issues/160) | Documentation | 35 minutes |
 |3| Reviewed requirement items under [1.1.1.1](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1111-creating-an-account), [1.1.1.2](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1112-adding-information-to-a-account), [1.1.1.3](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1113-editing-the-information-in-an-account), [1.1.1.4](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1114-removing-information-from-an-account), [1.1.1.5](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1115-deleting-an-account), and [1.1.1.6](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1116-logging-inlogging-out) sections [#167](https://github.com/bounswe/bounswe2022group6/issues/167) | Documentation | 120 minutes |
 |4| Attended [Backend Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022)| Meeting| 19 minutes|
 |5| Created [Backend Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022) template, updated meeting agenda, reviewed and updated meeting notes, updated Home Wiki page and Sidebar to include this meeting [#169](https://github.com/bounswe/bounswe2022group6/issues/169) | Documentation | 50 minutes |
 |6| Updated [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page for Backend Group, created Discord server, appointed the first meeting [#166](https://github.com/bounswe/bounswe2022group6/issues/166)| Documentation / Communication | 60 minutes|
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) | Meeting| 60 minutes |
+|2| Initialized the folder structure of the project Groups | Development| 10 minutes |
+|3| Initialized Backend Group's workspace with Django, MySQL, and Docker [#174](https://github.com/bounswe/bounswe2022group6/issues/174)| Development| 240 minutes |
+|4| Refactor folder structure of Backend group for better reference [#178](https://github.com/bounswe/bounswe2022group6/issues/178), [#180](https://github.com/bounswe/bounswe2022group6/pull/180) | Development| 60 minutes |
+|5| Inplemented user registration REST API, and required models [#181](https://github.com/bounswe/bounswe2022group6/issues/181) | Development| 330 minutes |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) | Meeting| 60 minutes |
 
 </details>
 </details>

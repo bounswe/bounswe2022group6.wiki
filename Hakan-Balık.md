@@ -258,7 +258,8 @@ It was spring break so I did not do much during this week.
 |7|Created the base pages for frontend which are: Landing, Login and Home.|Coding|5 hours|[#193](https://github.com/bounswe/bounswe2022group6/issues/193) PR: [#194](https://github.com/bounswe/bounswe2022group6/pull/194)|
 |8|Reviewed and made changes to the pull request for register & profile pages.|Review & Coding|2 hours|[#196](https://github.com/bounswe/bounswe2022group6/issues/196) PR: [#199](https://github.com/bounswe/bounswe2022group6/pull/199)|
 |9|Reviewed Homepage design pull request.|Review|30 minutes|[#202](https://github.com/bounswe/bounswe2022group6/issues/202) PR: [#205](https://github.com/bounswe/bounswe2022group6/pull/205)|
-|10|Updated my personal efforts.|Documentation|90 minutes|-|
+|10|Found closed issues with "Status: In Progress" tag and switched them to "Status: Completed".|Documentation|15 minutes|-|
+|11|Updated my personal efforts.|Documentation|90 minutes|-|
 
 </details>
 

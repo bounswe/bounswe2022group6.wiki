@@ -55,23 +55,21 @@
 
 * #### 1.1.1.1 Creating an Account
 
-  * 1.1.1.1.1 Unregistered users shall be able to create an account by providing a unique username, a password, a unique email address or a unique phone number, gender and their birth date.
+  * 1.1.1.1.1 Unregistered users shall be able to create an account by providing a unique username, a password, a unique email address, gender, and birth date.
 
 * #### 1.1.1.2 Adding Information to a Account
 
-  * 1.1.1.2.1 Registered users shall be able to add an email address to their account if the account was created using only a phone number.
+  * 1.1.1.2.1 Registered users shall be able to add a phone number to their account.
 
-  * 1.1.1.2.2 Registered users shall be able to add a phone number to their account if the account was created using only an email address.
+  * 1.1.1.2.2 Registered users shall be able to add their first name to their account.
 
-  * 1.1.1.2.3 Registered users shall be able to add their first name to their account.
+  * 1.1.1.2.3 Registered users shall be able to add a last name to their account.
 
-  * 1.1.1.2.4 Registered users shall be able to add a last name to their account.
+  * 1.1.1.2.4 Registered users shall be able to add a profession to their account.
 
-  * 1.1.1.2.5 Registered users shall be able to add a profession to their account.
+  * 1.1.1.2.5 Registered users shall be able to add a location to their account.
 
-  * 1.1.1.2.6 Registered users shall be able to add a location to their account.
-
-  * 1.1.1.2.7 Registered users shall be able to update their account as a doctor account via [doctor verification](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1117-doctor-verification).
+  * 1.1.1.2.6 Registered users shall be able to update their account as a doctor account via [doctor verification](https://github.com/bounswe/bounswe2022group6/wiki/D2:-Requirements#1117-doctor-verification).
 
 * #### 1.1.1.3 Editing the Information in an Account
 

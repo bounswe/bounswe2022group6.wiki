@@ -33,7 +33,7 @@ Planning the frontend team tasks for Milestone 1
 |4|Register page | [Berfin Şimşek](https://github.com/berfinsimsekk)|27.10.2022|
 |5|Profile page|[Berfin Şimşek](https://github.com/berfinsimsekk)|27.10.2022|
 |6|Home page design|[Ihsan Mert Atalay](https://github.com/ihsanmertatalay)|27.10.2022|
-|7|Register page endpoint connection|[Ali Kaan Biber](https://github.com/Aliqaan)|27.10.2022|
+|7|Register page endpoint connection|[Ali Kaan Biber](https://github.com/Aliqaan)|28.10.2022|
 
 
 

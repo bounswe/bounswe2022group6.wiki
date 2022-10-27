@@ -6,31 +6,43 @@
 📍  Location/Platform: BM A4
 
 ## Participants
-- [ ] [Artun Akdoğan](https://github.com/artun-akdogan)
-- [ ] [Hakan Balık](https://github.com/LehabuL)
-- [ ] [Ali Kaan Biber](https://github.com/Aliqaan)
+- [x] [Artun Akdoğan](https://github.com/artun-akdogan)
+- [x] [Hakan Balık](https://github.com/LehabuL)
+- [x] [Ali Kaan Biber](https://github.com/Aliqaan)
 - [ ] [Yasir Dikbaş](https://github.com/yasirdikbas)
-- [ ] [Aral Dörtoğul](https://github.com/araldortogul)
-- [ ] [Ihsan Mert Atalay](https://github.com/ihsanmertatalay)
-- [ ] [Alp Eren İnceoğlu](https://github.com/aeren)
-- [ ] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
-- [ ] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
-- [ ] [Berfin Şimşek](https://github.com/berfinsimsekk)
-- [ ] [Mustafa Berk Turgut](https://github.com/mberkturgut)
-- [ ] [Beyza İrem Urhan](https://github.com/iremmer)
+- [x] [Aral Dörtoğul](https://github.com/araldortogul)
+- [x] [Ihsan Mert Atalay](https://github.com/ihsanmertatalay)
+- [x] [Alp Eren İnceoğlu](https://github.com/aeren)
+- [x] [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar)
+- [x] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
+- [x] [Berfin Şimşek](https://github.com/berfinsimsekk)
+- [x] [Mustafa Berk Turgut](https://github.com/mberkturgut)
+- [x] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-- Getting rid of requirements for removed functionalities:
-  - Requirements related to phone number registration
+- Getting rid of requirements for removed functionalities
+  - registration related to phone number requirements
+- Discuss how we will put together the backend, frontend, and mobile components
 
 ## Discussion
+
+* Discussed project name, icon, and color palette
+  * We created a poll for the project name and decided on a color palette
+  * We left the icon for later
+* Discussed creating a pull request and commit message template
+* Discussed branch naming convention
+  * The branches should be named with the component name, feature or bugfix, and the name of the feature of the bug.
+    * Example: Backend/Feature/Login
+* Discussed deliverables
+  * New project plan and scenarios are needed.
+* Decided on getting rid of phone number registration
 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
-|1||||
-|2||||
-|3||||
+|1| Creating a new project plan for milestone 1|[Berfin Şimşek](https://github.com/berfinsimsekk) & [Aral Dörtoğul](https://github.com/araldortogul)| 01.11.2022 |
+|2| Creating new scenarios for milestone 1 |[Beyza İrem Urhan](https://github.com/iremmer)| 01.11.2022 |
+|3| Removing phone number registration items from requirements | [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar) | 25.01.2022 |
 
 
 

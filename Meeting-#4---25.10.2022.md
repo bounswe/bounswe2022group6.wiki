@@ -36,6 +36,8 @@
 * Discussed deliverables
   * New project plan and scenarios are needed.
 * Decided on getting rid of phone number registration
+* Discussed how we should put together the components
+  * Decided having a meeting for it this Thursday evening (27.11.2022)
 
 ## Action Items
 |#|Details|Responsible|Due Date|

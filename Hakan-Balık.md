@@ -1,6 +1,6 @@
 # About Me
 
-Hi, this is Hakan. I am a senior Computer Engineering and a double major for Math student at Boğaziçi University. I had prior experience as Computer Vision intern & Software Integration intern and I am currently freelancing as a Jr. EIR. 
+Hi, this is Hakan. I am a senior Computer Engineering and a double major for Math student at Boğaziçi University. I had prior experience as Computer Vision intern & Software Integration intern and I am currently working part time as a Medium EIR. 
 
 I like cooking, playing video games and watching anime when I have the chance.
 
@@ -216,9 +216,48 @@ It was spring break so I did not do much during this week.
 
 ||Task|Type of Work|Duration|ID|
 |---|---|---|---|---|
-|1|TBA.|TBA|TBA|-|
-|1|TBA.|TBA|TBA|-|
+|1|Reviewed the lecture notes of the previous semester.|Research|2 hours|-|
+|2|Attended [Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) where we had the chance to meet group members face to face and split into subgroups.|Meeting|1 hour|-|
+|3|Reviewing [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) to remember.|Review|1 hour|-|
 
+</details>
+
+<details>
+<summary><b> Week 2</b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended [Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) where we met with our new customer and split the work for reviewing [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) in a better manner.|Meeting|80 minutes|[#162](https://github.com/bounswe/bounswe2022group6/issues/162)|
+|2|Reviewed my [personal Wiki page](https://github.com/bounswe/bounswe2022group6/wiki/Hakan-Bal%C4%B1k).|Review|30 minutes|[#160](https://github.com/bounswe/bounswe2022group6/issues/160)|
+|3|Checked the previous years' github pages to get an insight.|Research|2 hours|-|
+</details>
+
+<details>
+<summary><b> Week 3</b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) where we went over the changes made to the [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements) and decided on which functionalities will occur in our project for Milestone 1.|Meeting|1 hour|[#182](https://github.com/bounswe/bounswe2022group6/issues/182)|
+|2|Introduced the customer to the project.|Meeting|40 minutes|[#170](https://github.com/bounswe/bounswe2022group6/issues/170)|
+|3|Reviewed Requirements between 1.1.1.7-1.1.2.2.4 and made some changes.|Enhancement|1 hour|[#163](https://github.com/bounswe/bounswe2022group6/issues/163)|
+|4|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022/) where we decided on the [communication plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) and the technology.|Meeting|45 minutes|[#183](https://github.com/bounswe/bounswe2022group6/issues/183), [#166](https://github.com/bounswe/bounswe2022group6/issues/166)|
+|5|Researched about Reactjs projects and did some practices.|Research|3 hours|-|
+</details>
+
+<details>
+<summary><b> Week 4</b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) where we shared our overall progress with each other and planned forward.|Meeting|2 hours|-|
+|2|Attended [Frontend Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022) where we shared our progress and split the work.|Meeting|45 minutes|[#195](https://github.com/bounswe/bounswe2022group6/issues/195)|
+|3|Reviewed the [Meeting Notes](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022).|Review|15 minutes|[#195](https://github.com/bounswe/bounswe2022group6/issues/195)|
+|4|Created the initial version of frontend.|Coding|30 minutes|[#184](https://github.com/bounswe/bounswe2022group6/issues/184) PR: [#192](https://github.com/bounswe/bounswe2022group6/pull/192)|
+|5|Created a poll and a google sheet file to determine the project name.|Voting|2 hours|[#185](https://github.com/bounswe/bounswe2022group6/issues/185)|
+|6|During the [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) decided on the color palette to be used.|Voting|30 minutes|[#185](https://github.com/bounswe/bounswe2022group6/issues/185)|
+|7|Created the base pages for frontend which are: Landing, Login and Home.|Coding|5 hours|[#193](https://github.com/bounswe/bounswe2022group6/issues/193) PR: [#194](https://github.com/bounswe/bounswe2022group6/pull/194)|
+|8|Reviewed and made changes to the pull request for register & profile pages.|Review & Coding|2 hours|[#196](https://github.com/bounswe/bounswe2022group6/issues/196) PR: [#199](https://github.com/bounswe/bounswe2022group6/pull/199)|
+|9|Updated my personal efforts.|Documentation|90 minutes|-|
 </details>
 
 </details>

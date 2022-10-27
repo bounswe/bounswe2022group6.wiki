@@ -1,9 +1,9 @@
 ## Meeting Details
 📆  Date: 25.10.2022
 
-⌛   Duration: hh.mm -hh.mm
+⌛   Duration: 15.00 - 16.45
 
-📍  Location/Platform: BM A4
+📍  Location/Platform: Zoom
 
 ## Participants
 - [x] [Artun Akdoğan](https://github.com/artun-akdogan)

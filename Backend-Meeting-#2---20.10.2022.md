@@ -31,7 +31,6 @@ Planning the backend team tasks for the Milestone I
 |---|---|---|---|
 |1|Making sure that our environments work properly|Everyone|22.10|
 |2|Finding, reading & sharing resources about how account management is handled in Django|Everyone|22.10|
-|3||||
 
 
 

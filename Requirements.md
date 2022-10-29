@@ -57,7 +57,7 @@
 
   * 1.1.1.1.1 Unregistered users shall be able to create an account by providing a unique username, a password, a unique email address, gender, and birth date.
 
-* #### 1.1.1.2 Adding Information to a Account
+* #### 1.1.1.2 Adding Information to an Account
 
   * 1.1.1.2.1 Registered users shall be able to add a phone number to their account.
 

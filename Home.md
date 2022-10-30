@@ -12,7 +12,7 @@ Hi! Our project is a Medical Experience Exchange Forum. You can find more inform
 - [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
 
 ## Communication Plan
-We plan to communicate inn online & face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
+We plan to communicate in online & face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.
 
 ## CmpE 451 Meeting Notes 
 * [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)

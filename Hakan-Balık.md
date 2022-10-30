@@ -260,7 +260,9 @@ It was spring break so I did not do much during this week.
 |9|Reviewed Homepage design pull request.|Review|30 minutes|[#202](https://github.com/bounswe/bounswe2022group6/issues/202) PR: [#205](https://github.com/bounswe/bounswe2022group6/pull/205)|
 |10|Found closed issues with "Status: In Progress" tag and switched them to "Status: Completed".|Documentation|15 minutes|-|
 |11|Reviewed and merged Implementing Sign-Up Functionality Backend Integration which was the first frontend/backend integration.|Review|2 hours|[#198](https://github.com/bounswe/bounswe2022group6/issues/198) PR: [#216](https://github.com/bounswe/bounswe2022group6/pull/216)|
-|12|Updated my personal efforts.|Documentation|100 minutes|-|
+|12|Reviewed API documentation for Login feature of backend team.|Review|30 minutes|[#213](https://github.com/bounswe/bounswe2022group6/issues/213)|
+|13|Implemented register functionality backend integration. |Coding|2 hours|[#224](https://github.com/bounswe/bounswe2022group6/issues/224) PR: [#226](https://github.com/bounswe/bounswe2022group6/pull/226)|
+|14|Updated my personal efforts.|Documentation|100 minutes|-|
 
 </details>
 

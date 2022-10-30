@@ -178,6 +178,22 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 |4|Made some research about ReactJS and watched some videos to get familiar with it|Research|150 min|
 </details>
 
+<summary><b> Week 4</b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022)|Meeting|120 min|
+|2|Attended [Frontend Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022)|Meeting|45 min|
+|3|Taking the meeting notes|Documentation|45 min|
+|4|Uploading the meeting notes for [Frontend Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022) to wiki |Documentation|10 min|
+|5|Reviewed API documentation for Sign-up feature of backend team.|Research|20 minutes|
+|6|Implemented the first api integration to backend with register functionality [Issue](https://github.com/bounswe/bounswe2022group6/issues/198), [PR](https://github.com/bounswe/bounswe2022group6/pull/216) |Development|330 min|
+|7|Solved the CORS error encountered of the api integration development. [Issue](https://github.com/bounswe/bounswe2022group6/issues/214), [PR](https://github.com/bounswe/bounswe2022group6/pull/215) |Development|60 min|
+|8|Reviewed and merged Login functionality api integration. [Issue](https://github.com/bounswe/bounswe2022group6/issues/224), [PR](https://github.com/bounswe/bounswe2022group6/pull/226)|Review|30 minutes|
+|9|Updated my personal efforts.|Documentation|30 minutes|
+
+</details>
+
 </details>
 
 

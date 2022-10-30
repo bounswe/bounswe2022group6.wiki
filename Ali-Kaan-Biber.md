@@ -152,7 +152,7 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 
 ||Task|Type|Duration|
 |-|-----|---|---|
-|1| Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting| 105 minutes |
+|1| Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting| 105 min |
 
 </details>
 
@@ -162,10 +162,22 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 
 ||Task|Type|Duration|
 |-|-----|---|---|
-|1| Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting| 80 minutes |
-|2| Updated personal Wiki page for CmpE451 | Documentation | 20 minutes |
+|1| Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting| 80 min |
+|2| Updated personal Wiki page for CmpE451 | Documentation | 20 min |
 
 </details>
+
+<details>
+<summary><b> Week 3</b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) |Meeting|60 min|
+|2|Introduced the customer to the project.|Meeting|40 min|
+|3|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022/) in which [communication plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) and the technology was decided|Meeting|45 min|
+|4|Made some research about ReactJS and watched some videos to get familiar with it|Research|150 min|
+</details>
+
 </details>
 
 

@@ -45,6 +45,8 @@
 |1| Creating a new project plan for milestone 1|[Berfin Şimşek](https://github.com/berfinsimsekk) & [Aral Dörtoğul](https://github.com/araldortogul)| 01.11.2022 |
 |2| Creating new scenarios for milestone 1 |[Beyza İrem Urhan](https://github.com/iremmer)| 01.11.2022 |
 |3| Removing phone number registration items from requirements | [Yusuf Erdem Nacar](https://github.com/yusuferdemnacar) | 25.01.2022 |
+|4| Creating a pull request template | [Berk Turgut](https://github.com/bounswe/bounswe2022group6/wiki/Mustafa-Berk-Turgut) | 7.11.2022 |
+
 
 
 

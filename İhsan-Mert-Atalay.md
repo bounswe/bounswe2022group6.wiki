@@ -17,6 +17,15 @@ Hey, My name is İhsan Mert Atalay and I am student at computer engineering stud
 <details open>
 <summary><b>Weekly Work Effort <b></summary>
 
+### 24 Oct - 30 Oct
+||Action Type|Task|Duration|
+|---|---|---|---|
+|1|Meeting| Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) planned what we will do with complete team|2h|
+|2|Frontend Coding|Editing Home Page|2h|
+|3|Git| Using Git Tools and preventing conflict |30m|
+|4|Meeting| Attending Frontend Meeting 2 Spliting Work|0h45|
+
+
 
 ### 10 Oct - 16 Oct
 ||Date|Action Type|Task|Duration|

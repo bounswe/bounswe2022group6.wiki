@@ -24,8 +24,8 @@ Hey, My name is İhsan Mert Atalay and I am student at computer engineering stud
 |2|Frontend Coding|Editing Home Page|2h|
 |3|Git| Using Git Tools and preventing conflict |30m|
 |4|Meeting| Attending Frontend Meeting 2 Spliting Work|0h45|
-
-
+|5|Meeting| Attending Group meeting after milstone|0h30|
+|6|Editing| Make cahnges at the Homepage According to meeting|0h45|
 
 ### 10 Oct - 16 Oct
 ||Date|Action Type|Task|Duration|

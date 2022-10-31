@@ -14,32 +14,30 @@ I'm a senior computer engineering student at Boğaziçi University. I like to da
 - [LinkedIn](https://www.linkedin.com/in/iremurhan/)
 - beyzairemurhan@hotmail.com
 
-## Weekly Personal Efforts
+## CMPE451 Weekly Personal Efforts
 
-<details>
-<summary><b>Week 1 </b></summary>
+## WEEK #1
+|Task|Type of Work|Duration|
+|---|---|---|
+| Attending [meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting | 1 hour and 45 minutes |
+| Updating the personal wiki page [#160](https://github.com/bounswe/bounswe2022group6/issues/160)| Documentation | 10 minutes |
 
-||Task|Type of Work|Duration|
-|---|---|---|---|
-|1|Attending the [first meeting](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-%231)|Meeting|1 hour|
-|2|Revising markdown language|Research|30 minutes|
-|3|Learning the basics of Github|Practice|30 minutes|
-|4|Creating the personal wiki page |Documentation|25 minutes|
-|5|Researching some repositories and wiki pages |Research|3 hours|
-|6|Creating and editing group home page  |Documentation|1 hour |
-|7|Creating issue [#14](https://github.com/bounswe/bounswe2022group6/issues/14)|Documentation|-|
-</details>
+## WEEK #2
+|Task|Type of Work|Duration|
+|---|---|---|
+| Attending [meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting | 1 hour 20 minutes |
+| Reviewing the requirements of ["Voting Post" and "Interactions Between Users and the Comments"](https://github.com/bounswe/bounswe2022group6/issues/165) | Documentation | 15 Minutes |
+| Attending [backend meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%231-17.10.2022) to create the [backend communication plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan#currently-cmpe-451) | Meeting | 20 minutes |
 
-<details>
-<summary><b>Week 2 </b></summary>
+## WEEK #3
+|Task|Type of Work|Duration|
+|---|---|---|
+| Attending [meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) | Meeting | 1 hour |
+| Attending [backend meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%232---20.10.2022) and initialize the backend project | Meeting | 1 hour 45 minutes |
+| Setting up the development environment | Development | 1 hour 25 minutes |
 
-||Task|Type of Work|Duration|
-|---|---|---|---|
-|1|Attending [Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232---03.07.2022)|Meeting|35 minutes|
-|2|Investigating previous years' Requirements pages.|Research|30 minutes|
-|3|Attending [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233--03.10.2022)|Meeting|40 minutes|
-|4|Creating research page for [Privacy Policy](https://github.com/bounswe/bounswe2022group6/wiki/Privacy-Policy)|Documentation|2 minutes|
-|5|Doing research about privacy policy|Research|1 hour|
-|6|Attending [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---03.13.2022)|Meeting|2 hours 10 minutes|
-
-</details>
+## WEEK #4
+|Task|Type of Work|Duration|
+|---|---|---|
+| Attending [meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) | Meeting | 1 hour |
+| Reviewing the pull request [#189](https://github.com/bounswe/bounswe2022group6/pull/189) | Development | 15 Minutes |

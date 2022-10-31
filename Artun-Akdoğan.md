@@ -229,6 +229,10 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |#|Task|Type|Duration|
 |-|-----|---|---|
 |1| Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) | Meeting| 60 minutes |
+|2| Enclosed MySQL port on docker to prevent port conflict [#188](https://github.com/bounswe/bounswe2022group6/issues/188)| Development| 30 minutes |
+|3| Containerized Frontend workspace and unified Backend API with Frontend application via Docker Compose [#206](https://github.com/bounswe/bounswe2022group6/issues/206) | Development| 30 minutes |
+|4| Deployed and modified AWS EC2 instance with required settings [#208](https://github.com/bounswe/bounswe2022group6/issues/208) | Development| 120 minutes |
+|5| Resolved final problems regarding AWS deployment via bugfixes and minor modifications [#240](https://github.com/bounswe/bounswe2022group6/issues/240) | Development| 60 minutes |
 
 </details>
 </details>

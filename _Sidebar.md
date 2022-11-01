@@ -28,6 +28,9 @@
    - [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)
    - [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot)
    - [Scenario #3: Reviewing a Post on the Forum](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)
+- [User Scenarios & Mockups 2](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-and-Mockups-2)
+   - [Scenario #1: Registering to the Website]
+   - [Scenario #2: Log in to the Website]
 - [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
 # 📋 Meeting Notes 451
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**

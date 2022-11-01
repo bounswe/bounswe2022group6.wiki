@@ -1,5 +1,5 @@
 ### Hakan Yıldırım
-![image](![image](https://user-images.githubusercontent.com/71015118/199205080-d3aa9a65-38fc-4ac1-a0a2-fd56c466cfba.png))
+![image](https://user-images.githubusercontent.com/71015118/199205080-d3aa9a65-38fc-4ac1-a0a2-fd56c466cfba.png)
 
 ## Persona
 
@@ -22,12 +22,12 @@
 
 ##  Actions
 
-1.	He is on the main page.
-2.	He clicks the "Log in" button. 
-3.      He makes a typo while writing his password and tries again.
-3.	He enters the necessary credentials, such as username and password.
-4.	He is directed to the "Home" page.
-5.      After he is finished, he logs out.
+1. He is on the main page.
+2. He clicks the "Log in" button. 
+3. He makes a typo while writing his password and tries again.
+4. He enters the necessary credentials, such as username and password.
+5. He is directed to the "Home" page.
+6. After he is finished, he logs out.
 
 
 ## Acceptance Criteria

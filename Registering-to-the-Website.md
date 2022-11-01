@@ -24,10 +24,16 @@
 
 1.	She is on the main page.
 2.	She clicks the “Register” button. 
-3.	She enters the necessary credentials such as e-mail, username, name, surname, and birthday.
+3.	She enters the necessary credentials such as e-mail, username, password, name, surname, and birthday.
 4.	She understands she is registered after getting a success message on the screen.
 
 
 ## Acceptance Criteria
+- 1.1.1.1.1 Unregistered users shall be able to create an account by providing a unique username, a password, a unique email address, gender, and birth date.
+- 1.1.1.2.1 Registered users shall be able to add a phone number to their account.
+- 1.1.1.2.2 Registered users shall be able to add their first name to their account.
+- 1.1.1.2.3 Registered users shall be able to add a last name to their account.
+
+
 
 

@@ -191,7 +191,7 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 |1| Set up my environment for React Native and worked on tutorial related project. | 7 hours | Development |
 |2|Attended mobile sub-team meeting | 2 hours | Meeting|
 |3|Attended whole team meating | 1 hour | Meeting|
-|4|Reviewed two pull requests | 1 hour | Meeting|
+|4|Reviewed two pull requests | 1 hour | Development|
 
 </details>
 

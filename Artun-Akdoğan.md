@@ -233,6 +233,9 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |3| Containerized Frontend workspace and unified Backend API with Frontend application via Docker Compose [#206](https://github.com/bounswe/bounswe2022group6/issues/206) | Development| 30 minutes |
 |4| Deployed and modified AWS EC2 instance with required settings [#208](https://github.com/bounswe/bounswe2022group6/issues/208) | Development| 120 minutes |
 |5| Resolved final problems regarding AWS deployment via bugfixes and minor modifications [#240](https://github.com/bounswe/bounswe2022group6/issues/240) | Development| 60 minutes |
+|6| Implemented "Account View" function [#242](https://github.com/bounswe/bounswe2022group6/issues/242) | Development| 20 minutes |
+|7| Wrote Frontend Containerized Execution Notes [#244](https://github.com/bounswe/bounswe2022group6/issues/244) | Documentation| 30 minutes |
+|8| Wrote Individual Contribution Report [#231](https://github.com/bounswe/bounswe2022group6/issues/231) | Documentation| 120 minutes |
 
 </details>
 </details>

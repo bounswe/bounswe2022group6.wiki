@@ -206,8 +206,12 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 |---|---|---|---|
 |1| Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022). | 1 hour | Meeting |
 |2| Set up my environment for React Native. | 5 hours | Development |
-|3| Initialized the mobile application with [Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) (Issue: [#176](https://github.com/bounswe/bounswe2022group6/issues/176), Pull Request: [#187](https://github.com/bounswe/bounswe2022group6/pull/187)). | 1 hour | Research |
-|4| Updated the project plan with [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-Şimşek) ([#201](https://github.com/bounswe/bounswe2022group6/issues/201)). | -- | Documentation |
+|3| Initialized the mobile application with [Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu) (Issue: [#176](https://github.com/bounswe/bounswe2022group6/issues/176), Pull Request: [#187](https://github.com/bounswe/bounswe2022group6/pull/187)). | 1 hour | Development |
+|4| Implemented the navigation of the mobile app. [#218](https://github.com/bounswe/bounswe2022group6/issues/218) | 5 hours | Development |
+|5| Designed the profile page of the mobile app. [#210](https://github.com/bounswe/bounswe2022group6/issues/210) | 5 hours | Development |
+|6| Designed the profile edit page of the mobile app. [#210](https://github.com/bounswe/bounswe2022group6/issues/210)| 5 hours | Development |
+|7| Initialized the messages page of the mobile app. (Pull: [#241](https://github.com/bounswe/bounswe2022group6/pull/241)) | 5 hours | Development |
+|8| Updated the project plan with [Berfin Şimşek](https://github.com/bounswe/bounswe2022group6/wiki/Berfin-Şimşek) ([#201](https://github.com/bounswe/bounswe2022group6/issues/201)). | -- | Documentation |
 </details>
 
 <details>

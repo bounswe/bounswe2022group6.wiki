@@ -261,9 +261,22 @@ It was spring break so I did not do much during this week.
 |10|Found closed issues with "Status: In Progress" tag and switched them to "Status: Completed".|Documentation|15 minutes|-|
 |11|Reviewed and merged Implementing Sign-Up Functionality Backend Integration which was the first frontend/backend integration.|Review|2 hours|[#198](https://github.com/bounswe/bounswe2022group6/issues/198) PR: [#216](https://github.com/bounswe/bounswe2022group6/pull/216)|
 |12|Reviewed API documentation for Login feature of backend team.|Review|30 minutes|[#213](https://github.com/bounswe/bounswe2022group6/issues/213)|
-|13|Implemented register functionality backend integration. |Coding|2 hours|[#224](https://github.com/bounswe/bounswe2022group6/issues/224) PR: [#226](https://github.com/bounswe/bounswe2022group6/pull/226)|
+|13|Implemented login functionality backend integration. |Coding|2 hours|[#224](https://github.com/bounswe/bounswe2022group6/issues/224) PR: [#226](https://github.com/bounswe/bounswe2022group6/pull/226)|
 |14|Updated my personal efforts.|Documentation|100 minutes|-|
 
+</details>
+
+<details>
+<summary><b> Week 5</b></summary>
+
+||Task|Type of Work|Duration|ID|
+|---|---|---|---|---|
+|1|Initialized [Milestone 1 Report](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md) document with necessary template. Listed individual contributors as sorted by their surnames.|Documentation|40 minutes|[#227](https://github.com/bounswe/bounswe2022group6/issues/227)|
+|2|Added necessary links to [Milestone 1 Report](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md) for the existing documents.|Documentation|15 minutes|[#227](https://github.com/bounswe/bounswe2022group6/issues/227)|
+|3|Implemented log-out functionality backend integration.|Coding|2 hours|[#238](https://github.com/bounswe/bounswe2022group6/issues/238) PR: [#239](https://github.com/bounswe/bounswe2022group6/pull/239)|
+|4|Reviewed Home page changes.|Review|15 minutes|PR: [#237](https://github.com/bounswe/bounswe2022group6/pull/237)|
+|5|Listed down my individual contributions on [Milestone 1 Report](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md).|Documentation|90 minutes|[#231](https://github.com/bounswe/bounswe2022group6/issues/231)|
+|6|Demonstrated the latest version of the application to the team. Afterwards we resolved the final issues regarding deployment and uploaded the application to AWS EC2 instance.|Deployment|3 hours|[#240](https://github.com/bounswe/bounswe2022group6/issues/240)|
 </details>
 
 </details>

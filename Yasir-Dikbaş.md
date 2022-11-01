@@ -151,4 +151,47 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 |11|Preparing all the necessary things for the milestone2 and rechecking.|4 hours| Documentation|
 
 </details>
+## CMPE 451 - 2022-2023 Fall Semester
+
+<details>
+<summary><strong>Week 1: 04.10.2022 - 10.10.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Revised the requirements and the mockups of the project | 40 minutes | Research |
+</details>
+
+<details>
+<summary><strong>Week 2: 11.10.2022 - 17.10.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Attended [Mobile Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022). | 20 mins | Meeting |
+|3| Reviewed the Requirement Sections 2.1 to 2.5 with Alp Eren ([#175](https://github.com/bounswe/bounswe2022group6/issues/175)). | 1 hour | Documentation |
+|4| Reviewed the use case scenarios related to the mobile application. | 30 minutes | Documentation |
+|5| Researched about the popular frameworks for mobile application development. | 2 hours | Research |
+</details>
+
+<details>
+<summary><strong>Week 3: 18.10.2022 - 24.10.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022). | 1 hour | Meeting |
+|2| Decided on which mobile framework to use with the mobile team ([#173](https://github.com/bounswe/bounswe2022group6/issues/173)). | 30 minutes | Development |
+|3| Practiced React Native Development after watching tutorials. | 6 hours | Research |
+|4| Created a communication plan for mobile development with the mobile team ([#171](https://github.com/bounswe/bounswe2022group6/issues/171)). | 20 mins | Communication |
+</details>
+
+<details>
+<summary><strong>Week 4: 25.10.2022 - 31.10.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Set up my environment for React Native and worked on tutorial related project. | 7 hours | Development |
+|2|Attended mobile sub-team meeting | 2 hours | Meeting|
+|3|Attended whole team meating | 1 hour | Meeting|
+|4|Reviewed two pull requests | 1 hour | Meeting|
+
+</details>
 

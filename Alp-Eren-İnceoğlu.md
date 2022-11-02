@@ -12,6 +12,9 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 * a.eren.inceoglu@gmail.com
 
 # Weekly Efforts
+
+<details>
+<summary><h2> Cmpe 352 </h2></summary>
 <details>
 <summary><b>Week 1 </b></summary>
 
@@ -67,3 +70,38 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 |Reviewed the Report Class created on lucid.app, discussed certain properties and possible changes under the issues comments and closed the issue after this discussion| Issue Related| 15 min|
 |Attended [Meeting #10](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2310-04.04.2022) where we discussed some possible changes to previously made Class Diagrams and improved the general connections in-between and explained the decisions I took while creating the Chat Class| Meeting|3 hours|
 </details>
+</details>
+<details>
+<summary><h2> Cmpe 451 </h2></summary>
+
+<summary><b>Week 1 </b></summary>
+
+||Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting| 105 min |
+
+<summary><b>Week 2 </b></summary>
+||Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting| 105 min |
+|2| Updated my personal wiki page | Documentation| 15 min |
+
+<summary><b>Week 3 </b></summary>
+||Task|Type|Duration|
+|-|-----|---|---|
+(https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022)
+|1| Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) | Meeting| 105 min |
+|2| Attended [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
+|2| Created communication plan for mobile team [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
+
+<summary><b>Week 4 </b></summary>
+||Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) | Meeting| 105 min |
+|2| Learned React Native for the project | Research| 180 min |
+
+
+
+<summary><b>Week 5 </b></summary>
+|1| Attended Mobile Group meeting in discord | Meeting| 180 min |
+|2| Coded the home page and error page sides of the mobile application | Development| 240 min |

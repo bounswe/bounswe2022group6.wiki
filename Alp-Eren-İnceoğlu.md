@@ -95,7 +95,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 |-|-----|---|---|
 |1| Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) | Meeting| 105 min |
 |2| Attended [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
-|2| Created communication plan for mobile team [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
+|3| Created communication plan for mobile team [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
 </details>
 <details>
 <summary><b>Week 4 </b></summary>
@@ -103,7 +103,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 ||Task|Type|Duration|
 |-|-----|---|---|
 |1| Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) | Meeting| 105 min |
-<</details>earned React Native for the project | Research| 180 min |
+|2|Learned React Native for the project | Research| 180 min |
 </details>
 <details>
 <summary><b>Week 5 </b></summary>

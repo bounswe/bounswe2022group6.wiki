@@ -45,6 +45,8 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 </details>
 
 
+
+
 <details>
 <summary>Week 3</summary>
 
@@ -199,7 +201,29 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 |2|Reviewed the requirements.| 15 minutes |Documentation|
 
 </details>
+<details>
+<summary>Week 3</summary>
 
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022).| 1 hour | Meeting |
+|2|Reviewed the requirements for "Voting a Post" and "Interactions Between the Users and the Comments"| 30 minutes |Documentation|
+|3|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022/)| 45 minutes| Meeting|
+|4|Practiced React.js.| 1 hour | Training |
+</details>
+
+<details>
+<summary>Week 3</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022).| 1 hour | Communication |
+|2|Attended [Frontend Meeting 2](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022)| 45 minutes |Meeting|
+|3|Implemented profile and register page.| 1.5 hour| Coding|
+|4|Reviewed home page.| 30 minutes | Review |
+|5|Reviewed base pages.| 30 minutes | Review |
+|6|Updated project plan with Aral| 1 hour| Review |
+</details>
 ***
 
 

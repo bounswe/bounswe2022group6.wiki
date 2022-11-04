@@ -81,36 +81,35 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 |1| Attended [Meeting #1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) | Meeting| 105 min |
 </details>
 <details>
-
 <summary><b>Week 2 </b></summary>
+
 ||Task|Type|Duration|
 |-|-----|---|---|
 |1| Attended [Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%232-11.10.2022) | Meeting| 105 min |
 |2| Updated my personal wiki page | Documentation| 15 min |
 </details>
 <details>
-
 <summary><b>Week 3 </b></summary>
+
 ||Task|Type|Duration|
 |-|-----|---|---|
-(https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022)
 |1| Attended [Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) | Meeting| 105 min |
 |2| Attended [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
 |2| Created communication plan for mobile team [Mobile Meeting](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Team-Meeting-%231-17.10.2022) | Meeting| 30 min |
 </details>
 <details>
-
 <summary><b>Week 4 </b></summary>
+
 ||Task|Type|Duration|
 |-|-----|---|---|
 |1| Attended [Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022) | Meeting| 105 min |
-|2| Learned React Native for the project | Research| 180 min |
+<</details>earned React Native for the project | Research| 180 min |
 </details>
 <details>
-
-
-
 <summary><b>Week 5 </b></summary>
+
+||Task|Type|Duration|
+|-|-----|---|---|
 |1| Attended Mobile Group meeting in discord | Meeting| 180 min |
 |2| Coded the home page and error page sides of the mobile application | Development| 240 min |
 </details>

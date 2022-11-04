@@ -178,6 +178,7 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 |4|Made some research about ReactJS and watched some videos to get familiar with it|Research|150 min|
 </details>
 
+<details>
 <summary><b> Week 4</b></summary>
 
 ||Task|Type|Duration|

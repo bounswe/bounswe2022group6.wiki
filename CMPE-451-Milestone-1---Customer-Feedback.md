@@ -16,3 +16,6 @@ Questions:
 - How to describe symptoms?
 Nacar: Via labels using a graph maybe.
 
+Suggestions Made by Suzan Hoca:
+* Have restrictions for the accepted passwords (minimum of 8 characters, at least one letter and a digit etc.) to increase security as accounts may have sensitive health information.
+* Make a "drugs used" field for posts, to be used in cases such as "head swelling after taking Paracetamol".

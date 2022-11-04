@@ -73,7 +73,7 @@ Hi! I am a junior Computer Engineering student at Bogaziçi University. I am cur
 </details>
 <details>
 <summary><h2> Cmpe 451 </h2></summary>
-
+<details>
 <summary><b>Week 1 </b></summary>
 
 ||Task|Type|Duration|

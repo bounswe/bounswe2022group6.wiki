@@ -219,6 +219,7 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |3| Initialized Backend Group's workspace with Django, MySQL, and Docker [#174](https://github.com/bounswe/bounswe2022group6/issues/174)| Development| 240 minutes |
 |4| Refactor folder structure of Backend group for better reference [#178](https://github.com/bounswe/bounswe2022group6/issues/178), [#180](https://github.com/bounswe/bounswe2022group6/pull/180) | Development| 60 minutes |
 |5| Inplemented user registration REST API, and required models [#181](https://github.com/bounswe/bounswe2022group6/issues/181) | Development| 330 minutes |
+|6| Attended [Backend Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%232---20.10.2022)| Meeting | 104 minutes|
 
 </details>
 
@@ -236,6 +237,21 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |6| Implemented "Account View" function [#242](https://github.com/bounswe/bounswe2022group6/issues/242) | Development| 20 minutes |
 |7| Wrote Frontend Containerized Execution Notes [#244](https://github.com/bounswe/bounswe2022group6/issues/244) | Documentation| 30 minutes |
 |8| Wrote Individual Contribution Report [#231](https://github.com/bounswe/bounswe2022group6/issues/231) | Documentation| 120 minutes |
+|9|Attended [Backend Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%233---27.10.2022)| Meeting| 50 minutes|
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| [Backend Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%234---03.11.2022) | Meeting| 50 minutes |
+|2| Uploaded [Backend Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%234---03.11.2022) notes [#254](https://github.com/bounswe/bounswe2022group6/issues/254) | Documentation | 30 minutes |
+|3|Reviewed and updated the requirements addressed in [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md#11-user-requirements) [#251](https://github.com/bounswe/bounswe2022group6/issues/251)|Documentation|60 minutes|
+|4|Wrote my individual responsibilities and work in [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md)|Documentation|70 minutes|
+
 
 </details>
 </details>

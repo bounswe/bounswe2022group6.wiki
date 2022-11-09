@@ -247,10 +247,24 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1| [Backend Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%234---03.11.2022) | Meeting| 50 minutes |
+|1| Attended [Backend Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%234---03.11.2022) | Meeting| 50 minutes |
 |2| Uploaded [Backend Meeting #4](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%234---03.11.2022) notes [#254](https://github.com/bounswe/bounswe2022group6/issues/254) | Documentation | 30 minutes |
 |3|Reviewed and updated the requirements addressed in [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md#11-user-requirements) [#251](https://github.com/bounswe/bounswe2022group6/issues/251)|Documentation|60 minutes|
 |4|Wrote my individual responsibilities and work in [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md)|Documentation|70 minutes|
+|5|Researched Location API Implementation [#255](https://github.com/bounswe/bounswe2022group6/issues/255)| Development | 120 minutes|
+
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting #5 | Meeting| 50 minutes |
+|2| Fixed image replication issue and updated Docker with new service [#261](https://github.com/bounswe/bounswe2022group6/issues/261) | Development | 360 minutes|
+|3| Implemented locmgr APIs for IP location retrival and country/state/city list retrieval [#257](https://github.com/bounswe/bounswe2022group6/issues/257) | Development | 420 minutes|
 
 
 </details>

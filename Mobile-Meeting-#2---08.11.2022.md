@@ -8,7 +8,7 @@
 ## Participants
 - [x] [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [x] [Aral Dörtoğul](https://github.com/araldortogul)
-- [] [Alp Eren İnceoğlu](https://github.com/aeren)
+- [ ] [Alp Eren İnceoğlu](https://github.com/aeren)
 - [x] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 
 ## Agenda

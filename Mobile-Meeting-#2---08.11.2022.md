@@ -25,8 +25,8 @@
 |#|Details|Responsible|Due Date|
 |---|---|---|---|
 |1|Implementing home feed|[Aral Dörtoğul](https://github.com/bounswe/bounswe2022group6/wiki/Aral-Dörtoğul)||
-|2|Implementing create post page |[Ramazan Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu)||
-|3|Implementing profile edit page|[Alp Eren İnceoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Alp-Eren-İnceoğlu)||
-|4|Implementing comment functionality |[Yasir Dikbaş](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikbaş)||
+|2|Implementing create post page and displays |[Ramazan Bedirhan Pamukçuoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Bedirhan-Pamukcuoglu)||
+|3|Implementing profile edit page|[Yasir Dikbaş](https://github.com/bounswe/bounswe2022group6/wiki/Yasir-Dikbaş)||
+|4|Implementing comment functionality and voting |[Alp Eren İnceoğlu](https://github.com/bounswe/bounswe2022group6/wiki/Alp-Eren-İnceoğlu)||
 
 

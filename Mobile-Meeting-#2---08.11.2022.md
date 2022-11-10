@@ -6,9 +6,9 @@
 📍  Location/Platform: BM B4
 
 ## Participants
-- [ ] [Yasir Dikbaş](https://github.com/yasirdikbas)
+- [x] [Yasir Dikbaş](https://github.com/yasirdikbas)
 - [x] [Aral Dörtoğul](https://github.com/araldortogul)
-- [x] [Alp Eren İnceoğlu](https://github.com/aeren)
+- [] [Alp Eren İnceoğlu](https://github.com/aeren)
 - [x] [Ramazan Bedirhan Pamukçuoğlu](https://github.com/BPamukcuoglu)
 
 ## Agenda

@@ -25,6 +25,7 @@
 |---|---|---|---|
 |1|To research how to implement post/comment system in Django|İrem|15.11|
 |2|Assigning reviewers to the 2 open pull requests on [dockerization image](https://github.com/bounswe/bounswe2022group6/pull/262) & [location manager](https://github.com/bounswe/bounswe2022group6/pull/260)|Artun|13.11|
+|3|Arranging a meeting with Nacar to work together on the overlapping user-related development fields including [edit account](https://github.com/bounswe/bounswe2022group6/issues/253)|Berk|11.11|
 
 
 

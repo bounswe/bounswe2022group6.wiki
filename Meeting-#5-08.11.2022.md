@@ -3,7 +3,7 @@
 
 ⌛   Duration: 15.10-16.31
 
-📍  Location/Platform: Google Meet/CmpE Lounge
+📍  Location/Platform: BM4
 
 ## Participants
 - [X] [Artun Akdoğan](https://github.com/artun-akdogan)

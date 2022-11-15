@@ -3,7 +3,7 @@
 
 ⌛   Duration: 15.10-16.31
 
-📍  Location/Platform: BM4
+📍  Location/Platform: BM A4
 
 ## Participants
 - [X] [Artun Akdoğan](https://github.com/artun-akdogan)

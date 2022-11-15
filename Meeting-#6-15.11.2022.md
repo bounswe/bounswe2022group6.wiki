@@ -31,7 +31,9 @@
 * Berk made the suggestion to store the upvote information as an "voted posts" field of the user, and vote count as a field of the content structure.
 * Alp Eren suggested that doctor comments should be highlighted. 
 * We decided that we do not need a seperate admin structure and we would use django admin for the admin functionalities, as approved by the TAs for other groups.
-* Suzan hoca explained annotation as referring to some target resource (example: doctor highlighting the wrist of the person in a post visual and saying "This looks like ...") and told that we are expected to have annotations for written and visuals.  
+* Suzan hoca explained annotation as referring to some target resource (example: doctor highlighting the wrist of the person in a post visual and saying "This looks like ...") and told that we are expected to have annotations for written and visuals.
+* Bedirhan suggested İrem to update delete user as soft delete by making isActive field of registered user false.
+* We decided to have a symbol (i.e 🩺)  for doctor-type users next to their profile photo and nickname which will help distinguish the comments made by a doctor
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

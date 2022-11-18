@@ -50,7 +50,16 @@ Please open the table below before clicking on the week that you want to look at
 |---|---|---|---|---|
 |1|4.10|Organisational|Participated in and took the meeting notes of [Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022) the first meeting in 451 where we discussed the subdivision of teams & which frameworks to use for the app development |1h|
 |2|4.10|Organisational|Assigned and overviewed the [about me page creation issue](https://github.com/bounswe/bounswe2022group6/issues/159) for our team's new member İhsan Mert Atalay. | 0h15|
+
+### 14 Nov - 20 Nov
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|15.11|Organisational|Participated in and took the meeting notes of [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-15.11.2022) |2h|
+|2|18.11|Installation|Reviewed the port error when initializing docker| 1h|
+|3|18.11|Meeting|Participated in backend meeting #6 where Artun and Nacar helped solve the docker initalization problem on my setup. Thanks to them, finally I will be able to write code for backend! | 1h5|
 </details>
+
+
 
 <details>
 <summary><b>Weekly Effort for CmpE 352</summary>

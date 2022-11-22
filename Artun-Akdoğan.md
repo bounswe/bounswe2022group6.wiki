@@ -253,7 +253,6 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |4|Wrote my individual responsibilities and work in [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md)|Documentation|70 minutes|
 |5|Researched Location API Implementation [#255](https://github.com/bounswe/bounswe2022group6/issues/255)| Development | 120 minutes|
 
-
 </details>
 
 <details>
@@ -264,8 +263,33 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |-|-----|---|---|
 |1| Attended Meeting #5 | Meeting| 50 minutes |
 |2| Fixed image replication issue and updated Docker with new service [#261](https://github.com/bounswe/bounswe2022group6/issues/261) | Development | 360 minutes|
-|3| Implemented locmgr APIs for IP location retrival and country/state/city list retrieval [#257](https://github.com/bounswe/bounswe2022group6/issues/257) | Development | 420 minutes|
+|3| Attended Backend Meeting #5 | Meeting| 18 minutes |
+|4| Implemented locmgr APIs for IP location retrieval and country/state/city list retrieval [#257](https://github.com/bounswe/bounswe2022group6/issues/257) | Development | 420 minutes|
+|5| Fixed image replication issue on docker, and implemented reset-db command on docker compose [#261](https://github.com/bounswe/bounswe2022group6/issues/261) | Development | 240 minutes|
+|6| Uploaded the Group Meeting #5 Notes [#263](https://github.com/bounswe/bounswe2022group6/issues/263) | Documentation | 40 minutes|
 
+</details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting #6 | Meeting| 87 minutes |
+|2| Attended Backend Meeting #6 | Meeting| 60 minutes |
+|3| Restructured locmgr API's location data script by updating SQL file [#272](https://github.com/bounswe/bounswe2022group6/issues/272) | Development | 720 minutes|
+|4| Migrated the database from MySQL to PostgreSQL [#271](https://github.com/bounswe/bounswe2022group6/issues/261) | Development | 720 minutes|
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting #7 | Meeting|  minutes |
 
 </details>
 </details>

@@ -41,6 +41,7 @@
 - [Meeting #4 - 25.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%234---25.10.2022)
 - [Meeting #5 - 08.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-08.11.2022)
 - [Meeting #6 - 15.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-15.11.2022)
+- [Meeting #7 - 22.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---22.11.2022)
 ## 📋 Meeting Notes 451 | Front-end Team
 - [Frontend Meeting #1 - 18.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022)
 - [Frontend Meeting #2 - 26.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022)

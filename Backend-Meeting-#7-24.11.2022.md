@@ -31,6 +31,8 @@
 |1|Nacar will hand decide whether to complete the api document or hand it over to Irem|Nacar|25.11.2022|
 |2|To implement if conditions on user birthdate range on both register and edit account|İrem|29.11.2022|
 |3|To implement edit password functionality under edit account|Nacar|29.11.2022|
+|4|To create the content model|Nacar|29.11.2022|
+|5|To implement the functionalities in views & endpoints of content model|Artun and Berk|29.11.2022|
 
 
 

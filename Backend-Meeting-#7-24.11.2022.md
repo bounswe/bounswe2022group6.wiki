@@ -1,7 +1,7 @@
 ## Meeting Details
 📆  Date: 24.11.2022
 
-⌛   Duration: 16.00 -hh.mm
+⌛   Duration: 16.00 -16.55
 
 📍  Location/Platform: Google Meet
 
@@ -15,12 +15,15 @@
 * Nacar's report on implementing edit Account 
 * Discussing the convention of opening a branch: backend/feature/name_of_function  
 * Discussing which error conditions to implement in the API document
+* Discussing how to proceed implementing post/comment and labels
 ## Discussion
 * Nacar showed us a demo of the edit account on editing and removing the first name.
 * Berk asked if removing the email is allowed. Nacar showed that email can only be altered. 
 * We discussed how to proceed with the problematic testcases implemented on edit account. Error is caused by how the syntax how the parameter is passed in patch method for the following tests:
   * birthdate
   * test success patch
+* We discussed implementing the model and views of post/comment structure under an application called "content manager"
+* Nacar showed an DBpedia ontologies chart based on a tree structure, to be used in labels.   
 
 ## Action Items
 |#|Details|Responsible|Due Date|

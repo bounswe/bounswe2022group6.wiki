@@ -1,7 +1,7 @@
 ## Meeting Details
 📆  Date: 29.11.2022
 
-⌛   Duration: 15.30 -hh.mm
+⌛   Duration: 15.30 -16.30
 
 📍  Location/Platform: CmpE Lounge
 

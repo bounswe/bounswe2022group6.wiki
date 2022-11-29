@@ -57,6 +57,16 @@ Please open the table below before clicking on the week that you want to look at
 |1|15.11|Organisational|Participated in and took the meeting notes of [Meeting 6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-15.11.2022) |2h|
 |2|18.11|Installation|Reviewed the port error when initializing docker| 1h|
 |3|18.11|Meeting|Participated in backend meeting #6 where Artun and Nacar helped solve the docker initalization problem on my setup. Thanks to them, finally I will be able to write code for backend! | 1h5|
+
+### 21 Nov - 27 Nov
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|24.11|Organisational|Participated in and took the meeting notes of [Backend Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Backend-Meeting-%237-24.11.2022) |2h|
+
+### 28 Nov - 4 Dec
+||Date|Action Type|Task|Duration|
+|---|---|---|---|---|
+|1|29.11|Organisational|Participated in and took the meeting notes of [Meeting 7]() |2h|
 </details>
 
 

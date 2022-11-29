@@ -20,12 +20,19 @@
 - [x] [Beyza İrem Urhan](https://github.com/iremmer)
 
 ## Agenda
-* Deciding how to proceed with the milestone 3 demo:
-  * Delete user automatically deletes their posts / makes the posts anonymous
-  * search
+* Deciding how to proceed with the milestone 3 demo
 
 ## Discussion
-* We decided to have a demo preperation meeting on Sunday December 4th, at 14.00.
+* We decided to show the following for the demo.
+  * Delete account: Account deletion automatically deletes their posts / makes the posts anonymous
+  * Post/Comment
+  * Labels
+  * Search
+  * Profile view
+  * ChatBot (optional)
+  * Annotation (mock-up)
+* We decided to have a demo preperation meeting on Sunday December 4th, at 15.00.
+* TA told us to show mock-ups if we can't implement critical functionalities till demo. 
 ## Action Items
 |#|Details|Responsible|Due Date|
 |---|---|---|---|

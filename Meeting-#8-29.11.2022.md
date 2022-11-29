@@ -27,7 +27,7 @@
   * Delete account: Account deletion automatically deletes their posts / makes the posts anonymous
   * Post/Comment
   * Labels
-  * Search
+  * Search: posts with keywords & filters
   * Profile view
   * ChatBot (optional)
   * Annotation (mock-up)

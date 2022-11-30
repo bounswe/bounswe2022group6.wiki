@@ -173,9 +173,8 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended [Meeting 3](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%233-18.10.2022) |Meeting|60 min|
-|2|Introduced the customer to the project.|Meeting|40 min|
-|3|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022/) in which [communication plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) and the technology was decided|Meeting|45 min|
-|4|Made some research about ReactJS and watched some videos to get familiar with it|Research|150 min|
+|2|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022/) in which [communication plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) and the technology was decided|Meeting|45 min|
+|3|Made some research about ReactJS and watched some videos to get familiar with it|Research|150 min|
 </details>
 
 <details>
@@ -192,7 +191,15 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 |7|Solved the CORS error encountered of the api integration development. [Issue](https://github.com/bounswe/bounswe2022group6/issues/214), [PR](https://github.com/bounswe/bounswe2022group6/pull/215) |Development|60 min|
 |8|Reviewed and merged Login functionality api integration. [Issue](https://github.com/bounswe/bounswe2022group6/issues/224), [PR](https://github.com/bounswe/bounswe2022group6/pull/226)|Review|30 minutes|
 |9|Updated my personal efforts.|Documentation|30 minutes|
+</details>
 
+<details>
+<summary><b> Week 5</b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting 5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-08.11.2022) |Meeting|80 min|
+|2|Wrote the individual responsibilities and work for (Milestone 1)[https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md]|Documentation|70 min|
 </details>
 
 </details>

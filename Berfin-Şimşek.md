@@ -213,7 +213,7 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 </details>
 
 <details>
-<summary>Week 3</summary>
+<summary>Week 4</summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|

@@ -238,11 +238,11 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 |---|---|---|---|
 |1|Attended [Meeting 8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238-29.11.2022)|Meeting|60 min|
 |2|Implemented templates for post related operations. [Issue #284](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 300 min|
-|4|Reviewed and merged [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298)| Review | 30 min|
-|5| Contributed to  [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298) to fix components replacement in screen although it did not work| Development | 30 min|
-|6|Reviewed and merged [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294)| Review | 30 min|
-|7| Contributed to  [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294) to fix some minor problems| Development | 45 min|
-|8|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)|Meeting|60 min|
+|3|Reviewed and merged [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298)| Review | 30 min|
+|4| Contributed to  [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298) to fix components replacement in screen athough it did not work| Development | 30 min|
+|5|Reviewed and merged [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294)| Review | 30 min|
+|6| Contributed to  [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294) to fix some minor problems| Development | 45 min|
+|7|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)|Meeting|60 min|
 
 </details>
 
@@ -259,6 +259,7 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 |6|Reviewed and merged [Pull Request #350](https://github.com/bounswe/bounswe2022group6/pull/350)| Review | 20 min|
 |7|Reviewed and merged [Pull Request #359](https://github.com/bounswe/bounswe2022group6/pull/359)| Review | 30 min|
 |8|Fixed labels and comment count of the post in the homepage due to backend changes [Pull Request #361](https://github.com/bounswe/bounswe2022group6/pull/361)| Development | 20 min|
+|9|Contributed to the [Issue #322](https://github.com/bounswe/bounswe2022group6/issues/322) to report needs from backend| Documentation | 10 min|
 
 </details>
 

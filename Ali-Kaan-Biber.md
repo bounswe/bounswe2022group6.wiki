@@ -226,7 +226,8 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended [Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---22.11.2022)|Meeting|70 min|
-|2|Implemented templates for post related operations. [Issue #284](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 300 min||3|Reviewed [Pull Request #268](https://github.com/bounswe/bounswe2022group6/pull/268)| Review | 20 min|
+|2|Implemented templates for post related operations. [Issue #284](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 300 min|
+|3|Reviewed [Pull Request #268](https://github.com/bounswe/bounswe2022group6/pull/268)| Review | 20 min|
 
 </details>
 

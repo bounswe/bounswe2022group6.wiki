@@ -226,8 +226,7 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended [Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---22.11.2022)|Meeting|70 min|
-|2|Implemented [templates for post related operations](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 200 min|
-|3|Reviewed [Pull Request #268](https://github.com/bounswe/bounswe2022group6/pull/268)| Review | 20 min|
+|2|Implemented templates for post related operations. [Issue #284](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 300 min||3|Reviewed [Pull Request #268](https://github.com/bounswe/bounswe2022group6/pull/268)| Review | 20 min|
 
 </details>
 
@@ -237,12 +236,11 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended [Meeting 8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238-29.11.2022)|Meeting|60 min|
-|2|Implemented templates for post related operations. [Issue #284](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 300 min|
-|3|Reviewed and merged [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298)| Review | 30 min|
-|4| Contributed to  [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298) to fix components replacement in screen athough it did not work| Development | 30 min|
-|5|Reviewed and merged [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294)| Review | 30 min|
-|6| Contributed to  [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294) to fix some minor problems| Development | 45 min|
-|7|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)|Meeting|60 min|
+|2|Reviewed and merged [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298)| Review | 30 min|
+|3| Contributed to  [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298) to fix components replacement in screen athough it did not work| Development | 30 min|
+|4|Reviewed and merged [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294)| Review | 30 min|
+|5| Contributed to  [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294) to fix some minor problems| Development | 45 min|
+|6|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)|Meeting|60 min|
 
 </details>
 

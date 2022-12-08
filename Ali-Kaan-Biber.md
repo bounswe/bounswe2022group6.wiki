@@ -237,13 +237,28 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 ||Task|Type|Duration|
 |---|---|---|---|
 |1|Attended [Meeting 8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238-29.11.2022)|Meeting|60 min|
-|2|Reviewed API documentation for get pos and post vote features of backend team.|Research|25 min|
-|3|Implemented post related endpoints except the post creation. [Issue #316](https://github.com/bounswe/bounswe2022group6/issues/316)| Development | 400 min|
-|4|Reviewed and merged[Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298)| Review | 30 min|
+|2|Implemented templates for post related operations. [Issue #284](https://github.com/bounswe/bounswe2022group6/issues/284)| Development | 300 min|
+|4|Reviewed and merged [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298)| Review | 30 min|
 |5| Contributed to  [Pull Request #298](https://github.com/bounswe/bounswe2022group6/pull/298) to fix components replacement in screen although it did not work| Development | 30 min|
-|6|Reviewed and merged[Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294)| Review | 30 min|
+|6|Reviewed and merged [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294)| Review | 30 min|
 |7| Contributed to  [Pull Request #294](https://github.com/bounswe/bounswe2022group6/pull/294) to fix some minor problems| Development | 45 min|
+|8|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)|Meeting|60 min|
 
+</details>
+
+<details>
+<summary><b> Week 10</b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Reviewed API documentation for get post and post vote endpoints of backend team |Research|25 min|
+|2|Implemented post related endpoints except the post creation. [Issue #316](https://github.com/bounswe/bounswe2022group6/issues/316)| Development | 400 min|
+|3|Reviewed API documentation for comment creation of backend team |Research|25 min|
+|4|Implemented comment creation. [Issue #337](https://github.com/bounswe/bounswe2022group6/issues/337)| Development | 120 min|
+|5|Reviewed and merged [Pull Request #338](https://github.com/bounswe/bounswe2022group6/pull/338)| Review | 25 min|
+|6|Reviewed and merged [Pull Request #350](https://github.com/bounswe/bounswe2022group6/pull/350)| Review | 20 min|
+|7|Reviewed and merged [Pull Request #359](https://github.com/bounswe/bounswe2022group6/pull/359)| Review | 30 min|
+|8|Fixed labels and comment count of the post in the homepage due to backend changes [Pull Request #361](https://github.com/bounswe/bounswe2022group6/pull/361)| Development | 20 min|
 
 </details>
 

@@ -198,7 +198,7 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 
 ||Task|Type|Duration|
 |---|---|---|---|
-|1|Attended [Meeting 5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-08.11.2022) |Meeting|80 min|
+|1|Wrote the evaluation of tools for frontend section of [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md) |Documentation|40 min|
 |2|Wrote the individual responsibilities and work for [Milestone 1](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md)|Documentation|70 min|
 </details>
 

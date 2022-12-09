@@ -194,4 +194,34 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 |4|Reviewed two pull requests | 1 hour | Development|
 
 </details>
+<summary><strong>Week 5: 31.10.2022 - 07.11.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Reviewed logo designed for our app and suggested improvements for final milestone | 1 hour | Development |
+|2|Attended meeting| 2 hours | Meeting|
+|4|Planned milestone 2 workload division and final milestone roles | 1 hour | Planning|
+
+</details>
+
+<summary><strong>Week 6: 07.11.2022 - 14.11.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Worked on edit profile and researched other codes to see examples  | 2 hours | Development |
+|2|Attended meeting| 2 hours | Meeting|
+</details>
+
+<summary><strong>Week 10: 31.11.2022 - 07.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1| Wrote the code for editing profile | 5 hours | Development |
+|2|Attended meeting| 2 hours | Meeting|
+|3|Attended mobile sub-team meeting| 1 hour | Meeting|
+|4|Gave feedback to other group presentations| 1 hour | Meeting|
+|5|Reviewed codebase of mobile app and tested the app on emulator| 2 hours| Testing|
+
+</details>
+
 

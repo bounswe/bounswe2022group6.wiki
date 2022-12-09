@@ -289,7 +289,38 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1| Attended Meeting #7 | Meeting|  minutes |
+|1| Attended Meeting #7 | Meeting| 73 minutes |
+|2| Wrote testcases and documentation for locmgr [#275](https://github.com/bounswe/bounswe2022group6/issues/275) | Development and Documentation | 120 minutes |
+|3| Fixed error that causes frontend to not compile [#282](https://github.com/bounswe/bounswe2022group6/issues/282) | Development | 30 minutes |
+|4| Initialized contmgr Django Application [#287](https://github.com/bounswe/bounswe2022group6/issues/286) | Development | 60 minutes |
+|5| Fixed hot reload bug on Frontend [#290](https://github.com/bounswe/bounswe2022group6/issues/290) | Development | 90 minutes |
+|6| Attended Meeting #8 | Meeting| 60 minutes |
+
+</details>
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting #9 | Meeting| 60 minutes |
+|2| Implemented Post View API [#299](https://github.com/bounswe/bounswe2022group6/issues/299) | Development | 240 minutes |
+|3| Implemented Comment View API [#301](https://github.com/bounswe/bounswe2022group6/issues/301) | Development | 240 minutes |
+|4| Implemented Content Voting System [#302](https://github.com/bounswe/bounswe2022group6/issues/302) | Development | 240 minutes |
+|5| Added documents for content manager to showcase endpoint API [#310](https://github.com/bounswe/bounswe2022group6/pull/310) | Documentation| 240 minutes |
+|6| Backend Bug Fix for Post [#322](https://github.com/bounswe/bounswe2022group6/issues/322) | Development | 120 minutes |
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Wrote personal report | Documentation| 180 minutes |
+|2| Participate in group report | Documentation| 120 minutes |
 
 </details>
 </details>

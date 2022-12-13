@@ -290,11 +290,12 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |#|Task|Type|Duration|
 |-|-----|---|---|
 |1| Attended Meeting #7 | Meeting| 73 minutes |
-|2| Wrote testcases and documentation for locmgr [#275](https://github.com/bounswe/bounswe2022group6/issues/275) | Development and Documentation | 120 minutes |
-|3| Fixed error that causes frontend to not compile [#282](https://github.com/bounswe/bounswe2022group6/issues/282) | Development | 30 minutes |
+|2| Attended Backend Meeting #7 | Meeting| 55 minutes |
+|3| Wrote testcases and documentation for locmgr [#275](https://github.com/bounswe/bounswe2022group6/issues/275) | Development and Documentation | 120 minutes |
+|4| Fixed error that causes frontend to not compile [#282](https://github.com/bounswe/bounswe2022group6/issues/282) | Development | 30 minutes |
 |4| Initialized contmgr Django Application [#287](https://github.com/bounswe/bounswe2022group6/issues/286) | Development | 60 minutes |
-|5| Fixed hot reload bug on Frontend [#290](https://github.com/bounswe/bounswe2022group6/issues/290) | Development | 90 minutes |
-|6| Attended Meeting #8 | Meeting| 60 minutes |
+|6| Fixed hot reload bug on Frontend [#290](https://github.com/bounswe/bounswe2022group6/issues/290) | Development | 90 minutes |
+|7| Attended Meeting #8 | Meeting| 60 minutes |
 
 </details>
 
@@ -319,8 +320,17 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1| Wrote personal report | Documentation| 180 minutes |
-|2| Participate in group report | Documentation| 120 minutes |
+|1| Wrote personal report [#320](https://github.com/bounswe/bounswe2022group6/issues/320) | Documentation| 180 minutes |
+|2| Updating Running Manuals of Backend and Frontend [#371](https://github.com/bounswe/bounswe2022group6/issues/371) | Documentation| 120 minutes |
+
+</details>
+<details>
+<summary>Week 11</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting #10 | Meeting| minutes|
 
 </details>
 </details>

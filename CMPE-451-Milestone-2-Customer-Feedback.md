@@ -6,17 +6,16 @@
 
 ### General
 * No blahs or no lorem ipsum
-* No medicine information - implementing ontologies
-* Delete account should be suspend account(At least dont delete posts)
+* No medicine informations were shown as we are currently implementing ontologies
+* Delete account should only suspend account (At least already posted posts shouldn't be erased)
 
 
 ### Frontend
-* View without login, post list, post creation disallowed
-* Log in, now create post allowed
+* View without login should be allowed. However, post list and post creation should be disallowed
 * Doctor verification
 * Post Creation, image upload, label addition
 
 ### Mobile:
-* Log in, now create post allowed
+* View without login should be allowed. However, post list and post creation should be disallowed
 * Post Creation, image upload, label addition
 * Chatbot should be added

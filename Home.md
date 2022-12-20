@@ -10,6 +10,8 @@ Hi! Our project is a Medical Experience Exchange Forum. You can find more inform
    - [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot)
    - [Scenario #3: Reviewing a Post on the Forum](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%233:-Reviewing-a-Post-on-the-Forum)
 - [Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
+- [CMPE 451 Customer Meeting 1 Feedback - 01.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-1---Customer-Feedback)
+- [CMPE 451 Customer Meeting 2 Feedback - 06.12.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-2-Customer-Feedback)
 
 ## Communication Plan
 We plan to communicate in online & face-to-face meetings on specified dates. More information on [Communication Plan](https://github.com/bounswe/bounswe2022group6/wiki/Communication-Plan) page.

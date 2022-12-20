@@ -32,7 +32,8 @@
    - [Scenario #1: Registering to the Website](https://github.com/bounswe/bounswe2022group6/wiki/Registering-to-the-Website)
    - [Scenario #2: Log in to the Website](https://github.com/bounswe/bounswe2022group6/wiki/Log-in-to-the-Website)
 - [CMPE 351 Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
-- [CMPE 451 Customer Meeting Feedback - 01.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-1---Customer-Feedback)
+- [CMPE 451 Customer Meeting 1 Feedback - 01.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-1---Customer-Feedback)
+- [CMPE 451 Customer Meeting 2 Feedback - 06.12.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-2-Customer-Feedback)
 # 📋 Meeting Notes 451
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**
 - [Meeting #1 - 04.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)

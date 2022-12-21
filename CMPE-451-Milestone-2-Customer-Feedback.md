@@ -1,3 +1,4 @@
+The presentation has been made on 06.12.2022. This milestone was presented by ...
 ## The Flow Of The Presentation
 
 ## Questions

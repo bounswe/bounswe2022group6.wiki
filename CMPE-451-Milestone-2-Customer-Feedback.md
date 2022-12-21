@@ -1,4 +1,5 @@
-The presentation has been made on 06.12.2022. This milestone was presented by ...
+The presentation has been made on 06.12.2022. This milestone was presented by Aral Dörtoğul and Bedirhan Pamukçuoğlu.
+
 ## The Flow Of The Presentation
 
 ## Questions

@@ -219,4 +219,96 @@ I am an aspiring Industrial Engineering & Computer Engineering senior at Bogazic
 
 |#|Details|Time| Type of Work|
 |---|---|---|---|
+|1|Presented Customer Milestone 1 in class|15 mins|Presentation|
+|2|Designed a logo for MediShare ([#250](https://github.com/bounswe/bounswe2022group6/issues/250))|90 mins|Enhancement|
+</details>
+
+<details>
+<summary><strong>Week 6: 08.11.2022 - 14.11.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting #5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-08.11.2022)|1 hr 20 mins | Meeting|
+|2|Attended [Mobile Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Meeting-%232---08.11.2022)|20 mins|Meeting|
+|2|Added home feed for mobile ([#270](https://github.com/bounswe/bounswe2022group6/pull/270))|2 days|Development|
+|3|Added theming functionality to mobile app ([#265](https://github.com/bounswe/bounswe2022group6/pull/265))|1 day|Development|
+</details>
+
+<details>
+<summary><strong>Week 7: 15.11.2022 - 21.11.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting #6](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%236-15.11.2022)|1 hr 30 mins| Meeting|
+|2|Worked on the home feed of MediShare | 5 hours | Development |
+</details>
+
+<details>
+<summary><strong>Week 8: 22.11.2022 - 28.11.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---22.11.2022)|1 hr 10 mins| Meeting|
+|2|Attended [Mobile Meeting #3](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Meeting-%233-25.11.2022)|30 mins|Meeting|
+|3|Did some research about W3C Standards, especially W3C Web Annotation Model | 1 day | Research|
+</details>
+
+<details>
+<summary><strong>Week 9: 29.11.2022 - 05.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238-29.11.2022) |1 hour|Meeting|
+|2|Attended [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022) |1 hour|Meeting|
+|3|Searching page initialized in mobile ([#328](https://github.com/bounswe/bounswe2022group6/pull/328)) | 2 days|Development|
+|4|.env support added to mobile ([#328](https://github.com/bounswe/bounswe2022group6/pull/328)) | 1 day | Development|
+|5|Established the backend connection of post search & home feed ([#341](https://github.com/bounswe/bounswe2022group6/pull/341))|1 day|Development|
+|6|Reviewed [#319](https://github.com/bounswe/bounswe2022group6/pull/319)|2 hours|Review|
+</details>
+
+<details>
+<summary><strong>Week 10: 06.12.2022 - 12.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Presented Customer Milestone 2 in class|15 mins|Presentation|
+|2|Initialized the upvote/downvote buttons of posts. ([#362](https://github.com/bounswe/bounswe2022group6/pull/362))|1 day|Development|
+|3| Updated project plan with Berfin. ([#367](https://github.com/bounswe/bounswe2022group6/issues/367))|1 day|Documentation|
+|4| Prepared and uploaded [Mobile Meeting #2](https://github.com/bounswe/bounswe2022group6/wiki/Mobile-Meeting-%232---08.11.2022) notes|1 hour| Documentation|
+|5| Added my parts to [Milestone Report 2](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2.md) | 1 day | Documentation |
+|5| Reviewed [#355](https://github.com/bounswe/bounswe2022group6/pull/355)|2 hours|Review|
+|6| Reviewed [#357](https://github.com/bounswe/bounswe2022group6/pull/357)|2 hours|Review|
+|7| Reviewed [#358](https://github.com/bounswe/bounswe2022group6/pull/358)|2 hours|Review|
+|8| Reviewed [#360](https://github.com/bounswe/bounswe2022group6/pull/360)|2 hours|Review|
+</details>
+
+<details>
+<summary><strong>Week 11: 13.12.2022 - 19.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended Meeting 10|1 hr 30 mins|Meeting|
+|2|Added [ReadMe.md](https://github.com/bounswe/bounswe2022group6/blob/master/Application/Mobile/ReadMe.md) that explains how to build the mobile app.|2 hours|Documentation|
+
+</details>
+
+<details>
+<summary><strong>Week 12: 20.12.2022 - 26.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended Meeting 11|1 hr 20 mins|Meeting|
+|2|Implemented doctor verification in mobile|1 day|Development|
+|3|Implemented account deletion functionality in mobile|1 day|Development|
+|4|Improved profile pages for mobile|1 day|Development|
+|5|Implemented guest login in mobile|1 day|Development|
+
+</details>
+
+<details>
+<summary><strong>Week 13: 27.12.2022 - 02.01.2023</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+
 </details>

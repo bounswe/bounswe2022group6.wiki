@@ -224,8 +224,65 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 |5|Reviewed base pages.| 30 minutes | Review |
 |6|Updated project plan with Aral| 1 hour| Review |
 </details>
-***
+
+<details>
+<summary>Week 5</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Wrote the individual contributions for [Milestone 1 raport](https://github.com/bounswe/bounswe2022group6/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1.md)| 1 hour | Documentation |
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 5](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%235-08.11.2022)| 1 hour | Communication |
+
+</details>
+
+<details>
+<summary>Week 7</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---22.11.2022)|70 min|Meeting|
 
 
+</details>
+
+<details>
+<summary>Week 9</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238-29.11.2022)|70 min|Meeting|
+|2|Attended [Meeting 9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)|1 hour|Meeting|
+|3|Integrated backend endpoints for getting a user's account information|1.5 hour|Coding|
+|4|Designed the profile page|40 min|Coding|
+
+</details>
+
+
+<details>
+<summary>Week 10</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Integrated backend endpoints for editing a user's account information|2 hours|Coding|
+|2|Added a form to profile page for doctor verification|1 hour|Coding|
+|3|Updated project plan|1 hour|Documentation|
+
+</details>
 ### _Here is a photo of my dog Mars_ :heart:
 <img src="https://pbs.twimg.com/media/E1RDCsyWQAYHzft?format=jpg&name=small" width=25% height=25%>

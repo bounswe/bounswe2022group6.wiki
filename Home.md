@@ -26,6 +26,7 @@ We plan to communicate in online & face-to-face meetings on specified dates. Mor
 * [Meeting #7](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%237---22.11.2022)
 * [Meeting #8](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%238-29.11.2022)
 * [Meeting #9](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%239-04.12.2022)
+* [Meeting #11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-20.12.2022)
 ### CmpE 451 Meeting Notes | Front-end Subteam
 * [Frontend Meeting #1 - 18.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%231-18.10.2022/)
 * [Frontend Meeting #2 - 26.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Frontend-Meeting-%232-26.10.2022)

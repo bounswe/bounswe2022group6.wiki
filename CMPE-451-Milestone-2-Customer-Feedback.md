@@ -17,8 +17,6 @@ The presentation has been made on 06.12.2022. This milestone was presented by Ar
 * Deleting an account.
 * Demonstrating the cascade deletion of posts and comments that belongs to the deleted user.
 
-## Questions
-
 ## Suggestions Made
 
 ### General

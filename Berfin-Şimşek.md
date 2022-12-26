@@ -284,5 +284,6 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 |3|Updated project plan|1 hour|Documentation|
 
 </details>
+
 ### _Here is a photo of my dog Mars_ :heart:
 <img src="https://pbs.twimg.com/media/E1RDCsyWQAYHzft?format=jpg&name=small" width=25% height=25%>

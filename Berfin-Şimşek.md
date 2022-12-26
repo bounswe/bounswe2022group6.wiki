@@ -293,6 +293,7 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
+|1|Attended [Meeting 11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-20.12.2022)|1.5 hours|Meeting|
 
 
 </details>

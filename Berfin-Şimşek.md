@@ -182,6 +182,9 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 ## Time Tracking for CmpE451
 
 <details>
+<summary>Weekly Efforts</summary>
+
+<details>
 <summary>Week 1</summary>
 
 |#|Task|Duration|Type of Work|
@@ -282,6 +285,28 @@ I'm a senior Computer Engineering student at Bogazici University. Besides my aca
 |1|Integrated backend endpoints for editing a user's account information|2 hours|Coding|
 |2|Added a form to profile page for doctor verification|1 hour|Coding|
 |3|Updated project plan|1 hour|Documentation|
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+
+</details>
+
+<details>
+<summary>Week 12</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Added emoji next to username of doctors if they are verified.|2 hours|Coding|
+|2|Implemented chatbot.|2 hour|Coding|
+|3|Integrated backend endpoints for editing a post's title and description.|2 hour|Documentation|
+
+</details>
 
 </details>
 

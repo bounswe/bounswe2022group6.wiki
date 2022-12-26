@@ -42,7 +42,7 @@
 |6|Creating 100 realistic posts|Back-end|26.12.2022|
 |7|Keeping wiki up-to-date|All members|30.12.2022|
 |8|New UI screenshots|front-end and Mobile|30.12.2022|
-|9|Creating user and system manual|Every member|30.12.2022|
+|9|Creating user and system manual|[İrem Urhan](https://github.com/bounswe/bounswe2022group6/wiki/Beyza-İrem-Urhan)|30.12.2022|
 |10|Search ability in Front-end|Front-end|26.12.2022|
 
 

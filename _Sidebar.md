@@ -22,8 +22,10 @@
 
 # 👥 Former Team Members
 - [Hatice Erk](https://github.com/bounswe/bounswe2022group6/wiki/Hatice-Erk)
+
 # 💊 Medical Experience Sharing Platform
 - [Requirements](https://github.com/bounswe/bounswe2022group6/wiki/Requirements)
+- [User Manual](https://github.com/bounswe/bounswe2022group6/wiki/User-Manual)
 - [User Scenarios & Mockups](https://github.com/bounswe/bounswe2022group6/wiki/User-Scenarios-&-Mockups)
    - [Scenario #1: Sharing a Post](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%231:-Sharing-a-Post)
    - [Scenario #2: Using Chatbot](https://github.com/bounswe/bounswe2022group6/wiki/Scenario-%232:-Using-Chatbot)

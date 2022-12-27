@@ -36,6 +36,8 @@
 - [CMPE 351 Customer Meeting Feedback](https://github.com/bounswe/bounswe2022group6/wiki/Customer-Meeting-Feedback)
 - [CMPE 451 Customer Meeting 1 Feedback - 01.11.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-1---Customer-Feedback)
 - [CMPE 451 Customer Meeting 2 Feedback - 06.12.2022](https://github.com/bounswe/bounswe2022group6/wiki/CMPE-451-Milestone-2-Customer-Feedback)
+- [CMPE 451 Final Customer Meeting Feedback - 27.12.2022] (https://github.com/bounswe/bounswe2022group6/wiki/Final-Customer-Meeting-Notes)
+
 # 📋 Meeting Notes 451
 - **[Meeting Notes Template](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-Notes-Template)**
 - [Meeting #1 - 04.10.2022](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)

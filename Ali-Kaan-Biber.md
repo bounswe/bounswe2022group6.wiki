@@ -262,6 +262,15 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 
 </details>
 
+<details>
+<summary><b> Week 11</b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Attended [Meeting 11](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%2311-20.12.2022)|Meeting|70 min|
+
+</details>
+
 </details>
 
 

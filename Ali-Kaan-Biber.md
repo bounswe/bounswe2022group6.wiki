@@ -271,6 +271,23 @@ Hi! I am a senior Computer Engineering student at Bogaziçi University. I am int
 
 </details>
 
+<details>
+<summary><b> Week 12</b></summary>
+
+||Task|Type|Duration|
+|---|---|---|---|
+|1|Implemented annotations. [Issue #391](https://github.com/bounswe/bounswe2022group6/issues/391)| Development | 240 min|
+|2|Changed some response fields according to backend response changes. [Issue #406](https://github.com/bounswe/bounswe2022group6/issues/406)| Development | 20 min|
+|3|Implemented delete post and comment. [Issue #430](https://github.com/bounswe/bounswe2022group6/issues/430)| Development | 90 min|
+|4|Reviewed [Pull Request #403](https://github.com/bounswe/bounswe2022group6/pull/403)| Review | 15 min|
+|5|Contributed to  [Pull Request #403](https://github.com/bounswe/bounswe2022group6/pull/403) for icon change| Development | 20 min|
+|6|Reviewed and merged [Pull Request #416](https://github.com/bounswe/bounswe2022group6/pull/416)| Review | 30 min|
+|7|Reviewed and merged [Pull Request #420](https://github.com/bounswe/bounswe2022group6/pull/420)| Review | 20 min|
+|8|Reviewed and merged [Pull Request #423](https://github.com/bounswe/bounswe2022group6/pull/423)| Review | 10 min|
+|9|Reviewed and merged [Pull Request #432](https://github.com/bounswe/bounswe2022group6/pull/432)| Review | 30 min|
+
+</details>
+
 </details>
 
 

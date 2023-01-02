@@ -309,8 +309,9 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 |2| Implemented Post View API [#299](https://github.com/bounswe/bounswe2022group6/issues/299) | Development | 240 minutes |
 |3| Implemented Comment View API [#301](https://github.com/bounswe/bounswe2022group6/issues/301) | Development | 240 minutes |
 |4| Implemented Content Voting System [#302](https://github.com/bounswe/bounswe2022group6/issues/302) | Development | 240 minutes |
-|5| Added documents for content manager to showcase endpoint API [#310](https://github.com/bounswe/bounswe2022group6/pull/310) | Documentation| 240 minutes |
-|6| Backend Bug Fix for Post [#322](https://github.com/bounswe/bounswe2022group6/issues/322) | Development | 120 minutes |
+|5| Wrote Content Manager's Documentation and Tests [#309](https://github.com/bounswe/bounswe2022group6/pull/309) | Documentation/Development | 360 minutes |
+|6| Added documents for content manager to showcase endpoint API [#310](https://github.com/bounswe/bounswe2022group6/pull/310) | Documentation| 240 minutes |
+|7| Backend Bug Fix for Post [#322](https://github.com/bounswe/bounswe2022group6/issues/322) | Development | 120 minutes |
 
 </details>
 

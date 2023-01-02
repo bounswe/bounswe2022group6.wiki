@@ -1,5 +1,5 @@
 # About Me
-Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd grader currently. I am interested in computer vision as well as management consultancy. I really like to play guitar and sing in my spare time.
+Hi! I am majoring in computer engineering in Bogazici University and I'm a 4th grader currently. I am interested in computer vision as well as management consultancy. I really like to play guitar and sing in my spare time.
 
 # Programming Languages 
 - Python

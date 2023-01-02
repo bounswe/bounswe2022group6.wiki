@@ -15,7 +15,7 @@ Hey, My name is İhsan Mert Atalay and I am student at computer engineering stud
 
 ## Time Tracking
 <details open>
-<summary><b>Weekly Work Effort <b></summary>
+<summary><b>Work Effort <b></summary>
 
 ### 24 Oct - 30 Oct
 ||Action Type|Task|Duration|
@@ -39,6 +39,9 @@ Hey, My name is İhsan Mert Atalay and I am student at computer engineering stud
 |---|---|---|---|---|
 |1|4.10|Organisational|Participating classroom meeting [Meeting 1](https://github.com/bounswe/bounswe2022group6/wiki/Meeting-%231---04.10.2022)  |1h|
 |2|4.10|Wiki|Creating my personal wiki page| 0h15|
+### 9 Oct -  
+ ## ı forgot to write
+
 </details>
 
 </details>

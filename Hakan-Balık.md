@@ -314,6 +314,40 @@ It was spring break so I did not do much during this week.
 
 </details>
 
+<details>
+<summary><b> Final Efforts </b></summary>
+
+|Contribution|Link|
+|---|---|
+|Attended all of the meetings.|-|
+|Added the flow of the presentation for Milestone 2.|[#386](https://github.com/bounswe/bounswe2022group6/issues/386)|
+|Added location field to Create Post form.|[#412](https://github.com/bounswe/bounswe2022group6/issues/412), PR: [#416](https://github.com/bounswe/bounswe2022group6/pull/416)|
+|Added location field to posts on home and post detail pages.|[#417](https://github.com/bounswe/bounswe2022group6/issues/417), PR: [#423](https://github.com/bounswe/bounswe2022group6/pull/423)|
+|Implemented Search feature for Frontend.|[#418](https://github.com/bounswe/bounswe2022group6/issues/418), PR: [#420](https://github.com/bounswe/bounswe2022group6/pull/420)|
+|Implemented search with label feature for Frontend.|[#431](https://github.com/bounswe/bounswe2022group6/issues/431), PR: [#432](https://github.com/bounswe/bounswe2022group6/pull/432)|
+|Corrected the Status of Completed Issues and PRs.|[#434](https://github.com/bounswe/bounswe2022group6/issues/434)|
+|Created Release and Tag for Milestone 3.|[#437](https://github.com/bounswe/bounswe2022group6/issues/437)|
+|Implemented profile view for all users in Frontend.|[#440](https://github.com/bounswe/bounswe2022group6/issues/440), PR: [#441](https://github.com/bounswe/bounswe2022group6/pull/441)|
+|Removed unnecessary code blocks in Frontend.|[#443](https://github.com/bounswe/bounswe2022group6/issues/443), PR: [#444](https://github.com/bounswe/bounswe2022group6/issues/444)|
+|Created the template for the Milestone Report 3.|[#452](https://github.com/bounswe/bounswe2022group6/issues/452)|
+|Uploaded the Frontend UI / UX to Final Milestone.|[#458](https://github.com/bounswe/bounswe2022group6/issues/458), PR: [#468](https://github.com/bounswe/bounswe2022group6/pull/468)|
+|Uploaded Software Design Documents for Final Milestone.|[#459](https://github.com/bounswe/bounswe2022group6/issues/459), PR: [#467](https://github.com/bounswe/bounswe2022group6/pull/467)|
+|Uploaded User Scenarios and Mockups for Final Milestone.|[#460](https://github.com/bounswe/bounswe2022group6/issues/460), PR: [#465](https://github.com/bounswe/bounswe2022group6/pull/465)|
+|Reviewed chatbot for frontend pull request.|PR: [#403](https://github.com/bounswe/bounswe2022group6/pull/403)|
+|Reviewed Changes in frontend due to backend response enhancements pull request.|PR: [#407](https://github.com/bounswe/bounswe2022group6/pull/407)|
+|Reviewed doctor verified username pull request.|PR: [#411](https://github.com/bounswe/bounswe2022group6/pull/411)|
+|Reviewed Annotations on Frontend pull request.|PR: [#413](https://github.com/bounswe/bounswe2022group6/pull/413)|
+|Reviwed Label Details Added to the Get Post Responses pull request.|PR: [#419](https://github.com/bounswe/bounswe2022group6/pull/419)|
+|Reviwed Post edit frontend pull request.|PR: [#422](https://github.com/bounswe/bounswe2022group6/pull/422)|
+|Reviwed Implementation Production Docker Code and Its Documentations pull request.|PR: [#428](https://github.com/bounswe/bounswe2022group6/pull/428)|
+|Reviwed Delete operation for post and comment pull request.|PR: [#433](https://github.com/bounswe/bounswe2022group6/pull/433)|
+|Reviwed Search Post Endpoint Now Returns Sorted Posts pull request.|PR: [#436](https://github.com/bounswe/bounswe2022group6/pull/436)|
+|Reviwed Standards Part Added pull request.|PR: [#462](https://github.com/bounswe/bounswe2022group6/pull/462)|
+|Reviwed Annotations Part Added pull request.|PR: [#463](https://github.com/bounswe/bounswe2022group6/pull/463)|
+|Reviwed Added Yusuf Erdem Nacar's Individual Report and Effort Table pull request.|PR: [#466](https://github.com/bounswe/bounswe2022group6/pull/466)|
+
+</details>
+
 </details>
 
 

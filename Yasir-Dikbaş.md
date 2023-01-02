@@ -194,6 +194,8 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 4th g
 |4|Reviewed two pull requests | 1 hour | Development|
 
 </details>
+<details>
+
 <summary><strong>Week 5: 31.10.2022 - 07.11.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
@@ -204,6 +206,8 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 4th g
 
 </details>
 
+<details>
+
 <summary><strong>Week 6: 07.11.2022 - 14.11.2022</strong></summary>
 
 |#|Details|Time| Type of Work|
@@ -211,6 +215,9 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 4th g
 |1| Worked on edit profile and researched other codes to see examples  | 2 hours | Development |
 |2|Attended meeting| 2 hours | Meeting|
 </details>
+
+
+<details>
 
 <summary><strong>Week 10: 31.11.2022 - 07.12.2022</strong></summary>
 

@@ -224,4 +224,28 @@ Hi! I am majoring in computer engineering in Bogazici University and I'm a 3rd g
 
 </details>
 
+<details>
+<summary><strong>Week 11: 13.12.2022 - 19.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended Meeting 10|1 hr 30 mins|Meeting|
+|2|Checked Requirements for the last time|¨Documentation|
+
+</details>
+
+<details>
+<summary><strong>Week 12: 20.12.2022 - 26.12.2022</strong></summary>
+
+|#|Details|Time| Type of Work|
+|---|---|---|---|
+|1|Attended Meeting 11|1 hr 30mins|Meeting|
+|2|Implemented Posts for both mobile and web|6 hours|Final Milestone|
+|3|Tested account deletion functionality in mobile|30 minutes|Testing|
+|4|Tested guest login in mobile|20 minutes|Testing|
+|5|Tested web applications posting, commenting, logging in etc. all functionalities and reported errors.|2 hours|Final Milestone|
+
+
+</details>
+
 

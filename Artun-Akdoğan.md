@@ -330,7 +330,32 @@ My name is Artun and I am a junior computer engineering student at Bogazici Univ
 
 |#|Task|Type|Duration|
 |-|-----|---|---|
-|1| Attended Meeting #10 | Meeting| minutes|
+|1| Attended Meeting #10 | Meeting| 60 minutes|
+|2| Wrote Milestone 2 Customer Feedback [#386](https://github.com/bounswe/bounswe2022group6/issues/386) |Documentation|60 minutes|
+|3| Implemented Edit Post/Comment Endpoint [#387](https://github.com/bounswe/bounswe2022group6/issues/387)  |Development|240 minutes|
+
+</details>
+<details>
+<summary>Week 12</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Attended Meeting #11 | Meeting| 73 minutes|
+|2| Implemented Reputation Field for Users and ViewProfile Endpoint [#399](https://github.com/bounswe/bounswe2022group6/issues/399)  |Development|120 minutes|
+|3| Implemented Picture Store for Posts and Accounts (Cancelled) [#409](https://github.com/bounswe/bounswe2022group6/issues/409)  |Development|300 minutes|
+|4| Implemented Delete Method for Comments and Posts [#424](https://github.com/bounswe/bounswe2022group6/issues/424)  |Development|180 minutes|
+|5| Implemented Production Docker Code and Its Documentations [#427](https://github.com/bounswe/bounswe2022group6/issues/427)  |Development/Documentation|180 minutes|
+
+</details>
+<details>
+<summary>Week 13</summary>
+<br>
+
+|#|Task|Type|Duration|
+|-|-----|---|---|
+|1| Wrote personal report [#454](https://github.com/bounswe/bounswe2022group6/issues/454) | Documentation| 180 minutes |
+|2| Wrote API Endpoints for Final Group Report [#](https://github.com/bounswe/bounswe2022group6/issues/) | Documentation| 120 minutes |
 
 </details>
 </details>
